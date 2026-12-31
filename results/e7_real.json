@@ -1,0 +1,2262 @@
+{
+  "simulation": false,
+  "name": "e6 7f",
+  "name_text": "? ",
+  "steps": {
+    "boot_after_delete": "new_only",
+    "naming_log": [
+      {
+        "char": "0xE6",
+        "char_text": "?",
+        "page": "upper",
+        "row": 5,
+        "column": 1,
+        "presses": [
+          "down",
+          "down",
+          "down",
+          "down",
+          "right",
+          "a"
+        ],
+        "screen": [
+          "                    ",
+          "RIVAL· NAME?        ",
+          "          ?         ",
+          "          ·······   ",
+          "····················",
+          "· A B C D E F G H I·",
+          "·                  ·",
+          "· J K L M N O P Q R·",
+          "·                  ·",
+          "· S T U V W X Y Z  ·",
+          "·                  ·",
+          "· × ( ) : ; [ ] · ··",
+          "·                  ·",
+          "· -▶? ! ♂ ♀ / . , ¥·",
+          "····················",
+          "  lower case        ",
+          "                    ",
+          "                    "
+        ]
+      },
+      {
+        "char": "0x7F",
+        "char_text": " ",
+        "page": "upper",
+        "row": 3,
+        "column": 8,
+        "presses": [
+          "up",
+          "up",
+          "right",
+          "right",
+          "right",
+          "right",
+          "right",
+          "right",
+          "right",
+          "a"
+        ],
+        "screen": [
+          "                    ",
+          "RIVAL· NAME?        ",
+          "          ?         ",
+          "          ·······   ",
+          "····················",
+          "· A B C D E F G H I·",
+          "·                  ·",
+          "· J K L M N O P Q R·",
+          "·                  ·",
+          "· S T U V W X Y Z▶ ·",
+          "·                  ·",
+          "· × ( ) : ; [ ] · ··",
+          "·                  ·",
+          "· - ? ! ♂ ♀ / . , ¥·",
+          "····················",
+          "  lower case        ",
+          "                    ",
+          "                    "
+        ]
+      },
+      {
+        "submit": "start"
+      }
+    ],
+    "after_new_game": {
+      "wRivalName": "e6 7f 50 00 00 00 00 00 00 00 00",
+      "wRivalName_text": "? ",
+      "brief_buffer": "e6 7f 50 00 00 00 00 00 00 00 00",
+      "equals_brief_buffer": true,
+      "wPlayerName": "YELLOW",
+      "wPlayerID": "4c de"
+    },
+    "save_cut": [
+      {
+        "offset": 31,
+        "category": "5c"
+      }
+    ],
+    "state_5c": {
+      "boot": "continue",
+      "wPartyCount": "0xFF",
+      "wRivalName": "e6 7f 50 00 00 00 00 00 00 00 00",
+      "wRivalName_text": "? "
+    }
+  },
+  "prediction": {
+    "start": {
+      "owned": 0,
+      "seen": 0,
+      "wNumBagItems": "0x00",
+      "index22": "E6 7F",
+      "index35": "01 00",
+      "wLastMap": "0x00",
+      "wRivalName": "e6 7f 50 00 00 00 00 00 00 00 00"
+    },
+    "after_party": {
+      "owned": 88,
+      "seen": 128,
+      "wNumBagItems": "0xFF",
+      "index22": "E6 7F",
+      "index35": "01 00",
+      "wLastMap": "0x00",
+      "wRivalName": "e6 7f 50 00 00 00 00 00 00 00 00"
+    },
+    "final": {
+      "owned": 88,
+      "seen": 128,
+      "wNumBagItems": "0xFF",
+      "index22": "01 00",
+      "index35": "E6 76",
+      "wLastMap": "0x76",
+      "wRivalName": "01 00 50 00 00 00 00 00 00 00 00"
+    },
+    "toss_n": 9
+  },
+  "route": {
+    "party_visit": {
+      "steps": [
+        {
+          "pair": [
+            3,
+            6
+          ],
+          "mons_1based": [
+            4,
+            7
+          ],
+          "first_pick": {
+            "cursor_started_at": 0,
+            "moves": 3,
+            "direction": "down"
+          },
+          "trace": {
+            "pair": [
+              3,
+              6
+            ],
+            "mons_1based": [
+              4,
+              7
+            ],
+            "at_first": {
+              "wCurrentMenuItem": 3,
+              "cursor_addr": "$C42C",
+              "cursor_on_screen": true,
+              "screen": [
+                "                    ",
+                "                    ",
+                "                    ",
+                "                    ",
+                "                    ",
+                "                    ",
+                "                    ",
+                "▶                   ",
+                "                    ",
+                "                    ",
+                "                    ",
+                "                    ",
+                "····················",
+                "·                  ·",
+                "·Choose a POKéMON. ·",
+                "·                  ·",
+                "·                  ·",
+                "····················"
+              ],
+              "screenshot": "results/e7_real_3_6_party_first.png"
+            },
+            "submenu": {
+              "screen": [
+                "                    ",
+                "                    ",
+                "                    ",
+                "                    ",
+                "                    ",
+                "                    ",
+                "                    ",
+                "▷                   ",
+                "                    ",
+                "                    ",
+                "                    ",
+                "           ·········",
+                "············ STATS ·",
+                "·          ·       ·",
+                "·Choose a P·▶SWITCH·",
+                "·          ·       ·",
+                "·          · CANCEL·",
+                "····················"
+              ],
+              "screenshot": "results/e7_real_3_6_party_submenu.png"
+            },
+            "at_second": {
+              "cursor_started_at": 3,
+              "moves": 3,
+              "direction": "down",
+              "cursor_on_screen": true,
+              "screen": [
+                "                    ",
+                "                    ",
+                "                    ",
+                "                    ",
+                "                    ",
+                "                    ",
+                "                    ",
+                "▷                   ",
+                "                    ",
+                "                    ",
+                "                    ",
+                "                    ",
+                "····················",
+                "▶                  ·",
+                "·Move POKéMON      ·",
+                "·                  ·",
+                "·where?            ·",
+                "····················"
+              ],
+              "screenshot": "results/e7_real_3_6_party_second.png"
+            },
+            "after": {
+              "screen": [
+                "                    ",
+                "                    ",
+                "                    ",
+                "                    ",
+                "                    ",
+                "                    ",
+                "                    ",
+                "                    ",
+                "                    ",
+                "                    ",
+                "                    ",
+                "                    ",
+                "····················",
+                "▶                  ·",
+                "·Choose a POKéMON. ·",
+                "·                  ·",
+                "·                  ·",
+                "····················"
+              ],
+              "screenshot": "results/e7_real_3_6_party_after.png"
+            }
+          },
+          "second_pick": {
+            "cursor_started_at": 3,
+            "moves": 3,
+            "direction": "down"
+          },
+          "after": {
+            "wCurrentMenuItem": 6,
+            "wMenuItemToSwap": 0,
+            "menu_still_open": true,
+            "owned": 88,
+            "seen": 0,
+            "predicted_owned": 88,
+            "predicted_seen": 0
+          },
+          "model_mismatch_except_wStatusFlags5": [],
+          "model_mismatch_wStatusFlags5": [
+            {
+              "addr": "$D72F",
+              "var": "wStatusFlags5",
+              "before": "0x40",
+              "model": "0x40",
+              "measured": "0x00"
+            }
+          ],
+          "cursor_rule_check": []
+        },
+        {
+          "pair": [
+            8,
+            9
+          ],
+          "mons_1based": [
+            9,
+            10
+          ],
+          "first_pick": {
+            "cursor_started_at": 6,
+            "moves": 2,
+            "direction": "down"
+          },
+          "trace": {
+            "pair": [
+              8,
+              9
+            ],
+            "mons_1based": [
+              9,
+              10
+            ],
+            "at_first": {
+              "wCurrentMenuItem": 8,
+              "cursor_addr": "$C4F4",
+              "cursor_on_screen": true,
+              "screen": [
+                "                    ",
+                "                    ",
+                "                    ",
+                "                    ",
+                "                    ",
+                "                    ",
+                "                    ",
+                "                    ",
+                "                    ",
+                "                    ",
+                "                    ",
+                "                    ",
+                "····················",
+                "·                  ·",
+                "·Choose a POKéMON. ·",
+                "·                  ·",
+                "·                  ·",
+                "▶···················"
+              ],
+              "screenshot": "results/e7_real_8_9_party_first.png"
+            },
+            "submenu": {
+              "screen": [
+                "                    ",
+                "                    ",
+                "                    ",
+                "                    ",
+                "                    ",
+                "                    ",
+                "                    ",
+                "                    ",
+                "                    ",
+                "                    ",
+                "                    ",
+                "           ·········",
+                "············ STATS ·",
+                "·          ·       ·",
+                "·Choose a P·▶SWITCH·",
+                "·          ·       ·",
+                "·          · CANCEL·",
+                "▷···················"
+              ],
+              "screenshot": "results/e7_real_8_9_party_submenu.png"
+            },
+            "at_second": {
+              "cursor_started_at": 8,
+              "moves": 1,
+              "direction": "down",
+              "cursor_on_screen": false,
+              "screen": [
+                "                    ",
+                "                    ",
+                "                    ",
+                "                    ",
+                "                    ",
+                "                    ",
+                "                    ",
+                "                    ",
+                "                    ",
+                "                    ",
+                "                    ",
+                "                    ",
+                "····················",
+                "·                  ·",
+                "·Move POKéMON      ·",
+                "·                  ·",
+                "·where?            ·",
+                "····················"
+              ],
+              "screenshot": "results/e7_real_8_9_party_second.png"
+            },
+            "after": {
+              "screen": [
+                "                    ",
+                "                    ",
+                "                    ",
+                "                    ",
+                "                    ",
+                "                    ",
+                "                    ",
+                "                    ",
+                "                    ",
+                "                    ",
+                "                    ",
+                "                    ",
+                "····················",
+                "·                  ·",
+                "·Choose a POKéMON. ·",
+                "·                  ·",
+                "·                  ·",
+                "····················"
+              ],
+              "screenshot": "results/e7_real_8_9_party_after.png"
+            }
+          },
+          "second_pick": {
+            "cursor_started_at": 8,
+            "moves": 1,
+            "direction": "down"
+          },
+          "after": {
+            "wCurrentMenuItem": 9,
+            "wMenuItemToSwap": 0,
+            "menu_still_open": true,
+            "owned": 88,
+            "seen": 128,
+            "predicted_owned": 88,
+            "predicted_seen": 128
+          },
+          "model_mismatch_except_wStatusFlags5": [],
+          "model_mismatch_wStatusFlags5": [],
+          "cursor_rule_check": [
+            {
+              "addr": "$C51C",
+              "rule": "0xED",
+              "measured": "0xED"
+            }
+          ]
+        }
+      ],
+      "total_cursor_moves": 9,
+      "chained_model_mismatch_except_wStatusFlags5": []
+    },
+    "after_party": {
+      "key": {
+        "wPartyCount": "0xFF",
+        "wNumBagItems": "0xFF",
+        "dex_seen": 128,
+        "dex_owned": 88,
+        "wCurMap": "0x25",
+        "wLastMap": "0x00",
+        "wCurMapTileset": "0x01",
+        "wXCoord": 7,
+        "wYCoord": 1,
+        "wNumberOfWarps": 3,
+        "wWarpEntries[0:12]": "07 02 00 ff 07 03 00 ff 01 07 00 26",
+        "wDestinationWarpID": "0x02",
+        "wPalPacket+1": "0x01",
+        "wDefaultPaletteCommand": "0x09",
+        "wOnSGB": 1,
+        "wRivalName": "e6 7f 50 00 00 00 00 00 00 00 00",
+        "wPlayerMoney": "00 30 00"
+      },
+      "facts": {
+        "owned": 88,
+        "seen": 128,
+        "wNumBagItems": "0xFF",
+        "index22": "E6 7F",
+        "index35": "01 00",
+        "wLastMap": "0x00",
+        "wRivalName": "e6 7f 50 00 00 00 00 00 00 00 00"
+      },
+      "slots": [
+        {
+          "index": 22,
+          "id_addr": "$D349",
+          "id": "0xE6",
+          "qty_addr": "$D34A",
+          "qty": 127
+        },
+        {
+          "index": 35,
+          "id_addr": "$D363",
+          "id": "0x01",
+          "qty_addr": "$D364",
+          "qty": 0
+        }
+      ],
+      "game_diff_vars": [
+        {
+          "var": "wPartyMon3Nick",
+          "from": "$D2CA",
+          "to": "$D2D4",
+          "n": 11,
+          "before": [
+            "0xFF"
+          ],
+          "after": [
+            "0x00"
+          ]
+        },
+        {
+          "var": "wPartyMon5Nick",
+          "from": "$D2E0",
+          "to": "$D2EA",
+          "n": 11,
+          "before": [
+            "0xFF"
+          ],
+          "after": [
+            "0x00"
+          ]
+        },
+        {
+          "var": "wPartyMon6Nick",
+          "from": "$D2EB",
+          "to": "$D2F5",
+          "n": 10,
+          "before": [
+            "0xFF"
+          ],
+          "after": [
+            "0x00"
+          ]
+        },
+        {
+          "var": "wPokedexOwned",
+          "from": "$D2F6",
+          "to": "$D300",
+          "n": 11,
+          "before": [
+            "0x00"
+          ],
+          "after": [
+            "0xFF"
+          ]
+        },
+        {
+          "var": "wPokedexSeen",
+          "from": "$D30C",
+          "to": "$D31B",
+          "n": 16,
+          "before": [
+            "0x00"
+          ],
+          "after": [
+            "0xFF"
+          ]
+        },
+        {
+          "var": "wNumBagItems",
+          "from": "$D31C",
+          "to": "$D31C",
+          "n": 1,
+          "before": [
+            "0x00"
+          ],
+          "after": [
+            "0xFF"
+          ]
+        },
+        {
+          "var": "wBagItems",
+          "from": "$D31E",
+          "to": "$D321",
+          "n": 4,
+          "before": [
+            "0x00"
+          ],
+          "after": [
+            "0xFF"
+          ]
+        }
+      ]
+    },
+    "after_party_model": {
+      "mismatch_except_wStatusFlags5": [],
+      "mismatch_wStatusFlags5": []
+    },
+    "bag_route": {
+      "n": 9,
+      "slots_before": [
+        {
+          "index": 22,
+          "id_addr": "$D349",
+          "id": "0xE6",
+          "qty_addr": "$D34A",
+          "qty": 127
+        },
+        {
+          "index": 35,
+          "id_addr": "$D363",
+          "id": "0x01",
+          "qty_addr": "$D364",
+          "qty": 0
+        }
+      ],
+      "rows_before_swap": [
+        {
+          "index_from_top": 20,
+          "row_1based": 21,
+          "name_text": "<17>×<43><2A>",
+          "qty_text": "× 0",
+          "name_tiles": "17 f1 43 2a 7f 7f 7f 7f 7f 7f 7f 7f 7f",
+          "qty_tiles": "f1 7f f6 7f",
+          "effective_id": "0x00",
+          "effective_qty": 0,
+          "effective_qty_var": "wPlayerMoney",
+          "window": [
+            {
+              "index": 18,
+              "name_text": "<17>×<43><2A>",
+              "qty_text": "× 0"
+            },
+            {
+              "index": 19,
+              "name_text": "<17>×<43><2A>",
+              "qty_text": "× 0"
+            },
+            {
+              "index": 20,
+              "name_text": "<17>×<43><2A>",
+              "qty_text": "× 0"
+            },
+            {
+              "index": 21,
+              "name_text": "CARD KEY",
+              "qty_text": ""
+            }
+          ],
+          "prompts_on_the_way": []
+        },
+        {
+          "index_from_top": 21,
+          "row_1based": 22,
+          "name_text": "CARD KEY",
+          "qty_text": "",
+          "name_tiles": "82 80 91 83 7f 8a 84 98 7f 7f 7f 7f 7f",
+          "qty_tiles": "7f 7f 7f 7f",
+          "effective_id": "0x30",
+          "effective_qty": 0,
+          "effective_qty_var": "wPlayerMoney+0x02",
+          "window": [
+            {
+              "index": 19,
+              "name_text": "<17>×<43><2A>",
+              "qty_text": "× 0"
+            },
+            {
+              "index": 20,
+              "name_text": "<17>×<43><2A>",
+              "qty_text": "× 0"
+            },
+            {
+              "index": 21,
+              "name_text": "CARD KEY",
+              "qty_text": ""
+            },
+            {
+              "index": 22,
+              "name_text": "TM30",
+              "qty_text": "×<02>7"
+            }
+          ],
+          "prompts_on_the_way": []
+        },
+        {
+          "index_from_top": 22,
+          "row_1based": 23,
+          "name_text": "TM30",
+          "qty_text": "×<02>7",
+          "name_tiles": "93 8c f9 f6 7f 7f 7f 7f 7f 7f 7f 7f 7f",
+          "qty_tiles": "f1 02 fd 7f",
+          "effective_id": "0xE6",
+          "effective_qty": 127,
+          "effective_qty_var": "wRivalName+0x01",
+          "window": [
+            {
+              "index": 20,
+              "name_text": "<17>×<43><2A>",
+              "qty_text": "× 0"
+            },
+            {
+              "index": 21,
+              "name_text": "CARD KEY",
+              "qty_text": ""
+            },
+            {
+              "index": 22,
+              "name_text": "TM30",
+              "qty_text": "×<02>7"
+            },
+            {
+              "index": 23,
+              "name_text": "ETHER",
+              "qty_text": "× 0"
+            }
+          ],
+          "prompts_on_the_way": [],
+          "screenshot": "results/e7_real_before_row022.png"
+        },
+        {
+          "index_from_top": 23,
+          "row_1based": 24,
+          "name_text": "ETHER",
+          "qty_text": "× 0",
+          "name_tiles": "84 93 87 84 91 7f 7f 7f 7f 7f 7f 7f 7f",
+          "qty_tiles": "f1 7f f6 7f",
+          "effective_id": "0x50",
+          "effective_qty": 0,
+          "effective_qty_var": "wRivalName+0x03",
+          "window": [
+            {
+              "index": 21,
+              "name_text": "CARD KEY",
+              "qty_text": ""
+            },
+            {
+              "index": 22,
+              "name_text": "TM30",
+              "qty_text": "×<02>7"
+            },
+            {
+              "index": 23,
+              "name_text": "ETHER",
+              "qty_text": "× 0"
+            },
+            {
+              "index": 24,
+              "name_text": "<17>×<43><2A>",
+              "qty_text": "× 0"
+            }
+          ],
+          "prompts_on_the_way": []
+        },
+        {
+          "index_from_top": 24,
+          "row_1based": 25,
+          "name_text": "<17>×<43><2A>",
+          "qty_text": "× 0",
+          "name_tiles": "17 f1 43 2a 7f 7f 7f 7f 7f 7f 7f 7f 7f",
+          "qty_tiles": "f1 7f f6 7f",
+          "effective_id": "0x00",
+          "effective_qty": 0,
+          "effective_qty_var": "wRivalName+0x05",
+          "window": [
+            {
+              "index": 22,
+              "name_text": "TM30",
+              "qty_text": "×<02>7"
+            },
+            {
+              "index": 23,
+              "name_text": "ETHER",
+              "qty_text": "× 0"
+            },
+            {
+              "index": 24,
+              "name_text": "<17>×<43><2A>",
+              "qty_text": "× 0"
+            },
+            {
+              "index": 25,
+              "name_text": "<17>×<43><2A>",
+              "qty_text": "× 0"
+            }
+          ],
+          "prompts_on_the_way": []
+        },
+        {
+          "index_from_top": 25,
+          "row_1based": 26,
+          "name_text": "<17>×<43><2A>",
+          "qty_text": "× 0",
+          "name_tiles": "17 f1 43 2a 7f 7f 7f 7f 7f 7f 7f 7f 7f",
+          "qty_tiles": "f1 7f f6 7f",
+          "effective_id": "0x00",
+          "effective_qty": 0,
+          "effective_qty_var": "wRivalName+0x07",
+          "window": [
+            {
+              "index": 23,
+              "name_text": "ETHER",
+              "qty_text": "× 0"
+            },
+            {
+              "index": 24,
+              "name_text": "<17>×<43><2A>",
+              "qty_text": "× 0"
+            },
+            {
+              "index": 25,
+              "name_text": "<17>×<43><2A>",
+              "qty_text": "× 0"
+            },
+            {
+              "index": 26,
+              "name_text": "<17>×<43><2A>",
+              "qty_text": "× 0"
+            }
+          ],
+          "prompts_on_the_way": []
+        },
+        {
+          "index_from_top": 33,
+          "row_1based": 34,
+          "name_text": "HM03",
+          "qty_text": "",
+          "name_tiles": "87 8c f6 f9 7f 7f 7f 7f 7f 7f 7f 7f 7f",
+          "qty_tiles": "7f 7f 7f 7f",
+          "effective_id": "0xC6",
+          "effective_qty": 1,
+          "effective_qty_var": "wYCoord",
+          "window": [
+            {
+              "index": 31,
+              "name_text": "ULTRA BALL",
+              "qty_text": "× 0"
+            },
+            {
+              "index": 32,
+              "name_text": "IRON",
+              "qty_text": "×<0E>6"
+            },
+            {
+              "index": 33,
+              "name_text": "HM03",
+              "qty_text": ""
+            },
+            {
+              "index": 34,
+              "name_text": "?????",
+              "qty_text": ""
+            }
+          ],
+          "prompts_on_the_way": []
+        },
+        {
+          "index_from_top": 34,
+          "row_1based": 35,
+          "name_text": "?????",
+          "qty_text": "",
+          "name_tiles": "e6 e6 e6 e6 e6 7f 7f 7f 7f 7f 7f 7f 7f",
+          "qty_tiles": "7f 7f 7f 7f",
+          "effective_id": "0x07",
+          "effective_qty": 1,
+          "effective_qty_var": "wYBlockCoord",
+          "window": [
+            {
+              "index": 32,
+              "name_text": "IRON",
+              "qty_text": "×<0E>6"
+            },
+            {
+              "index": 33,
+              "name_text": "HM03",
+              "qty_text": ""
+            },
+            {
+              "index": 34,
+              "name_text": "?????",
+              "qty_text": ""
+            },
+            {
+              "index": 35,
+              "name_text": "MASTER BALL",
+              "qty_text": "× 0"
+            }
+          ],
+          "prompts_on_the_way": []
+        },
+        {
+          "index_from_top": 35,
+          "row_1based": 36,
+          "name_text": "MASTER BALL",
+          "qty_text": "× 0",
+          "name_tiles": "8c 80 92 93 84 91 7f 81 80 8b 8b 7f 7f",
+          "qty_tiles": "f1 7f f6 7f",
+          "effective_id": "0x01",
+          "effective_qty": 0,
+          "effective_qty_var": "wLastMap",
+          "window": [
+            {
+              "index": 33,
+              "name_text": "HM03",
+              "qty_text": ""
+            },
+            {
+              "index": 34,
+              "name_text": "?????",
+              "qty_text": ""
+            },
+            {
+              "index": 35,
+              "name_text": "MASTER BALL",
+              "qty_text": "× 0"
+            },
+            {
+              "index": 36,
+              "name_text": "<17>×<43><2A>",
+              "qty_text": "× 1"
+            }
+          ],
+          "prompts_on_the_way": [],
+          "screenshot": "results/e7_real_before_row035.png"
+        },
+        {
+          "index_from_top": 36,
+          "row_1based": 37,
+          "name_text": "<17>×<43><2A>",
+          "qty_text": "× 1",
+          "name_tiles": "17 f1 43 2a 7f 7f 7f 7f 7f 7f 7f 7f 7f",
+          "qty_tiles": "f1 7f f7 7f",
+          "effective_id": "0x00",
+          "effective_qty": 1,
+          "effective_qty_var": "wCurMapHeader",
+          "window": [
+            {
+              "index": 34,
+              "name_text": "?????",
+              "qty_text": ""
+            },
+            {
+              "index": 35,
+              "name_text": "MASTER BALL",
+              "qty_text": "× 0"
+            },
+            {
+              "index": 36,
+              "name_text": "<17>×<43><2A>",
+              "qty_text": "× 1"
+            },
+            {
+              "index": 37,
+              "name_text": "POKé BALL",
+              "qty_text": "× 4"
+            }
+          ],
+          "prompts_on_the_way": []
+        },
+        {
+          "index_from_top": 37,
+          "row_1based": 38,
+          "name_text": "POKé BALL",
+          "qty_text": "× 4",
+          "name_tiles": "8f 8e 8a ba 7f 81 80 8b 8b 7f 7f 7f 7f",
+          "qty_tiles": "f1 7f fa 7f",
+          "effective_id": "0x04",
+          "effective_qty": 4,
+          "effective_qty_var": "wCurMapWidth",
+          "window": [
+            {
+              "index": 35,
+              "name_text": "MASTER BALL",
+              "qty_text": "× 0"
+            },
+            {
+              "index": 36,
+              "name_text": "<17>×<43><2A>",
+              "qty_text": "× 1"
+            },
+            {
+              "index": 37,
+              "name_text": "POKé BALL",
+              "qty_text": "× 4"
+            },
+            {
+              "index": 38,
+              "name_text": "ITEMFINDER",
+              "qty_text": ""
+            }
+          ],
+          "prompts_on_the_way": []
+        },
+        {
+          "index_from_top": 38,
+          "row_1based": 39,
+          "name_text": "ITEMFINDER",
+          "qty_text": "",
+          "name_tiles": "88 93 84 8c 85 88 8d 83 84 91 7f 7f 7f",
+          "qty_tiles": "7f 7f 7f 7f",
+          "effective_id": "0x47",
+          "effective_qty": 65,
+          "effective_qty_var": "wCurMapDataPtr+0x01",
+          "window": [
+            {
+              "index": 36,
+              "name_text": "<17>×<43><2A>",
+              "qty_text": "× 1"
+            },
+            {
+              "index": 37,
+              "name_text": "POKé BALL",
+              "qty_text": "× 4"
+            },
+            {
+              "index": 38,
+              "name_text": "ITEMFINDER",
+              "qty_text": ""
+            },
+            {
+              "index": 39,
+              "name_text": "BICYCLE",
+              "qty_text": ""
+            }
+          ],
+          "prompts_on_the_way": []
+        }
+      ],
+      "slots_after_swap": [
+        {
+          "index": 22,
+          "id_addr": "$D349",
+          "id": "0x01",
+          "qty_addr": "$D34A",
+          "qty": 0
+        },
+        {
+          "index": 35,
+          "id_addr": "$D363",
+          "id": "0xE6",
+          "qty_addr": "$D364",
+          "qty": 127
+        }
+      ],
+      "swap": {
+        "game_diff_vars": [
+          {
+            "var": "wRivalName",
+            "from": "$D349",
+            "to": "$D34A",
+            "n": 2,
+            "before": [
+              "0x7F",
+              "0xE6"
+            ],
+            "after": [
+              "0x00",
+              "0x01"
+            ]
+          },
+          {
+            "var": "wXBlockCoord",
+            "from": "$D363",
+            "to": "$D363",
+            "n": 1,
+            "before": [
+              "0x01"
+            ],
+            "after": [
+              "0xE6"
+            ]
+          },
+          {
+            "var": "wLastMap",
+            "from": "$D364",
+            "to": "$D364",
+            "n": 1,
+            "before": [
+              "0x00"
+            ],
+            "after": [
+              "0x7F"
+            ]
+          }
+        ],
+        "game_diff": [
+          {
+            "addr": "$D349",
+            "name": "wRivalName",
+            "before": "0xE6",
+            "after": "0x01",
+            "var": "wRivalName"
+          },
+          {
+            "addr": "$D34A",
+            "name": "wRivalName+0x01",
+            "before": "0x7F",
+            "after": "0x00",
+            "var": "wRivalName+0x01"
+          },
+          {
+            "addr": "$D363",
+            "name": "wXBlockCoord",
+            "before": "0x01",
+            "after": "0xE6",
+            "var": "wXBlockCoord"
+          },
+          {
+            "addr": "$D364",
+            "name": "wLastMap",
+            "before": "0x00",
+            "after": "0x7F",
+            "var": "wLastMap"
+          }
+        ],
+        "excluded_summary": {
+          "audio": {
+            "bytes": 15,
+            "vars": {
+              "wChannelCommandPointers": 4,
+              "wChannelFlags1": 1,
+              "wChannelVibratoDelayCounters": 1,
+              "wChannelVibratoRates": 1,
+              "wChannelFrequencyLowBytes": 3,
+              "wChannelNoteDelayCounters": 3,
+              "wChannelOctaves": 2
+            }
+          },
+          "tilemap": {
+            "bytes": 39,
+            "vars": {
+              "wTileMap": 39
+            }
+          },
+          "menu/text/battle work RAM": {
+            "bytes": 28,
+            "vars": {
+              "wListScrollOffset": 1,
+              "wPredefBC": 1,
+              "wBattleMenuCurrentPP": 4,
+              "wStatusScreenCurrentPP": 2,
+              "wPPUpCountAndMaxPP": 5,
+              "wNormalMaxPPList": 2,
+              "wEvoDataBufferEnd": 7,
+              "wCurItem": 1,
+              "wMaxItemQuantity": 1,
+              "wCurSpecies": 1,
+              "wCalculateWhoseStats": 1,
+              "wIsKeyItem": 1,
+              "wIgnoreInputCounter": 1
+            }
+          },
+          "play time": {
+            "bytes": 2,
+            "vars": {
+              "wPlayTimeSeconds": 1,
+              "wPlayTimeFrames": 1
+            }
+          },
+          "CGB palette state": {
+            "bytes": 13,
+            "vars": {
+              "wBGPPalsBuffer": 13
+            }
+          }
+        }
+      },
+      "swap_screen": [
+        "····················",
+        "···········        ·",
+        "····················",
+        "·····              ·",
+        "····· HM03         ·",
+        "·····              ·",
+        "····· ?????        ·",
+        "·····              ·",
+        "·····▶TM30         ·",
+        "·····         ×·7  ·",
+        "····· ·×··         ·",
+        "·····         × 1 ▼·",
+        "····················",
+        "····················",
+        "····················",
+        "····················",
+        "····················",
+        "····················"
+      ],
+      "swap_screenshot": "results/e7_real_after_swap.png",
+      "rows_after_swap": [
+        {
+          "index_from_top": 22,
+          "row_1based": 23,
+          "name_text": "MASTER BALL",
+          "qty_text": "× 0",
+          "name_tiles": "8c 80 92 93 84 91 7f 81 80 8b 8b 7f 7f",
+          "qty_tiles": "f1 7f f6 7f",
+          "effective_id": "0x01",
+          "effective_qty": 0,
+          "effective_qty_var": "wRivalName+0x01",
+          "window": [
+            {
+              "index": 22,
+              "name_text": "MASTER BALL",
+              "qty_text": "× 0"
+            },
+            {
+              "index": 23,
+              "name_text": "ETHER",
+              "qty_text": "× 0"
+            },
+            {
+              "index": 24,
+              "name_text": "<17>×<43><2A>",
+              "qty_text": "× 0"
+            },
+            {
+              "index": 25,
+              "name_text": "<17>×<43><2A>",
+              "qty_text": "× 0"
+            }
+          ],
+          "prompts_on_the_way": [],
+          "screenshot": "results/e7_real_after_row022.png"
+        },
+        {
+          "index_from_top": 35,
+          "row_1based": 36,
+          "name_text": "TM30",
+          "qty_text": "×<02>7",
+          "name_tiles": "93 8c f9 f6 7f 7f 7f 7f 7f 7f 7f 7f 7f",
+          "qty_tiles": "f1 02 fd 7f",
+          "effective_id": "0xE6",
+          "effective_qty": 127,
+          "effective_qty_var": "wLastMap",
+          "window": [
+            {
+              "index": 33,
+              "name_text": "HM03",
+              "qty_text": ""
+            },
+            {
+              "index": 34,
+              "name_text": "?????",
+              "qty_text": ""
+            },
+            {
+              "index": 35,
+              "name_text": "TM30",
+              "qty_text": "×<02>7"
+            },
+            {
+              "index": 36,
+              "name_text": "<17>×<43><2A>",
+              "qty_text": "× 1"
+            }
+          ],
+          "prompts_on_the_way": [],
+          "screenshot": "results/e7_real_after_row035.png"
+        }
+      ],
+      "chooser_view": {
+        "replay": "view only, from the state just before the toss",
+        "up_presses": 8,
+        "wItemQuantity": 9,
+        "screen": [
+          "····················",
+          "···········        ·",
+          "····················",
+          "·····              ·",
+          "····· HM03         ·",
+          "·····              ·",
+          "····· ?????        ·",
+          "·····              ·",
+          "·····▷TM30         ·",
+          "·····         ×·····",
+          "····· ·×··   ···×09·",
+          "·····        · ·····",
+          "··············     ·",
+          "··············▷TOSS·",
+          "····················",
+          "····················",
+          "····················",
+          "····················"
+        ],
+        "screenshot": "results/e7_real_chooser.png"
+      },
+      "toss": {
+        "list_index": 35,
+        "id_addr": "$D363",
+        "qty_addr": "$D364",
+        "id_before": "0xE6",
+        "qty_before": 127,
+        "toss": 9,
+        "threw_away_screen": [
+          "····················",
+          "···········        ·",
+          "····················",
+          "·····              ·",
+          "····· HM03         ·",
+          "·····              ·",
+          "····· ?????        ·",
+          "·····              ·",
+          "·····▷TM30         ·",
+          "·····         ×·····",
+          "····· ·×··   ···×09·",
+          "·····        · ·····",
+          "····················",
+          "·                  ·",
+          "·Threw away        ·",
+          "·                  ·",
+          "·TM30.            ▼·",
+          "····················"
+        ],
+        "chooser_at_n": {
+          "wItemQuantity": 9,
+          "wMaxItemQuantity": 127,
+          "tiles_15_10": "7c f1 f6 ff",
+          "text": "<7C>×09"
+        },
+        "prompt_log": [],
+        "id_after": "0xE6",
+        "qty_after": 118,
+        "tossable": true,
+        "refused_too_important": false,
+        "game_diff_vars": [
+          {
+            "var": "wLastMap",
+            "from": "$D364",
+            "to": "$D364",
+            "n": 1,
+            "before": [
+              "0x7F"
+            ],
+            "after": [
+              "0x76"
+            ]
+          }
+        ],
+        "game_diff": [
+          {
+            "addr": "$D364",
+            "name": "wLastMap",
+            "before": "0x7F",
+            "after": "0x76",
+            "var": "wLastMap"
+          }
+        ],
+        "excluded_summary": {
+          "audio": {
+            "bytes": 7,
+            "vars": {
+              "wChannelCommandPointers": 3,
+              "wChannelFlags1": 1,
+              "wChannelVibratoRates": 1,
+              "wChannelFrequencyLowBytes": 1,
+              "wChannelOctaves": 1
+            }
+          },
+          "tilemap": {
+            "bytes": 2,
+            "vars": {
+              "wTileMap": 2
+            }
+          },
+          "menu/text/battle work RAM": {
+            "bytes": 25,
+            "vars": {
+              "wBagSavedMenuItem": 1,
+              "wHPBarTempHP": 5,
+              "wHPBarHPDifference": 8,
+              "wAIItem": 1,
+              "wUsedItemOnWhichPokemon": 1,
+              "wPartyMenuBlkPacket": 1,
+              "wExpAmountGained": 2,
+              "wGainBoostedExp": 3,
+              "wItemQuantity": 1,
+              "wMenuExitMethod": 1,
+              "wIgnoreInputCounter": 1
+            }
+          },
+          "play time": {
+            "bytes": 2,
+            "vars": {
+              "wPlayTimeSeconds": 1,
+              "wPlayTimeFrames": 1
+            }
+          },
+          "CGB palette state": {
+            "bytes": 17,
+            "vars": {
+              "wCGBBasePalPointers": 2,
+              "wBGPPalsBuffer": 15
+            }
+          }
+        }
+      },
+      "toss_screenshot": "results/e7_real_after_toss.png",
+      "after_close": {
+        "wPartyCount": "0xFF",
+        "wNumBagItems": "0xFF",
+        "dex_seen": 128,
+        "dex_owned": 88,
+        "wCurMap": "0x25",
+        "wLastMap": "0x76",
+        "wCurMapTileset": "0x01",
+        "wXCoord": 7,
+        "wYCoord": 1,
+        "wNumberOfWarps": 3,
+        "wWarpEntries[0:12]": "07 02 00 ff 07 03 00 ff 01 07 00 26",
+        "wDestinationWarpID": "0x02",
+        "wPalPacket+1": "0x00",
+        "wDefaultPaletteCommand": "0x09",
+        "wOnSGB": 1,
+        "wRivalName": "01 00 50 00 00 00 00 00 00 00 00",
+        "wPlayerMoney": "00 30 00",
+        "owned": 88,
+        "seen": 128
+      },
+      "route_diff": {
+        "game_diff_vars": [
+          {
+            "var": "wRivalName",
+            "from": "$D349",
+            "to": "$D34A",
+            "n": 2,
+            "before": [
+              "0x7F",
+              "0xE6"
+            ],
+            "after": [
+              "0x00",
+              "0x01"
+            ]
+          },
+          {
+            "var": "wXBlockCoord",
+            "from": "$D363",
+            "to": "$D363",
+            "n": 1,
+            "before": [
+              "0x01"
+            ],
+            "after": [
+              "0xE6"
+            ]
+          },
+          {
+            "var": "wLastMap",
+            "from": "$D364",
+            "to": "$D364",
+            "n": 1,
+            "before": [
+              "0x00"
+            ],
+            "after": [
+              "0x76"
+            ]
+          }
+        ],
+        "game_diff": [
+          {
+            "addr": "$D349",
+            "name": "wRivalName",
+            "before": "0xE6",
+            "after": "0x01",
+            "var": "wRivalName"
+          },
+          {
+            "addr": "$D34A",
+            "name": "wRivalName+0x01",
+            "before": "0x7F",
+            "after": "0x00",
+            "var": "wRivalName+0x01"
+          },
+          {
+            "addr": "$D363",
+            "name": "wXBlockCoord",
+            "before": "0x01",
+            "after": "0xE6",
+            "var": "wXBlockCoord"
+          },
+          {
+            "addr": "$D364",
+            "name": "wLastMap",
+            "before": "0x00",
+            "after": "0x76",
+            "var": "wLastMap"
+          }
+        ],
+        "excluded_summary": {
+          "audio": {
+            "bytes": 15,
+            "vars": {
+              "wChannelCommandPointers": 5,
+              "wChannelVibratoDelayCounters": 1,
+              "wChannelVibratoRates": 1,
+              "wChannelFrequencyLowBytes": 3,
+              "wChannelNoteDelayCounters": 3,
+              "wChannelOctaves": 1,
+              "wChannelVolumes": 1
+            }
+          },
+          "sprite state": {
+            "bytes": 1,
+            "vars": {
+              "wSprite01StateData2MovementDelay": 1
+            }
+          },
+          "menu/text/battle work RAM": {
+            "bytes": 76,
+            "vars": {
+              "wCurrentMenuItem": 1,
+              "wLastMenuItem": 1,
+              "wBagSavedMenuItem": 1,
+              "wBattleAndStartSavedMenuItem": 1,
+              "wMenuCursorLocation": 1,
+              "wListScrollOffset": 1,
+              "wBattleMenuCurrentPP": 4,
+              "wStatusScreenCurrentPP": 2,
+              "wPPUpCountAndMaxPP": 5,
+              "wNormalMaxPPList": 2,
+              "wEvoDataBufferEnd": 7,
+              "wSerialOtherGameboyRandomNumberListBlock": 2,
+              "wBuffer": 1,
+              "wChangeMonPicPlayerTurnSpecies": 1,
+              "wAlphabetCase": 1,
+              "wEvoCancelled": 1,
+              "wHPBarNewHP": 1,
+              "wHPBarTempHP": 12,
+              "wHPBarHPDifference": 8,
+              "wAIItem": 1,
+              "wUsedItemOnWhichPokemon": 1,
+              "wPartyMenuBlkPacket": 1,
+              "wExpAmountGained": 2,
+              "wGainBoostedExp": 3,
+              "wListPointer": 2,
+              "wUnusedNamePointer": 2,
+              "wCurItem": 1,
+              "wWhichPokemon": 1,
+              "wHPBarType": 1,
+              "wItemQuantity": 1,
+              "wMaxItemQuantity": 1,
+              "wNameListType": 1,
+              "wTextBoxID": 1,
+              "wListCount": 1,
+              "wChosenMenuItem": 1,
+              "wMenuExitMethod": 1,
+              "wIgnoreInputCounter": 1
+            }
+          },
+          "play time": {
+            "bytes": 2,
+            "vars": {
+              "wPlayTimeSeconds": 1,
+              "wPlayTimeFrames": 1
+            }
+          },
+          "CGB palette state": {
+            "bytes": 24,
+            "vars": {
+              "wCGBBasePalPointers": 2,
+              "wBGPPalsBuffer": 22
+            }
+          }
+        }
+      }
+    },
+    "door_hof": {
+      "state": "states/e7_real_after_toss.state",
+      "door": {
+        "map_changed_after_frames": 4,
+        "hooks": {
+          "WarpFound2": {
+            "wLastMap": "0x76",
+            "hWarpDestinationMap": "0xFF",
+            "wDestinationWarpID": "0x00",
+            "wWarpedFromWhichWarp": 0,
+            "wWarpedFromWhichMap": "0x26",
+            "wXCoord": 3,
+            "wYCoord": 7,
+            "wCurMap": "0x25",
+            "frame": 229
+          },
+          "WarpFound2.goBackOutside": {
+            "wLastMap": "0x76",
+            "hWarpDestinationMap": "0xFF",
+            "wDestinationWarpID": "0x00",
+            "wWarpedFromWhichWarp": 1,
+            "wWarpedFromWhichMap": "0x25",
+            "wXCoord": 3,
+            "wYCoord": 7,
+            "wCurMap": "0x25",
+            "frame": 229
+          }
+        },
+        "final_wCurMap": "0x76",
+        "is_hall_of_fame": true,
+        "key": {
+          "wPartyCount": "0xFF",
+          "wNumBagItems": "0xFF",
+          "dex_seen": 128,
+          "dex_owned": 88,
+          "wCurMap": "0x76",
+          "wLastMap": "0x76",
+          "wCurMapTileset": "0x07",
+          "wXCoord": 4,
+          "wYCoord": 2,
+          "wNumberOfWarps": 2,
+          "wWarpEntries[0:12]": "07 04 02 78 07 05 03 78 01 07 00 26",
+          "wDestinationWarpID": "0x00",
+          "wPalPacket+1": "0x00",
+          "wDefaultPaletteCommand": "0x09",
+          "wOnSGB": 1
+        },
+        "screenshot": "results/e7_real_after_door.png"
+      },
+      "hof": {
+        "seen": 128,
+        "owned": 88,
+        "reached_stats": true,
+        "has_error_word": false,
+        "rating_threshold": 90,
+        "text_ptr": "$4229",
+        "text_ptr_label": "11:DexRatingText_Own80To89",
+        "bytes_copied": 5,
+        "text_prompts": 1,
+        "hof_mon_pages": 0,
+        "money_row10": "     ¥3000",
+        "final_rows_12_17": [
+          "····················",
+          "·                  ·",
+          "·Do you like to    ·",
+          "·                  ·",
+          "·collect things?   ·",
+          "····················"
+        ],
+        "finished": true,
+        "warped_to": "0x76",
+        "rating_found": {
+          "rom_bank": 17,
+          "entry_addr": "$41E9",
+          "entry_label": "11:DexRatingsTable+0x18",
+          "threshold": 90,
+          "hDexRatingNumMonsSeen": 128,
+          "hDexRatingNumMonsOwned": 88,
+          "text_ptr": "$4229",
+          "text_ptr_label": "11:DexRatingText_Own80To89"
+        },
+        "screens": {
+          "owned": "results/e7_real_owned.png",
+          "rating": "results/e7_real_rating.png",
+          "final": "results/e7_real_final.png"
+        },
+        "owned_screen_rows_12_17": [
+          "····················",
+          "·                  ·",
+          "·POKéDEX   Seen:128·",
+          "·                  ·",
+          "·         Owned:88 ·",
+          "····················"
+        ],
+        "rating_screen_rows_12_17": [
+          "····················",
+          "·                  ·",
+          "·POKéDEX Rating:   ·",
+          "·                  ·",
+          "·                  ·",
+          "····················"
+        ],
+        "text_prompts_answered": [
+          {
+            "frame": 322,
+            "rows_12_17": [
+              "····················",
+              "·                  ·",
+              "·Wonderful!        ·",
+              "·                  ·",
+              "·Do you like to   ▼·",
+              "····················"
+            ]
+          }
+        ]
+      }
+    },
+    "after_toss_model": {
+      "mismatch_except_wStatusFlags5": [],
+      "mismatch_wStatusFlags5": []
+    }
+  },
+  "summary": {
+    "tag": "real",
+    "name": "e6 7f",
+    "name_text": "? ",
+    "party_steps": [
+      {
+        "pair": [
+          3,
+          6
+        ],
+        "first_pick": {
+          "cursor_started_at": 0,
+          "moves": 3,
+          "direction": "down"
+        },
+        "second_pick": {
+          "cursor_started_at": 3,
+          "moves": 3,
+          "direction": "down"
+        },
+        "after": {
+          "wCurrentMenuItem": 6,
+          "wMenuItemToSwap": 0,
+          "menu_still_open": true,
+          "owned": 88,
+          "seen": 0,
+          "predicted_owned": 88,
+          "predicted_seen": 0
+        },
+        "model_mismatch": 0
+      },
+      {
+        "pair": [
+          8,
+          9
+        ],
+        "first_pick": {
+          "cursor_started_at": 6,
+          "moves": 2,
+          "direction": "down"
+        },
+        "second_pick": {
+          "cursor_started_at": 8,
+          "moves": 1,
+          "direction": "down"
+        },
+        "after": {
+          "wCurrentMenuItem": 9,
+          "wMenuItemToSwap": 0,
+          "menu_still_open": true,
+          "owned": 88,
+          "seen": 128,
+          "predicted_owned": 88,
+          "predicted_seen": 128
+        },
+        "model_mismatch": 0
+      }
+    ],
+    "total_cursor_moves": 9,
+    "after_party": {
+      "owned": 88,
+      "seen": 128,
+      "wNumBagItems": "0xFF",
+      "index22": "E6 7F",
+      "index35": "01 00",
+      "wLastMap": "0x00",
+      "wRivalName": "e6 7f 50 00 00 00 00 00 00 00 00"
+    },
+    "after_party_model_mismatch": 0,
+    "after_toss_model_mismatch": 0,
+    "bag": {
+      "rows_before_swap": [
+        {
+          "index_from_top": 20,
+          "name_text": "<17>×<43><2A>",
+          "qty_text": "× 0",
+          "effective_id": "0x00",
+          "effective_qty": 0,
+          "prompts_on_the_way": []
+        },
+        {
+          "index_from_top": 21,
+          "name_text": "CARD KEY",
+          "qty_text": "",
+          "effective_id": "0x30",
+          "effective_qty": 0,
+          "prompts_on_the_way": []
+        },
+        {
+          "index_from_top": 22,
+          "name_text": "TM30",
+          "qty_text": "×<02>7",
+          "effective_id": "0xE6",
+          "effective_qty": 127,
+          "prompts_on_the_way": []
+        },
+        {
+          "index_from_top": 23,
+          "name_text": "ETHER",
+          "qty_text": "× 0",
+          "effective_id": "0x50",
+          "effective_qty": 0,
+          "prompts_on_the_way": []
+        },
+        {
+          "index_from_top": 24,
+          "name_text": "<17>×<43><2A>",
+          "qty_text": "× 0",
+          "effective_id": "0x00",
+          "effective_qty": 0,
+          "prompts_on_the_way": []
+        },
+        {
+          "index_from_top": 25,
+          "name_text": "<17>×<43><2A>",
+          "qty_text": "× 0",
+          "effective_id": "0x00",
+          "effective_qty": 0,
+          "prompts_on_the_way": []
+        },
+        {
+          "index_from_top": 33,
+          "name_text": "HM03",
+          "qty_text": "",
+          "effective_id": "0xC6",
+          "effective_qty": 1,
+          "prompts_on_the_way": []
+        },
+        {
+          "index_from_top": 34,
+          "name_text": "?????",
+          "qty_text": "",
+          "effective_id": "0x07",
+          "effective_qty": 1,
+          "prompts_on_the_way": []
+        },
+        {
+          "index_from_top": 35,
+          "name_text": "MASTER BALL",
+          "qty_text": "× 0",
+          "effective_id": "0x01",
+          "effective_qty": 0,
+          "prompts_on_the_way": []
+        },
+        {
+          "index_from_top": 36,
+          "name_text": "<17>×<43><2A>",
+          "qty_text": "× 1",
+          "effective_id": "0x00",
+          "effective_qty": 1,
+          "prompts_on_the_way": []
+        },
+        {
+          "index_from_top": 37,
+          "name_text": "POKé BALL",
+          "qty_text": "× 4",
+          "effective_id": "0x04",
+          "effective_qty": 4,
+          "prompts_on_the_way": []
+        },
+        {
+          "index_from_top": 38,
+          "name_text": "ITEMFINDER",
+          "qty_text": "",
+          "effective_id": "0x47",
+          "effective_qty": 65,
+          "prompts_on_the_way": []
+        }
+      ],
+      "prompts_while_scrolling": 0,
+      "slots_after_swap": [
+        {
+          "index": 22,
+          "id_addr": "$D349",
+          "id": "0x01",
+          "qty_addr": "$D34A",
+          "qty": 0
+        },
+        {
+          "index": 35,
+          "id_addr": "$D363",
+          "id": "0xE6",
+          "qty_addr": "$D364",
+          "qty": 127
+        }
+      ],
+      "toss_n": 9,
+      "tossable": true,
+      "refused_too_important": false,
+      "chooser_text": "<7C>×09",
+      "toss_game_diff_vars": [
+        "wLastMap"
+      ],
+      "wLastMap_after": "0x76",
+      "swap_error": null
+    },
+    "hof": {
+      "final_wCurMap": "0x76",
+      "hof_owned": 88,
+      "hof_seen": 128,
+      "has_error_word": false,
+      "rating_text": "11:DexRatingText_Own80To89",
+      "text_prompts": 1,
+      "money": "     ¥3000",
+      "final_rows_12_17": [
+        "····················",
+        "·                  ·",
+        "·Do you like to    ·",
+        "·                  ·",
+        "·collect things?   ·",
+        "····················"
+      ],
+      "error": null
+    }
+  },
+  "vs_simulation": {
+    "sim": {
+      "party_after": [
+        {
+          "wCurrentMenuItem": 6,
+          "wMenuItemToSwap": 0,
+          "menu_still_open": true,
+          "owned": 88,
+          "seen": 0,
+          "predicted_owned": 88,
+          "predicted_seen": 0
+        },
+        {
+          "wCurrentMenuItem": 9,
+          "wMenuItemToSwap": 0,
+          "menu_still_open": true,
+          "owned": 88,
+          "seen": 128,
+          "predicted_owned": 88,
+          "predicted_seen": 128
+        }
+      ],
+      "party_moves": [
+        [
+          3,
+          3
+        ],
+        [
+          2,
+          1
+        ]
+      ],
+      "after_party_facts": {
+        "owned": 88,
+        "seen": 128,
+        "wNumBagItems": "0xFF",
+        "index22": "E6 7F",
+        "index35": "01 00",
+        "wLastMap": "0x00"
+      },
+      "slots_after_swap": [
+        {
+          "index": 22,
+          "id_addr": "$D349",
+          "id": "0x01",
+          "qty_addr": "$D34A",
+          "qty": 0
+        },
+        {
+          "index": 35,
+          "id_addr": "$D363",
+          "id": "0xE6",
+          "qty_addr": "$D364",
+          "qty": 127
+        }
+      ],
+      "swap_game_diff": [
+        [
+          "$D349",
+          "0xE6",
+          "0x01"
+        ],
+        [
+          "$D34A",
+          "0x7F",
+          "0x00"
+        ],
+        [
+          "$D363",
+          "0x01",
+          "0xE6"
+        ],
+        [
+          "$D364",
+          "0x00",
+          "0x7F"
+        ]
+      ],
+      "toss_game_diff": [
+        [
+          "$D364",
+          "0x7F",
+          "0x76"
+        ]
+      ],
+      "rows_before_swap": [
+        [
+          20,
+          "<17>×<43><2A>",
+          "× 0",
+          []
+        ],
+        [
+          21,
+          "CARD KEY",
+          "",
+          []
+        ],
+        [
+          22,
+          "TM30",
+          "×<02>7",
+          []
+        ],
+        [
+          23,
+          "ETHER",
+          "× 0",
+          []
+        ],
+        [
+          24,
+          "<17>×<43><2A>",
+          "× 0",
+          []
+        ],
+        [
+          25,
+          "<17>×<43><2A>",
+          "× 0",
+          []
+        ],
+        [
+          33,
+          "HM03",
+          "",
+          []
+        ],
+        [
+          34,
+          "?????",
+          "",
+          []
+        ],
+        [
+          35,
+          "MASTER BALL",
+          "× 0",
+          []
+        ],
+        [
+          36,
+          "<17>×<43><2A>",
+          "× 1",
+          []
+        ],
+        [
+          37,
+          "POKé BALL",
+          "× 4",
+          []
+        ],
+        [
+          38,
+          "ITEMFINDER",
+          "",
+          []
+        ]
+      ],
+      "chooser_text": "<7C>×09",
+      "after_close_wLastMap": "0x76",
+      "after_close_wRivalName": "01 00 50 00 00 00 00 00 00 00 00",
+      "hof": {
+        "final_wCurMap": "0x76",
+        "hof_owned": 88,
+        "hof_seen": 128,
+        "has_error_word": false,
+        "rating_text": "11:DexRatingText_Own80To89",
+        "text_prompts": 1,
+        "money": "     ¥3000",
+        "final_rows_12_17": [
+          "····················",
+          "·                  ·",
+          "·Do you like to    ·",
+          "·                  ·",
+          "·collect things?   ·",
+          "····················"
+        ],
+        "error": null
+      }
+    },
+    "real": {
+      "party_after": [
+        {
+          "wCurrentMenuItem": 6,
+          "wMenuItemToSwap": 0,
+          "menu_still_open": true,
+          "owned": 88,
+          "seen": 0,
+          "predicted_owned": 88,
+          "predicted_seen": 0
+        },
+        {
+          "wCurrentMenuItem": 9,
+          "wMenuItemToSwap": 0,
+          "menu_still_open": true,
+          "owned": 88,
+          "seen": 128,
+          "predicted_owned": 88,
+          "predicted_seen": 128
+        }
+      ],
+      "party_moves": [
+        [
+          3,
+          3
+        ],
+        [
+          2,
+          1
+        ]
+      ],
+      "after_party_facts": {
+        "owned": 88,
+        "seen": 128,
+        "wNumBagItems": "0xFF",
+        "index22": "E6 7F",
+        "index35": "01 00",
+        "wLastMap": "0x00"
+      },
+      "slots_after_swap": [
+        {
+          "index": 22,
+          "id_addr": "$D349",
+          "id": "0x01",
+          "qty_addr": "$D34A",
+          "qty": 0
+        },
+        {
+          "index": 35,
+          "id_addr": "$D363",
+          "id": "0xE6",
+          "qty_addr": "$D364",
+          "qty": 127
+        }
+      ],
+      "swap_game_diff": [
+        [
+          "$D349",
+          "0xE6",
+          "0x01"
+        ],
+        [
+          "$D34A",
+          "0x7F",
+          "0x00"
+        ],
+        [
+          "$D363",
+          "0x01",
+          "0xE6"
+        ],
+        [
+          "$D364",
+          "0x00",
+          "0x7F"
+        ]
+      ],
+      "toss_game_diff": [
+        [
+          "$D364",
+          "0x7F",
+          "0x76"
+        ]
+      ],
+      "rows_before_swap": [
+        [
+          20,
+          "<17>×<43><2A>",
+          "× 0",
+          []
+        ],
+        [
+          21,
+          "CARD KEY",
+          "",
+          []
+        ],
+        [
+          22,
+          "TM30",
+          "×<02>7",
+          []
+        ],
+        [
+          23,
+          "ETHER",
+          "× 0",
+          []
+        ],
+        [
+          24,
+          "<17>×<43><2A>",
+          "× 0",
+          []
+        ],
+        [
+          25,
+          "<17>×<43><2A>",
+          "× 0",
+          []
+        ],
+        [
+          33,
+          "HM03",
+          "",
+          []
+        ],
+        [
+          34,
+          "?????",
+          "",
+          []
+        ],
+        [
+          35,
+          "MASTER BALL",
+          "× 0",
+          []
+        ],
+        [
+          36,
+          "<17>×<43><2A>",
+          "× 1",
+          []
+        ],
+        [
+          37,
+          "POKé BALL",
+          "× 4",
+          []
+        ],
+        [
+          38,
+          "ITEMFINDER",
+          "",
+          []
+        ]
+      ],
+      "chooser_text": "<7C>×09",
+      "after_close_wLastMap": "0x76",
+      "after_close_wRivalName": "01 00 50 00 00 00 00 00 00 00 00",
+      "hof": {
+        "final_wCurMap": "0x76",
+        "hof_owned": 88,
+        "hof_seen": 128,
+        "has_error_word": false,
+        "rating_text": "11:DexRatingText_Own80To89",
+        "text_prompts": 1,
+        "money": "     ¥3000",
+        "final_rows_12_17": [
+          "····················",
+          "·                  ·",
+          "·Do you like to    ·",
+          "·                  ·",
+          "·collect things?   ·",
+          "····················"
+        ],
+        "error": null
+      }
+    },
+    "equal": {
+      "party_after": true,
+      "party_moves": true,
+      "after_party_facts": true,
+      "slots_after_swap": true,
+      "swap_game_diff": true,
+      "toss_game_diff": true,
+      "rows_before_swap": true,
+      "chooser_text": true,
+      "after_close_wLastMap": true,
+      "after_close_wRivalName": true,
+      "hof": true
+    }
+  },
+  "states": {
+    "e7_real_before_save.state": "1b5e5f9564ae7fea9ee83161522a91bc91a7f68d",
+    "e7_real_state_5c.state": "4926af6730f6f67559e7ce574f9c91736d906b4c",
+    "e7_real_after_toss.state": "01da607686e685d1b07267a2875d66a29b666d31"
+  }
+}

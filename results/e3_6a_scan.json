@@ -1,0 +1,1829 @@
+{
+  "cursor_rows": [
+    {
+      "row": 0,
+      "display_slot": 0,
+      "name_text": "CANCEL",
+      "qty_text": "",
+      "name_tiles": "82 80 8d 82 84 8b 7f 7f 7f 7f 7f 7f 7f",
+      "qty_tiles": "7f 7f 7f 7f",
+      "display_id_addr": "$D31D",
+      "display_id": "0xFF",
+      "display_qty_addr": "$D31E",
+      "display_qty": 255,
+      "display_item": "(end 0xFF)",
+      "effective_slot": 0,
+      "effective_id_addr": "$D31D",
+      "effective_id_var": "wBagItems",
+      "effective_id_name": "wBagItems",
+      "effective_id": "0xFF",
+      "effective_qty_addr": "$D31E",
+      "effective_qty_var": "wBagItems+0x01",
+      "effective_qty_name": "wBagItems+0x01",
+      "effective_qty": 255,
+      "display_equals_effective": true
+    },
+    {
+      "row": 1,
+      "display_slot": 1,
+      "name_text": "",
+      "qty_text": "",
+      "name_tiles": "7f 7f 7f 7f 7f 7f 7f 7f 7f 7f 7f 7f 7f",
+      "qty_tiles": "7f 7f 7f 7f",
+      "display_id_addr": "$D31F",
+      "display_id": "0xFF",
+      "display_qty_addr": "$D320",
+      "display_qty": 255,
+      "display_item": "(end 0xFF)",
+      "effective_slot": 1,
+      "effective_id_addr": "$D31F",
+      "effective_id_var": "wBagItems+0x02",
+      "effective_id_name": "wBagItems+0x02",
+      "effective_id": "0xFF",
+      "effective_qty_addr": "$D320",
+      "effective_qty_var": "wBagItems+0x03",
+      "effective_qty_name": "wBagItems+0x03",
+      "effective_qty": 255,
+      "display_equals_effective": true
+    },
+    {
+      "row": 2,
+      "display_slot": 2,
+      "name_text": "",
+      "qty_text": "",
+      "name_tiles": "7f 7f 7f 7f 7f 7f 7f 7f 7f 7f 7f 7f 7f",
+      "qty_tiles": "7f 7f 7f 7f",
+      "display_id_addr": "$D321",
+      "display_id": "0xFF",
+      "display_qty_addr": "$D322",
+      "display_qty": 0,
+      "display_item": "(end 0xFF)",
+      "effective_slot": 2,
+      "effective_id_addr": "$D321",
+      "effective_id_var": "wBagItems+0x04",
+      "effective_id_name": "wBagItems+0x04",
+      "effective_id": "0xFF",
+      "effective_qty_addr": "$D322",
+      "effective_qty_var": "wBagItems+0x05",
+      "effective_qty_name": "wBagItems+0x05",
+      "effective_qty": 0,
+      "display_equals_effective": true
+    },
+    {
+      "row": 2,
+      "display_slot": 3,
+      "name_text": "",
+      "qty_text": "",
+      "name_tiles": "7f 7f 7f 7f 7f 7f 7f 7f 7f 7f 7f 7f 7f",
+      "qty_tiles": "7f 7f 7f 7f",
+      "display_id_addr": "$D323",
+      "display_id": "0x00",
+      "display_qty_addr": "$D324",
+      "display_qty": 0,
+      "display_item": "glitch",
+      "effective_slot": 3,
+      "effective_id_addr": "$D323",
+      "effective_id_var": "wBagItems+0x06",
+      "effective_id_name": "wBagItems+0x06",
+      "effective_id": "0x00",
+      "effective_qty_addr": "$D324",
+      "effective_qty_var": "wBagItems+0x07",
+      "effective_qty_name": "wBagItems+0x07",
+      "effective_qty": 0,
+      "display_equals_effective": true
+    },
+    {
+      "row": 2,
+      "display_slot": 4,
+      "name_text": "",
+      "qty_text": "",
+      "name_tiles": "7f 7f 7f 7f 7f 7f 7f 7f 7f 7f 7f 7f 7f",
+      "qty_tiles": "7f 7f 7f 7f",
+      "display_id_addr": "$D325",
+      "display_id": "0x00",
+      "display_qty_addr": "$D326",
+      "display_qty": 0,
+      "display_item": "glitch",
+      "effective_slot": 4,
+      "effective_id_addr": "$D325",
+      "effective_id_var": "wBagItems+0x08",
+      "effective_id_name": "wBagItems+0x08",
+      "effective_id": "0x00",
+      "effective_qty_addr": "$D326",
+      "effective_qty_var": "wBagItems+0x09",
+      "effective_qty_name": "wBagItems+0x09",
+      "effective_qty": 0,
+      "display_equals_effective": true
+    },
+    {
+      "row": 2,
+      "display_slot": 5,
+      "name_text": "<17>×<43><2A>",
+      "qty_text": "× 0",
+      "name_tiles": "17 f1 43 2a 7f 7f 7f 7f 7f 7f 7f 7f 7f",
+      "qty_tiles": "f1 7f f6 7f",
+      "display_id_addr": "$D327",
+      "display_id": "0x00",
+      "display_qty_addr": "$D328",
+      "display_qty": 0,
+      "display_item": "glitch",
+      "effective_slot": 5,
+      "effective_id_addr": "$D327",
+      "effective_id_var": "wBagItems+0x0A",
+      "effective_id_name": "wBagItems+0x0A",
+      "effective_id": "0x00",
+      "effective_qty_addr": "$D328",
+      "effective_qty_var": "wBagItems+0x0B",
+      "effective_qty_name": "wBagItems+0x0B",
+      "effective_qty": 0,
+      "display_equals_effective": true
+    },
+    {
+      "row": 2,
+      "display_slot": 6,
+      "name_text": "<17>×<43><2A>",
+      "qty_text": "× 0",
+      "name_tiles": "17 f1 43 2a 7f 7f 7f 7f 7f 7f 7f 7f 7f",
+      "qty_tiles": "f1 7f f6 7f",
+      "display_id_addr": "$D329",
+      "display_id": "0x00",
+      "display_qty_addr": "$D32A",
+      "display_qty": 0,
+      "display_item": "glitch",
+      "effective_slot": 6,
+      "effective_id_addr": "$D329",
+      "effective_id_var": "wBagItems+0x0C",
+      "effective_id_name": "wBagItems+0x0C",
+      "effective_id": "0x00",
+      "effective_qty_addr": "$D32A",
+      "effective_qty_var": "wBagItems+0x0D",
+      "effective_qty_name": "wBagItems+0x0D",
+      "effective_qty": 0,
+      "display_equals_effective": true
+    },
+    {
+      "row": 2,
+      "display_slot": 7,
+      "name_text": "<17>×<43><2A>",
+      "qty_text": "× 0",
+      "name_tiles": "17 f1 43 2a 7f 7f 7f 7f 7f 7f 7f 7f 7f",
+      "qty_tiles": "f1 7f f6 7f",
+      "display_id_addr": "$D32B",
+      "display_id": "0x00",
+      "display_qty_addr": "$D32C",
+      "display_qty": 0,
+      "display_item": "glitch",
+      "effective_slot": 7,
+      "effective_id_addr": "$D32B",
+      "effective_id_var": "wBagItems+0x0E",
+      "effective_id_name": "wBagItems+0x0E",
+      "effective_id": "0x00",
+      "effective_qty_addr": "$D32C",
+      "effective_qty_var": "wBagItems+0x0F",
+      "effective_qty_name": "wBagItems+0x0F",
+      "effective_qty": 0,
+      "display_equals_effective": true
+    },
+    {
+      "row": 2,
+      "display_slot": 8,
+      "name_text": "<17>×<43><2A>",
+      "qty_text": "× 0",
+      "name_tiles": "17 f1 43 2a 7f 7f 7f 7f 7f 7f 7f 7f 7f",
+      "qty_tiles": "f1 7f f6 7f",
+      "display_id_addr": "$D32D",
+      "display_id": "0x00",
+      "display_qty_addr": "$D32E",
+      "display_qty": 0,
+      "display_item": "glitch",
+      "effective_slot": 8,
+      "effective_id_addr": "$D32D",
+      "effective_id_var": "wBagItems+0x10",
+      "effective_id_name": "wBagItems+0x10",
+      "effective_id": "0x00",
+      "effective_qty_addr": "$D32E",
+      "effective_qty_var": "wBagItems+0x11",
+      "effective_qty_name": "wBagItems+0x11",
+      "effective_qty": 0,
+      "display_equals_effective": true
+    },
+    {
+      "row": 2,
+      "display_slot": 9,
+      "name_text": "<17>×<43><2A>",
+      "qty_text": "× 0",
+      "name_tiles": "17 f1 43 2a 7f 7f 7f 7f 7f 7f 7f 7f 7f",
+      "qty_tiles": "f1 7f f6 7f",
+      "display_id_addr": "$D32F",
+      "display_id": "0x00",
+      "display_qty_addr": "$D330",
+      "display_qty": 0,
+      "display_item": "glitch",
+      "effective_slot": 9,
+      "effective_id_addr": "$D32F",
+      "effective_id_var": "wBagItems+0x12",
+      "effective_id_name": "wBagItems+0x12",
+      "effective_id": "0x00",
+      "effective_qty_addr": "$D330",
+      "effective_qty_var": "wBagItems+0x13",
+      "effective_qty_name": "wBagItems+0x13",
+      "effective_qty": 0,
+      "display_equals_effective": true
+    },
+    {
+      "row": 2,
+      "display_slot": 10,
+      "name_text": "<17>×<43><2A>",
+      "qty_text": "× 0",
+      "name_tiles": "17 f1 43 2a 7f 7f 7f 7f 7f 7f 7f 7f 7f",
+      "qty_tiles": "f1 7f f6 7f",
+      "display_id_addr": "$D331",
+      "display_id": "0x00",
+      "display_qty_addr": "$D332",
+      "display_qty": 0,
+      "display_item": "glitch",
+      "effective_slot": 10,
+      "effective_id_addr": "$D331",
+      "effective_id_var": "wBagItems+0x14",
+      "effective_id_name": "wBagItems+0x14",
+      "effective_id": "0x00",
+      "effective_qty_addr": "$D332",
+      "effective_qty_var": "wBagItems+0x15",
+      "effective_qty_name": "wBagItems+0x15",
+      "effective_qty": 0,
+      "display_equals_effective": true
+    },
+    {
+      "row": 2,
+      "display_slot": 11,
+      "name_text": "<17>×<43><2A>",
+      "qty_text": "× 0",
+      "name_tiles": "17 f1 43 2a 7f 7f 7f 7f 7f 7f 7f 7f 7f",
+      "qty_tiles": "f1 7f f6 7f",
+      "display_id_addr": "$D333",
+      "display_id": "0x00",
+      "display_qty_addr": "$D334",
+      "display_qty": 0,
+      "display_item": "glitch",
+      "effective_slot": 11,
+      "effective_id_addr": "$D333",
+      "effective_id_var": "wBagItems+0x16",
+      "effective_id_name": "wBagItems+0x16",
+      "effective_id": "0x00",
+      "effective_qty_addr": "$D334",
+      "effective_qty_var": "wBagItems+0x17",
+      "effective_qty_name": "wBagItems+0x17",
+      "effective_qty": 0,
+      "display_equals_effective": true
+    },
+    {
+      "row": 2,
+      "display_slot": 12,
+      "name_text": "<17>×<43><2A>",
+      "qty_text": "× 0",
+      "name_tiles": "17 f1 43 2a 7f 7f 7f 7f 7f 7f 7f 7f 7f",
+      "qty_tiles": "f1 7f f6 7f",
+      "display_id_addr": "$D335",
+      "display_id": "0x00",
+      "display_qty_addr": "$D336",
+      "display_qty": 0,
+      "display_item": "glitch",
+      "effective_slot": 12,
+      "effective_id_addr": "$D335",
+      "effective_id_var": "wBagItems+0x18",
+      "effective_id_name": "wBagItems+0x18",
+      "effective_id": "0x00",
+      "effective_qty_addr": "$D336",
+      "effective_qty_var": "wBagItems+0x19",
+      "effective_qty_name": "wBagItems+0x19",
+      "effective_qty": 0,
+      "display_equals_effective": true
+    },
+    {
+      "row": 2,
+      "display_slot": 13,
+      "name_text": "<17>×<43><2A>",
+      "qty_text": "× 0",
+      "name_tiles": "17 f1 43 2a 7f 7f 7f 7f 7f 7f 7f 7f 7f",
+      "qty_tiles": "f1 7f f6 7f",
+      "display_id_addr": "$D337",
+      "display_id": "0x00",
+      "display_qty_addr": "$D338",
+      "display_qty": 0,
+      "display_item": "glitch",
+      "effective_slot": 13,
+      "effective_id_addr": "$D337",
+      "effective_id_var": "wBagItems+0x1A",
+      "effective_id_name": "wBagItems+0x1A",
+      "effective_id": "0x00",
+      "effective_qty_addr": "$D338",
+      "effective_qty_var": "wBagItems+0x1B",
+      "effective_qty_name": "wBagItems+0x1B",
+      "effective_qty": 0,
+      "display_equals_effective": true
+    },
+    {
+      "row": 2,
+      "display_slot": 14,
+      "name_text": "<17>×<43><2A>",
+      "qty_text": "× 0",
+      "name_tiles": "17 f1 43 2a 7f 7f 7f 7f 7f 7f 7f 7f 7f",
+      "qty_tiles": "f1 7f f6 7f",
+      "display_id_addr": "$D339",
+      "display_id": "0x00",
+      "display_qty_addr": "$D33A",
+      "display_qty": 0,
+      "display_item": "glitch",
+      "effective_slot": 14,
+      "effective_id_addr": "$D339",
+      "effective_id_var": "wBagItems+0x1C",
+      "effective_id_name": "wBagItems+0x1C",
+      "effective_id": "0x00",
+      "effective_qty_addr": "$D33A",
+      "effective_qty_var": "wBagItems+0x1D",
+      "effective_qty_name": "wBagItems+0x1D",
+      "effective_qty": 0,
+      "display_equals_effective": true
+    },
+    {
+      "row": 2,
+      "display_slot": 15,
+      "name_text": "<17>×<43><2A>",
+      "qty_text": "× 0",
+      "name_tiles": "17 f1 43 2a 7f 7f 7f 7f 7f 7f 7f 7f 7f",
+      "qty_tiles": "f1 7f f6 7f",
+      "display_id_addr": "$D33B",
+      "display_id": "0x00",
+      "display_qty_addr": "$D33C",
+      "display_qty": 0,
+      "display_item": "glitch",
+      "effective_slot": 15,
+      "effective_id_addr": "$D33B",
+      "effective_id_var": "wBagItems+0x1E",
+      "effective_id_name": "wBagItems+0x1E",
+      "effective_id": "0x00",
+      "effective_qty_addr": "$D33C",
+      "effective_qty_var": "wBagItems+0x1F",
+      "effective_qty_name": "wBagItems+0x1F",
+      "effective_qty": 0,
+      "display_equals_effective": true
+    },
+    {
+      "row": 2,
+      "display_slot": 16,
+      "name_text": "<17>×<43><2A>",
+      "qty_text": "× 0",
+      "name_tiles": "17 f1 43 2a 7f 7f 7f 7f 7f 7f 7f 7f 7f",
+      "qty_tiles": "f1 7f f6 7f",
+      "display_id_addr": "$D33D",
+      "display_id": "0x00",
+      "display_qty_addr": "$D33E",
+      "display_qty": 0,
+      "display_item": "glitch",
+      "effective_slot": 16,
+      "effective_id_addr": "$D33D",
+      "effective_id_var": "wBagItems+0x20",
+      "effective_id_name": "wBagItems+0x20",
+      "effective_id": "0x00",
+      "effective_qty_addr": "$D33E",
+      "effective_qty_var": "wBagItems+0x21",
+      "effective_qty_name": "wBagItems+0x21",
+      "effective_qty": 0,
+      "display_equals_effective": true
+    },
+    {
+      "row": 2,
+      "display_slot": 17,
+      "name_text": "<17>×<43><2A>",
+      "qty_text": "× 0",
+      "name_tiles": "17 f1 43 2a 7f 7f 7f 7f 7f 7f 7f 7f 7f",
+      "qty_tiles": "f1 7f f6 7f",
+      "display_id_addr": "$D33F",
+      "display_id": "0x00",
+      "display_qty_addr": "$D340",
+      "display_qty": 0,
+      "display_item": "glitch",
+      "effective_slot": 17,
+      "effective_id_addr": "$D33F",
+      "effective_id_var": "wBagItems+0x22",
+      "effective_id_name": "wBagItems+0x22",
+      "effective_id": "0x00",
+      "effective_qty_addr": "$D340",
+      "effective_qty_var": "wBagItems+0x23",
+      "effective_qty_name": "wBagItems+0x23",
+      "effective_qty": 0,
+      "display_equals_effective": true
+    },
+    {
+      "row": 2,
+      "display_slot": 18,
+      "name_text": "<17>×<43><2A>",
+      "qty_text": "× 0",
+      "name_tiles": "17 f1 43 2a 7f 7f 7f 7f 7f 7f 7f 7f 7f",
+      "qty_tiles": "f1 7f f6 7f",
+      "display_id_addr": "$D341",
+      "display_id": "0x00",
+      "display_qty_addr": "$D342",
+      "display_qty": 0,
+      "display_item": "glitch",
+      "effective_slot": 18,
+      "effective_id_addr": "$D341",
+      "effective_id_var": "wBagItems+0x24",
+      "effective_id_name": "wBagItems+0x24",
+      "effective_id": "0x00",
+      "effective_qty_addr": "$D342",
+      "effective_qty_var": "wBagItems+0x25",
+      "effective_qty_name": "wBagItems+0x25",
+      "effective_qty": 0,
+      "display_equals_effective": true
+    },
+    {
+      "row": 2,
+      "display_slot": 19,
+      "name_text": "<17>×<43><2A>",
+      "qty_text": "× 0",
+      "name_tiles": "17 f1 43 2a 7f 7f 7f 7f 7f 7f 7f 7f 7f",
+      "qty_tiles": "f1 7f f6 7f",
+      "display_id_addr": "$D343",
+      "display_id": "0x00",
+      "display_qty_addr": "$D344",
+      "display_qty": 0,
+      "display_item": "glitch",
+      "effective_slot": 19,
+      "effective_id_addr": "$D343",
+      "effective_id_var": "wBagItems+0x26",
+      "effective_id_name": "wBagItems+0x26",
+      "effective_id": "0x00",
+      "effective_qty_addr": "$D344",
+      "effective_qty_var": "wBagItems+0x27",
+      "effective_qty_name": "wBagItems+0x27",
+      "effective_qty": 0,
+      "display_equals_effective": true
+    },
+    {
+      "row": 2,
+      "display_slot": 20,
+      "name_text": "<17>×<43><2A>",
+      "qty_text": "× 0",
+      "name_tiles": "17 f1 43 2a 7f 7f 7f 7f 7f 7f 7f 7f 7f",
+      "qty_tiles": "f1 7f f6 7f",
+      "display_id_addr": "$D345",
+      "display_id": "0x00",
+      "display_qty_addr": "$D346",
+      "display_qty": 0,
+      "display_item": "glitch",
+      "effective_slot": 20,
+      "effective_id_addr": "$D345",
+      "effective_id_var": "wBagItems+0x28",
+      "effective_id_name": "wBagItems+0x28",
+      "effective_id": "0x00",
+      "effective_qty_addr": "$D346",
+      "effective_qty_var": "wPlayerMoney",
+      "effective_qty_name": "wPlayerMoney",
+      "effective_qty": 0,
+      "display_equals_effective": true
+    },
+    {
+      "row": 2,
+      "display_slot": 21,
+      "name_text": "CARD KEY",
+      "qty_text": "",
+      "name_tiles": "82 80 91 83 7f 8a 84 98 7f 7f 7f 7f 7f",
+      "qty_tiles": "7f 7f 7f 7f",
+      "display_id_addr": "$D347",
+      "display_id": "0x30",
+      "display_qty_addr": "$D348",
+      "display_qty": 0,
+      "display_item": "CARD KEY",
+      "effective_slot": 21,
+      "effective_id_addr": "$D347",
+      "effective_id_var": "wPlayerMoney+0x01",
+      "effective_id_name": "wPlayerMoney+0x01",
+      "effective_id": "0x30",
+      "effective_qty_addr": "$D348",
+      "effective_qty_var": "wPlayerMoney+0x02",
+      "effective_qty_name": "wPlayerMoney+0x02",
+      "effective_qty": 0,
+      "display_equals_effective": true
+    },
+    {
+      "row": 2,
+      "display_slot": 22,
+      "name_text": "<24>¥<DA><C6><07><6F>4<34><D5>z<3E>",
+      "qty_text": "×<03>9",
+      "name_tiles": "24 f0 da c6 07 6f fa 34 d5 b9 3e 7f 7f",
+      "qty_tiles": "f1 03 ff 7f",
+      "display_id_addr": "$D349",
+      "display_id": "0x81",
+      "display_qty_addr": "$D34A",
+      "display_qty": 139,
+      "display_item": "glitch",
+      "effective_slot": 22,
+      "effective_id_addr": "$D349",
+      "effective_id_var": "wRivalName",
+      "effective_id_name": "wRivalName",
+      "effective_id": "0x81",
+      "effective_qty_addr": "$D34A",
+      "effective_qty_var": "wRivalName+0x01",
+      "effective_qty_name": "wRivalName+0x01",
+      "effective_qty": 139,
+      "display_equals_effective": true
+    },
+    {
+      "row": 2,
+      "display_slot": 23,
+      "name_text": "<17>o<48><28>",
+      "qty_text": "×<03>2",
+      "name_tiles": "17 ae 48 28 7f 7f 7f 7f 7f 7f 7f 7f 7f",
+      "qty_tiles": "f1 03 f8 7f",
+      "display_id_addr": "$D34B",
+      "display_id": "0x94",
+      "display_qty_addr": "$D34C",
+      "display_qty": 132,
+      "display_item": "glitch",
+      "effective_slot": 23,
+      "effective_id_addr": "$D34B",
+      "effective_id_var": "wRivalName+0x02",
+      "effective_id_name": "wRivalName+0x02",
+      "effective_id": "0x94",
+      "effective_qty_addr": "$D34C",
+      "effective_qty_var": "wRivalName+0x03",
+      "effective_qty_name": "wRivalName+0x03",
+      "effective_qty": 132,
+      "display_equals_effective": true
+    },
+    {
+      "row": 2,
+      "display_slot": 24,
+      "name_text": "ETHER",
+      "qty_text": "×<03>4",
+      "name_tiles": "84 93 87 84 91 7f 7f 7f 7f 7f 7f 7f 7f",
+      "qty_tiles": "f1 03 fa 7f",
+      "display_id_addr": "$D34D",
+      "display_id": "0x50",
+      "display_qty_addr": "$D34E",
+      "display_qty": 134,
+      "display_item": "ETHER",
+      "effective_slot": 24,
+      "effective_id_addr": "$D34D",
+      "effective_id_var": "wRivalName+0x04",
+      "effective_id_name": "wRivalName+0x04",
+      "effective_id": "0x50",
+      "effective_qty_addr": "$D34E",
+      "effective_qty_var": "wRivalName+0x05",
+      "effective_qty_name": "wRivalName+0x05",
+      "effective_qty": 134,
+      "display_equals_effective": true
+    },
+    {
+      "row": 2,
+      "display_slot": 25,
+      "name_text": "<26><C2>¥<DA><C6><06><6F><7E>88<38><22>¥",
+      "qty_text": "×<04>5<7A>",
+      "name_tiles": "26 c2 f0 da c6 06 6f 7e fe fe 38 22 f0",
+      "qty_tiles": "f1 04 fb 7a",
+      "display_id_addr": "$D34F",
+      "display_id": "0x80",
+      "display_qty_addr": "$D350",
+      "display_qty": 145,
+      "display_item": "glitch",
+      "effective_slot": 25,
+      "effective_id_addr": "$D34F",
+      "effective_id_var": "wRivalName+0x06",
+      "effective_id_name": "wRivalName+0x06",
+      "effective_id": "0x80",
+      "effective_qty_addr": "$D350",
+      "effective_qty_var": "wRivalName+0x07",
+      "effective_qty_name": "wRivalName+0x07",
+      "effective_qty": 145,
+      "display_equals_effective": true
+    },
+    {
+      "row": 2,
+      "display_slot": 26,
+      "name_text": "Q<10><10><10><10><10><10><10><10><10><7C>",
+      "qty_text": "×80",
+      "name_tiles": "90 10 10 10 10 10 10 10 10 10 7c 7f 7f",
+      "qty_tiles": "f1 fe f6 7f",
+      "display_id_addr": "$D351",
+      "display_id": "0x98",
+      "display_qty_addr": "$D352",
+      "display_qty": 80,
+      "display_item": "glitch",
+      "effective_slot": 26,
+      "effective_id_addr": "$D351",
+      "effective_id_var": "wRivalName+0x08",
+      "effective_id_name": "wRivalName+0x08",
+      "effective_id": "0x98",
+      "effective_qty_addr": "$D352",
+      "effective_qty_var": "wRivalName+0x09",
+      "effective_qty_name": "wRivalName+0x09",
+      "effective_qty": 80,
+      "display_equals_effective": true
+    },
+    {
+      "row": 2,
+      "display_slot": 27,
+      "name_text": "4<3D><CC><21><10><10><10><10><10><10><7C>",
+      "qty_text": "×<10>1▷",
+      "name_tiles": "fa 3d cc 21 10 10 10 10 10 10 7c 7f 7f",
+      "qty_tiles": "f1 10 f7 ec",
+      "display_id_addr": "$D353",
+      "display_id": "0x89",
+      "display_qty_addr": "$D354",
+      "display_qty": 1,
+      "display_item": "glitch",
+      "effective_slot": 27,
+      "effective_id_addr": "$D353",
+      "effective_id_var": "wRivalName+0x0A",
+      "effective_id_name": "wRivalName+0x0A",
+      "effective_id": "0x89",
+      "effective_qty_addr": "$D354",
+      "effective_qty_var": "wOptions",
+      "effective_qty_name": "wOptions",
+      "effective_qty": 1,
+      "display_equals_effective": true
+    },
+    {
+      "row": 2,
+      "display_slot": 28,
+      "name_text": "<17>×<43><2A>",
+      "qty_text": "× 0",
+      "name_tiles": "17 f1 43 2a 7f 7f 7f 7f 7f 7f 7f 7f 7f",
+      "qty_tiles": "f1 7f f6 7f",
+      "display_id_addr": "$D355",
+      "display_id": "0x00",
+      "display_qty_addr": "$D356",
+      "display_qty": 0,
+      "display_item": "glitch",
+      "effective_slot": 28,
+      "effective_id_addr": "$D355",
+      "effective_id_var": "wObtainedBadges",
+      "effective_id_name": "wObtainedBadges",
+      "effective_id": "0x00",
+      "effective_qty_addr": "$D356",
+      "effective_qty_var": "wUnusedObtainedBadges",
+      "effective_qty_name": "wUnusedObtainedBadges",
+      "effective_qty": 0,
+      "display_equals_effective": true
+    },
+    {
+      "row": 2,
+      "display_slot": 29,
+      "name_text": "MASTER BALL",
+      "qty_text": "×76",
+      "name_tiles": "8c 80 92 93 84 91 7f 81 80 8b 8b 7f 7f",
+      "qty_tiles": "f1 fd fc 7f",
+      "display_id_addr": "$D357",
+      "display_id": "0x01",
+      "display_qty_addr": "$D358",
+      "display_qty": 76,
+      "display_item": "MASTER BALL",
+      "effective_slot": 29,
+      "effective_id_addr": "$D357",
+      "effective_id_var": "wLetterPrintingDelayFlags",
+      "effective_id_name": "wLetterPrintingDelayFlags",
+      "effective_id": "0x01",
+      "effective_qty_addr": "$D358",
+      "effective_qty_var": "wPlayerID",
+      "effective_qty_name": "wPlayerID",
+      "effective_qty": 76,
+      "display_equals_effective": true,
+      "screenshot": "results/e3_6a_masterball_029.png"
+    },
+    {
+      "row": 2,
+      "display_slot": 30,
+      "name_text": "TM22",
+      "qty_text": "×<08>6",
+      "name_tiles": "93 8c f8 f8 7f 7f 7f 7f 7f 7f 7f 7f 7f",
+      "qty_tiles": "f1 08 fc 7f",
+      "display_id_addr": "$D359",
+      "display_id": "0xDE",
+      "display_qty_addr": "$D35A",
+      "display_qty": 186,
+      "display_item": "TM22",
+      "effective_slot": 30,
+      "effective_id_addr": "$D359",
+      "effective_id_var": "wPlayerID+0x01",
+      "effective_id_name": "wPlayerID+0x01",
+      "effective_id": "0xDE",
+      "effective_qty_addr": "$D35A",
+      "effective_qty_var": "wMapMusicSoundID",
+      "effective_qty_name": "wMapMusicSoundID",
+      "effective_qty": 186,
+      "display_equals_effective": true
+    },
+    {
+      "row": 2,
+      "display_slot": 31,
+      "name_text": "ULTRA BALL",
+      "qty_text": "× 0",
+      "name_tiles": "94 8b 93 91 80 7f 81 80 8b 8b 7f 7f 7f",
+      "qty_tiles": "f1 7f f6 7f",
+      "display_id_addr": "$D35B",
+      "display_id": "0x02",
+      "display_qty_addr": "$D35C",
+      "display_qty": 0,
+      "display_item": "ULTRA BALL",
+      "effective_slot": 31,
+      "effective_id_addr": "$D35B",
+      "effective_id_var": "wMapMusicROMBank",
+      "effective_id_name": "wMapMusicROMBank",
+      "effective_id": "0x02",
+      "effective_qty_addr": "$D35C",
+      "effective_qty_var": "wMapPalOffset",
+      "effective_qty_name": "wMapPalOffset",
+      "effective_qty": 0,
+      "display_equals_effective": true
+    },
+    {
+      "row": 2,
+      "display_slot": 32,
+      "name_text": "IRON",
+      "qty_text": "×<0E>6",
+      "name_tiles": "88 91 8e 8d 7f 7f 7f 7f 7f 7f 7f 7f 7f",
+      "qty_tiles": "f1 0e fc 7f",
+      "display_id_addr": "$D35D",
+      "display_id": "0x25",
+      "display_qty_addr": "$D35E",
+      "display_qty": 246,
+      "display_item": "IRON",
+      "effective_slot": 32,
+      "effective_id_addr": "$D35D",
+      "effective_id_var": "wCurMap",
+      "effective_id_name": "wCurMap",
+      "effective_id": "0x25",
+      "effective_qty_addr": "$D35E",
+      "effective_qty_var": "wCurrentTileBlockMapViewPointer",
+      "effective_qty_name": "wCurrentTileBlockMapViewPointer",
+      "effective_qty": 246,
+      "display_equals_effective": true
+    },
+    {
+      "row": 2,
+      "display_slot": 33,
+      "name_text": "HM03",
+      "qty_text": "",
+      "name_tiles": "87 8c f6 f9 7f 7f 7f 7f 7f 7f 7f 7f 7f",
+      "qty_tiles": "7f 7f 7f 7f",
+      "display_id_addr": "$D35F",
+      "display_id": "0xC6",
+      "display_qty_addr": "$D360",
+      "display_qty": 1,
+      "display_item": "HM03",
+      "effective_slot": 33,
+      "effective_id_addr": "$D35F",
+      "effective_id_var": "wCurrentTileBlockMapViewPointer+0x01",
+      "effective_id_name": "wCurrentTileBlockMapViewPointer+0x01",
+      "effective_id": "0xC6",
+      "effective_qty_addr": "$D360",
+      "effective_qty_var": "wYCoord",
+      "effective_qty_name": "wYCoord",
+      "effective_qty": 1,
+      "display_equals_effective": true
+    },
+    {
+      "row": 2,
+      "display_slot": 34,
+      "name_text": "?????",
+      "qty_text": "",
+      "name_tiles": "e6 e6 e6 e6 e6 7f 7f 7f 7f 7f 7f 7f 7f",
+      "qty_tiles": "7f 7f 7f 7f",
+      "display_id_addr": "$D361",
+      "display_id": "0x07",
+      "display_qty_addr": "$D362",
+      "display_qty": 1,
+      "display_item": "?????",
+      "effective_slot": 34,
+      "effective_id_addr": "$D361",
+      "effective_id_var": "wXCoord",
+      "effective_id_name": "wXCoord",
+      "effective_id": "0x07",
+      "effective_qty_addr": "$D362",
+      "effective_qty_var": "wYBlockCoord",
+      "effective_qty_name": "wYBlockCoord",
+      "effective_qty": 1,
+      "display_equals_effective": true
+    },
+    {
+      "row": 2,
+      "display_slot": 35,
+      "name_text": "MASTER BALL",
+      "qty_text": "× 0",
+      "name_tiles": "8c 80 92 93 84 91 7f 81 80 8b 8b 7f 7f",
+      "qty_tiles": "f1 7f f6 7f",
+      "display_id_addr": "$D363",
+      "display_id": "0x01",
+      "display_qty_addr": "$D364",
+      "display_qty": 0,
+      "display_item": "MASTER BALL",
+      "effective_slot": 35,
+      "effective_id_addr": "$D363",
+      "effective_id_var": "wXBlockCoord",
+      "effective_id_name": "wXBlockCoord",
+      "effective_id": "0x01",
+      "effective_qty_addr": "$D364",
+      "effective_qty_var": "wLastMap",
+      "effective_qty_name": "wLastMap",
+      "effective_qty": 0,
+      "display_equals_effective": true,
+      "screenshot": "results/e3_6a_masterball_035.png"
+    }
+  ],
+  "prompt_log": [
+    "prompt: text prompt (WaitForTextScrollButtonPress) after down at slot 26 (scroll offset 24, menu item 2); A",
+    "prompt: text prompt (WaitForTextScrollButtonPress) after down at slot 27 (scroll offset 25, menu item 2); A",
+    "prompt: text prompt (WaitForTextScrollButtonPress) after down at slot 28 (scroll offset 26, menu item 2); A",
+    "prompt: text prompt (WaitForTextScrollButtonPress) after down at slot 29 (scroll offset 27, menu item 2); A"
+  ],
+  "cursor_slot": 35,
+  "windows": [
+    {
+      "scroll_offset": 0,
+      "rows": [
+        {
+          "display_slot": 0,
+          "name_text": "CANCEL",
+          "qty_text": "",
+          "display_equals_effective": true
+        },
+        {
+          "display_slot": 1,
+          "name_text": "",
+          "qty_text": "",
+          "display_equals_effective": true
+        },
+        {
+          "display_slot": 2,
+          "name_text": "",
+          "qty_text": "",
+          "display_equals_effective": true
+        },
+        {
+          "display_slot": 3,
+          "name_text": "",
+          "qty_text": "",
+          "display_equals_effective": true
+        }
+      ]
+    },
+    {
+      "scroll_offset": 1,
+      "rows": [
+        {
+          "display_slot": 1,
+          "name_text": "CANCEL",
+          "qty_text": "",
+          "display_equals_effective": true
+        },
+        {
+          "display_slot": 2,
+          "name_text": "",
+          "qty_text": "",
+          "display_equals_effective": true
+        },
+        {
+          "display_slot": 3,
+          "name_text": "",
+          "qty_text": "",
+          "display_equals_effective": true
+        },
+        {
+          "display_slot": 4,
+          "name_text": "",
+          "qty_text": "",
+          "display_equals_effective": true
+        }
+      ]
+    },
+    {
+      "scroll_offset": 2,
+      "rows": [
+        {
+          "display_slot": 2,
+          "name_text": "CANCEL",
+          "qty_text": "",
+          "display_equals_effective": true
+        },
+        {
+          "display_slot": 3,
+          "name_text": "",
+          "qty_text": "",
+          "display_equals_effective": true
+        },
+        {
+          "display_slot": 4,
+          "name_text": "",
+          "qty_text": "",
+          "display_equals_effective": true
+        },
+        {
+          "display_slot": 5,
+          "name_text": "",
+          "qty_text": "",
+          "display_equals_effective": true
+        }
+      ]
+    },
+    {
+      "scroll_offset": 3,
+      "rows": [
+        {
+          "display_slot": 3,
+          "name_text": "<17>×<43><2A>",
+          "qty_text": "× 0",
+          "display_equals_effective": true
+        },
+        {
+          "display_slot": 4,
+          "name_text": "<17>×<43><2A>",
+          "qty_text": "× 0",
+          "display_equals_effective": true
+        },
+        {
+          "display_slot": 5,
+          "name_text": "<17>×<43><2A>",
+          "qty_text": "× 0",
+          "display_equals_effective": true
+        },
+        {
+          "display_slot": 6,
+          "name_text": "<17>×<43><2A>",
+          "qty_text": "× 0",
+          "display_equals_effective": true
+        }
+      ]
+    },
+    {
+      "scroll_offset": 4,
+      "rows": [
+        {
+          "display_slot": 4,
+          "name_text": "<17>×<43><2A>",
+          "qty_text": "× 0",
+          "display_equals_effective": true
+        },
+        {
+          "display_slot": 5,
+          "name_text": "<17>×<43><2A>",
+          "qty_text": "× 0",
+          "display_equals_effective": true
+        },
+        {
+          "display_slot": 6,
+          "name_text": "<17>×<43><2A>",
+          "qty_text": "× 0",
+          "display_equals_effective": true
+        },
+        {
+          "display_slot": 7,
+          "name_text": "<17>×<43><2A>",
+          "qty_text": "× 0",
+          "display_equals_effective": true
+        }
+      ]
+    },
+    {
+      "scroll_offset": 5,
+      "rows": [
+        {
+          "display_slot": 5,
+          "name_text": "<17>×<43><2A>",
+          "qty_text": "× 0",
+          "display_equals_effective": true
+        },
+        {
+          "display_slot": 6,
+          "name_text": "<17>×<43><2A>",
+          "qty_text": "× 0",
+          "display_equals_effective": true
+        },
+        {
+          "display_slot": 7,
+          "name_text": "<17>×<43><2A>",
+          "qty_text": "× 0",
+          "display_equals_effective": true
+        },
+        {
+          "display_slot": 8,
+          "name_text": "<17>×<43><2A>",
+          "qty_text": "× 0",
+          "display_equals_effective": true
+        }
+      ]
+    },
+    {
+      "scroll_offset": 6,
+      "rows": [
+        {
+          "display_slot": 6,
+          "name_text": "<17>×<43><2A>",
+          "qty_text": "× 0",
+          "display_equals_effective": true
+        },
+        {
+          "display_slot": 7,
+          "name_text": "<17>×<43><2A>",
+          "qty_text": "× 0",
+          "display_equals_effective": true
+        },
+        {
+          "display_slot": 8,
+          "name_text": "<17>×<43><2A>",
+          "qty_text": "× 0",
+          "display_equals_effective": true
+        },
+        {
+          "display_slot": 9,
+          "name_text": "<17>×<43><2A>",
+          "qty_text": "× 0",
+          "display_equals_effective": true
+        }
+      ]
+    },
+    {
+      "scroll_offset": 7,
+      "rows": [
+        {
+          "display_slot": 7,
+          "name_text": "<17>×<43><2A>",
+          "qty_text": "× 0",
+          "display_equals_effective": true
+        },
+        {
+          "display_slot": 8,
+          "name_text": "<17>×<43><2A>",
+          "qty_text": "× 0",
+          "display_equals_effective": true
+        },
+        {
+          "display_slot": 9,
+          "name_text": "<17>×<43><2A>",
+          "qty_text": "× 0",
+          "display_equals_effective": true
+        },
+        {
+          "display_slot": 10,
+          "name_text": "<17>×<43><2A>",
+          "qty_text": "× 0",
+          "display_equals_effective": true
+        }
+      ]
+    },
+    {
+      "scroll_offset": 8,
+      "rows": [
+        {
+          "display_slot": 8,
+          "name_text": "<17>×<43><2A>",
+          "qty_text": "× 0",
+          "display_equals_effective": true
+        },
+        {
+          "display_slot": 9,
+          "name_text": "<17>×<43><2A>",
+          "qty_text": "× 0",
+          "display_equals_effective": true
+        },
+        {
+          "display_slot": 10,
+          "name_text": "<17>×<43><2A>",
+          "qty_text": "× 0",
+          "display_equals_effective": true
+        },
+        {
+          "display_slot": 11,
+          "name_text": "<17>×<43><2A>",
+          "qty_text": "× 0",
+          "display_equals_effective": true
+        }
+      ]
+    },
+    {
+      "scroll_offset": 9,
+      "rows": [
+        {
+          "display_slot": 9,
+          "name_text": "<17>×<43><2A>",
+          "qty_text": "× 0",
+          "display_equals_effective": true
+        },
+        {
+          "display_slot": 10,
+          "name_text": "<17>×<43><2A>",
+          "qty_text": "× 0",
+          "display_equals_effective": true
+        },
+        {
+          "display_slot": 11,
+          "name_text": "<17>×<43><2A>",
+          "qty_text": "× 0",
+          "display_equals_effective": true
+        },
+        {
+          "display_slot": 12,
+          "name_text": "<17>×<43><2A>",
+          "qty_text": "× 0",
+          "display_equals_effective": true
+        }
+      ]
+    },
+    {
+      "scroll_offset": 10,
+      "rows": [
+        {
+          "display_slot": 10,
+          "name_text": "<17>×<43><2A>",
+          "qty_text": "× 0",
+          "display_equals_effective": true
+        },
+        {
+          "display_slot": 11,
+          "name_text": "<17>×<43><2A>",
+          "qty_text": "× 0",
+          "display_equals_effective": true
+        },
+        {
+          "display_slot": 12,
+          "name_text": "<17>×<43><2A>",
+          "qty_text": "× 0",
+          "display_equals_effective": true
+        },
+        {
+          "display_slot": 13,
+          "name_text": "<17>×<43><2A>",
+          "qty_text": "× 0",
+          "display_equals_effective": true
+        }
+      ]
+    },
+    {
+      "scroll_offset": 11,
+      "rows": [
+        {
+          "display_slot": 11,
+          "name_text": "<17>×<43><2A>",
+          "qty_text": "× 0",
+          "display_equals_effective": true
+        },
+        {
+          "display_slot": 12,
+          "name_text": "<17>×<43><2A>",
+          "qty_text": "× 0",
+          "display_equals_effective": true
+        },
+        {
+          "display_slot": 13,
+          "name_text": "<17>×<43><2A>",
+          "qty_text": "× 0",
+          "display_equals_effective": true
+        },
+        {
+          "display_slot": 14,
+          "name_text": "<17>×<43><2A>",
+          "qty_text": "× 0",
+          "display_equals_effective": true
+        }
+      ]
+    },
+    {
+      "scroll_offset": 12,
+      "rows": [
+        {
+          "display_slot": 12,
+          "name_text": "<17>×<43><2A>",
+          "qty_text": "× 0",
+          "display_equals_effective": true
+        },
+        {
+          "display_slot": 13,
+          "name_text": "<17>×<43><2A>",
+          "qty_text": "× 0",
+          "display_equals_effective": true
+        },
+        {
+          "display_slot": 14,
+          "name_text": "<17>×<43><2A>",
+          "qty_text": "× 0",
+          "display_equals_effective": true
+        },
+        {
+          "display_slot": 15,
+          "name_text": "<17>×<43><2A>",
+          "qty_text": "× 0",
+          "display_equals_effective": true
+        }
+      ]
+    },
+    {
+      "scroll_offset": 13,
+      "rows": [
+        {
+          "display_slot": 13,
+          "name_text": "<17>×<43><2A>",
+          "qty_text": "× 0",
+          "display_equals_effective": true
+        },
+        {
+          "display_slot": 14,
+          "name_text": "<17>×<43><2A>",
+          "qty_text": "× 0",
+          "display_equals_effective": true
+        },
+        {
+          "display_slot": 15,
+          "name_text": "<17>×<43><2A>",
+          "qty_text": "× 0",
+          "display_equals_effective": true
+        },
+        {
+          "display_slot": 16,
+          "name_text": "<17>×<43><2A>",
+          "qty_text": "× 0",
+          "display_equals_effective": true
+        }
+      ]
+    },
+    {
+      "scroll_offset": 14,
+      "rows": [
+        {
+          "display_slot": 14,
+          "name_text": "<17>×<43><2A>",
+          "qty_text": "× 0",
+          "display_equals_effective": true
+        },
+        {
+          "display_slot": 15,
+          "name_text": "<17>×<43><2A>",
+          "qty_text": "× 0",
+          "display_equals_effective": true
+        },
+        {
+          "display_slot": 16,
+          "name_text": "<17>×<43><2A>",
+          "qty_text": "× 0",
+          "display_equals_effective": true
+        },
+        {
+          "display_slot": 17,
+          "name_text": "<17>×<43><2A>",
+          "qty_text": "× 0",
+          "display_equals_effective": true
+        }
+      ]
+    },
+    {
+      "scroll_offset": 15,
+      "rows": [
+        {
+          "display_slot": 15,
+          "name_text": "<17>×<43><2A>",
+          "qty_text": "× 0",
+          "display_equals_effective": true
+        },
+        {
+          "display_slot": 16,
+          "name_text": "<17>×<43><2A>",
+          "qty_text": "× 0",
+          "display_equals_effective": true
+        },
+        {
+          "display_slot": 17,
+          "name_text": "<17>×<43><2A>",
+          "qty_text": "× 0",
+          "display_equals_effective": true
+        },
+        {
+          "display_slot": 18,
+          "name_text": "<17>×<43><2A>",
+          "qty_text": "× 0",
+          "display_equals_effective": true
+        }
+      ]
+    },
+    {
+      "scroll_offset": 16,
+      "rows": [
+        {
+          "display_slot": 16,
+          "name_text": "<17>×<43><2A>",
+          "qty_text": "× 0",
+          "display_equals_effective": true
+        },
+        {
+          "display_slot": 17,
+          "name_text": "<17>×<43><2A>",
+          "qty_text": "× 0",
+          "display_equals_effective": true
+        },
+        {
+          "display_slot": 18,
+          "name_text": "<17>×<43><2A>",
+          "qty_text": "× 0",
+          "display_equals_effective": true
+        },
+        {
+          "display_slot": 19,
+          "name_text": "<17>×<43><2A>",
+          "qty_text": "× 0",
+          "display_equals_effective": true
+        }
+      ]
+    },
+    {
+      "scroll_offset": 17,
+      "rows": [
+        {
+          "display_slot": 17,
+          "name_text": "<17>×<43><2A>",
+          "qty_text": "× 0",
+          "display_equals_effective": true
+        },
+        {
+          "display_slot": 18,
+          "name_text": "<17>×<43><2A>",
+          "qty_text": "× 0",
+          "display_equals_effective": true
+        },
+        {
+          "display_slot": 19,
+          "name_text": "<17>×<43><2A>",
+          "qty_text": "× 0",
+          "display_equals_effective": true
+        },
+        {
+          "display_slot": 20,
+          "name_text": "<17>×<43><2A>",
+          "qty_text": "× 0",
+          "display_equals_effective": true
+        }
+      ]
+    },
+    {
+      "scroll_offset": 18,
+      "rows": [
+        {
+          "display_slot": 18,
+          "name_text": "<17>×<43><2A>",
+          "qty_text": "× 0",
+          "display_equals_effective": true
+        },
+        {
+          "display_slot": 19,
+          "name_text": "<17>×<43><2A>",
+          "qty_text": "× 0",
+          "display_equals_effective": true
+        },
+        {
+          "display_slot": 20,
+          "name_text": "<17>×<43><2A>",
+          "qty_text": "× 0",
+          "display_equals_effective": true
+        },
+        {
+          "display_slot": 21,
+          "name_text": "CARD KEY",
+          "qty_text": "",
+          "display_equals_effective": true
+        }
+      ]
+    },
+    {
+      "scroll_offset": 19,
+      "rows": [
+        {
+          "display_slot": 19,
+          "name_text": "<17>×<43><2A>",
+          "qty_text": "× 0",
+          "display_equals_effective": true
+        },
+        {
+          "display_slot": 20,
+          "name_text": "<17>×<43><2A>",
+          "qty_text": "× 0",
+          "display_equals_effective": true
+        },
+        {
+          "display_slot": 21,
+          "name_text": "CARD KEY",
+          "qty_text": "",
+          "display_equals_effective": true
+        },
+        {
+          "display_slot": 22,
+          "name_text": "<24>¥<DA><C6><07><6F>4<34><D5>z<3E>",
+          "qty_text": "×<03>9",
+          "display_equals_effective": true
+        }
+      ]
+    },
+    {
+      "scroll_offset": 20,
+      "rows": [
+        {
+          "display_slot": 20,
+          "name_text": "<17>×<43><2A>",
+          "qty_text": "× 0",
+          "display_equals_effective": true
+        },
+        {
+          "display_slot": 21,
+          "name_text": "CARD KEY",
+          "qty_text": "",
+          "display_equals_effective": true
+        },
+        {
+          "display_slot": 22,
+          "name_text": "<24>¥<DA><C6><07><6F>4<34><D5>z<3E>",
+          "qty_text": "×<03>9",
+          "display_equals_effective": true
+        },
+        {
+          "display_slot": 23,
+          "name_text": "<17>o<48><28>",
+          "qty_text": "×<03>2",
+          "display_equals_effective": true
+        }
+      ]
+    },
+    {
+      "scroll_offset": 21,
+      "rows": [
+        {
+          "display_slot": 21,
+          "name_text": "CARD KEY",
+          "qty_text": "",
+          "display_equals_effective": true
+        },
+        {
+          "display_slot": 22,
+          "name_text": "<24>¥<DA><C6><07><6F>4<34><D5>z<3E>",
+          "qty_text": "×<03>9",
+          "display_equals_effective": true
+        },
+        {
+          "display_slot": 23,
+          "name_text": "<17>o<48><28>",
+          "qty_text": "×<03>2",
+          "display_equals_effective": true
+        },
+        {
+          "display_slot": 24,
+          "name_text": "ETHER",
+          "qty_text": "×<03>4",
+          "display_equals_effective": true
+        }
+      ]
+    },
+    {
+      "scroll_offset": 22,
+      "rows": [
+        {
+          "display_slot": 22,
+          "name_text": "<24>¥<DA><C6><07><6F>4<34><D5>z<3E>",
+          "qty_text": "×<03>9",
+          "display_equals_effective": true
+        },
+        {
+          "display_slot": 23,
+          "name_text": "<17>o<48><28>",
+          "qty_text": "×<03>2",
+          "display_equals_effective": true
+        },
+        {
+          "display_slot": 24,
+          "name_text": "ETHER",
+          "qty_text": "×<03>4",
+          "display_equals_effective": true
+        },
+        {
+          "display_slot": 25,
+          "name_text": "<26><C2>¥<DA><C6><06><6F><7E>88<38><22>¥",
+          "qty_text": "×<04>5<7A>",
+          "display_equals_effective": true
+        }
+      ]
+    },
+    {
+      "scroll_offset": 23,
+      "rows": [
+        {
+          "display_slot": 23,
+          "name_text": "<17>o<48><28>",
+          "qty_text": "×<03>2",
+          "display_equals_effective": true
+        },
+        {
+          "display_slot": 24,
+          "name_text": "ETHER",
+          "qty_text": "×<03>4",
+          "display_equals_effective": true
+        },
+        {
+          "display_slot": 25,
+          "name_text": "<26><C2>¥<DA><C6><06><6F><7E>88<38><22>¥",
+          "qty_text": "×<04>5<7A>",
+          "display_equals_effective": true
+        },
+        {
+          "display_slot": 26,
+          "name_text": "Q<10><10><10><10><10><10><10><10><10><7C>",
+          "qty_text": "×80",
+          "display_equals_effective": true
+        }
+      ]
+    },
+    {
+      "scroll_offset": 24,
+      "rows": [
+        {
+          "display_slot": 24,
+          "name_text": "ETHER",
+          "qty_text": "×<03>4",
+          "display_equals_effective": true
+        },
+        {
+          "display_slot": 25,
+          "name_text": "<26><C2>¥<DA><C6><06><6F><7E>88<38><22>¥",
+          "qty_text": "×<04>5<7A>",
+          "display_equals_effective": true
+        },
+        {
+          "display_slot": 26,
+          "name_text": "Q<10><10><10><10><10><10><10><10><10><7C>",
+          "qty_text": "×80",
+          "display_equals_effective": true
+        },
+        {
+          "display_slot": 27,
+          "name_text": "4<3D><CC><21><10><10><10><10><10><10><7C>",
+          "qty_text": "×<10>1▷",
+          "display_equals_effective": true
+        }
+      ]
+    },
+    {
+      "scroll_offset": 25,
+      "rows": [
+        {
+          "display_slot": 25,
+          "name_text": "<26><C2>¥<DA><C6><06><6F><7E>88<38><22>¥",
+          "qty_text": "×<04>5<7A>",
+          "display_equals_effective": true
+        },
+        {
+          "display_slot": 26,
+          "name_text": "Q<10><10><10><10><10><10><10><10><10><7C>",
+          "qty_text": "×80",
+          "display_equals_effective": true
+        },
+        {
+          "display_slot": 27,
+          "name_text": "4<3D><CC><21><10><10><10><10><10><10><7C>",
+          "qty_text": "×<10>1▷",
+          "display_equals_effective": true
+        },
+        {
+          "display_slot": 28,
+          "name_text": "<17>×<43><2A><10><10><10><10><10><10><7C>",
+          "qty_text": "× 0",
+          "display_equals_effective": true
+        }
+      ]
+    },
+    {
+      "scroll_offset": 26,
+      "rows": [
+        {
+          "display_slot": 26,
+          "name_text": "Q",
+          "qty_text": "×80",
+          "display_equals_effective": true
+        },
+        {
+          "display_slot": 27,
+          "name_text": "4<3D><CC><21>",
+          "qty_text": "× 1",
+          "display_equals_effective": true
+        },
+        {
+          "display_slot": 28,
+          "name_text": "<17>×<43><2A>",
+          "qty_text": "× 0",
+          "display_equals_effective": true
+        },
+        {
+          "display_slot": 29,
+          "name_text": "MASTER BALL",
+          "qty_text": "×76",
+          "display_equals_effective": true
+        }
+      ]
+    },
+    {
+      "scroll_offset": 27,
+      "rows": [
+        {
+          "display_slot": 27,
+          "name_text": "4<3D><CC><21>",
+          "qty_text": "× 1",
+          "display_equals_effective": true
+        },
+        {
+          "display_slot": 28,
+          "name_text": "<17>×<43><2A>",
+          "qty_text": "× 0",
+          "display_equals_effective": true
+        },
+        {
+          "display_slot": 29,
+          "name_text": "MASTER BALL",
+          "qty_text": "×76",
+          "display_equals_effective": true
+        },
+        {
+          "display_slot": 30,
+          "name_text": "TM22",
+          "qty_text": "×<08>6",
+          "display_equals_effective": true
+        }
+      ]
+    },
+    {
+      "scroll_offset": 28,
+      "rows": [
+        {
+          "display_slot": 28,
+          "name_text": "<17>×<43><2A>",
+          "qty_text": "× 0",
+          "display_equals_effective": true
+        },
+        {
+          "display_slot": 29,
+          "name_text": "MASTER BALL",
+          "qty_text": "×76",
+          "display_equals_effective": true
+        },
+        {
+          "display_slot": 30,
+          "name_text": "TM22",
+          "qty_text": "×<08>6",
+          "display_equals_effective": true
+        },
+        {
+          "display_slot": 31,
+          "name_text": "ULTRA BALL",
+          "qty_text": "× 0",
+          "display_equals_effective": true
+        }
+      ]
+    },
+    {
+      "scroll_offset": 29,
+      "rows": [
+        {
+          "display_slot": 29,
+          "name_text": "MASTER BALL",
+          "qty_text": "×76",
+          "display_equals_effective": true
+        },
+        {
+          "display_slot": 30,
+          "name_text": "TM22",
+          "qty_text": "×<08>6",
+          "display_equals_effective": true
+        },
+        {
+          "display_slot": 31,
+          "name_text": "ULTRA BALL",
+          "qty_text": "× 0",
+          "display_equals_effective": true
+        },
+        {
+          "display_slot": 32,
+          "name_text": "IRON",
+          "qty_text": "×<0E>6",
+          "display_equals_effective": true
+        }
+      ]
+    },
+    {
+      "scroll_offset": 30,
+      "rows": [
+        {
+          "display_slot": 30,
+          "name_text": "TM22",
+          "qty_text": "×<08>6",
+          "display_equals_effective": true
+        },
+        {
+          "display_slot": 31,
+          "name_text": "ULTRA BALL",
+          "qty_text": "× 0",
+          "display_equals_effective": true
+        },
+        {
+          "display_slot": 32,
+          "name_text": "IRON",
+          "qty_text": "×<0E>6",
+          "display_equals_effective": true
+        },
+        {
+          "display_slot": 33,
+          "name_text": "HM03",
+          "qty_text": "",
+          "display_equals_effective": true
+        }
+      ]
+    },
+    {
+      "scroll_offset": 31,
+      "rows": [
+        {
+          "display_slot": 31,
+          "name_text": "ULTRA BALL",
+          "qty_text": "× 0",
+          "display_equals_effective": true
+        },
+        {
+          "display_slot": 32,
+          "name_text": "IRON",
+          "qty_text": "×<0E>6",
+          "display_equals_effective": true
+        },
+        {
+          "display_slot": 33,
+          "name_text": "HM03",
+          "qty_text": "",
+          "display_equals_effective": true
+        },
+        {
+          "display_slot": 34,
+          "name_text": "?????",
+          "qty_text": "",
+          "display_equals_effective": true
+        }
+      ]
+    },
+    {
+      "scroll_offset": 32,
+      "rows": [
+        {
+          "display_slot": 32,
+          "name_text": "IRON",
+          "qty_text": "×<0E>6",
+          "display_equals_effective": true
+        },
+        {
+          "display_slot": 33,
+          "name_text": "HM03",
+          "qty_text": "",
+          "display_equals_effective": true
+        },
+        {
+          "display_slot": 34,
+          "name_text": "?????",
+          "qty_text": "",
+          "display_equals_effective": true
+        },
+        {
+          "display_slot": 35,
+          "name_text": "MASTER BALL",
+          "qty_text": "× 0",
+          "display_equals_effective": true
+        }
+      ]
+    },
+    {
+      "scroll_offset": 33,
+      "rows": [
+        {
+          "display_slot": 33,
+          "name_text": "HM03",
+          "qty_text": "",
+          "display_equals_effective": true
+        },
+        {
+          "display_slot": 34,
+          "name_text": "?????",
+          "qty_text": "",
+          "display_equals_effective": true
+        },
+        {
+          "display_slot": 35,
+          "name_text": "MASTER BALL",
+          "qty_text": "× 0",
+          "display_equals_effective": true
+        },
+        {
+          "display_slot": 36,
+          "name_text": "<17>×<43><2A>",
+          "qty_text": "× 1",
+          "display_equals_effective": true
+        }
+      ]
+    }
+  ]
+}

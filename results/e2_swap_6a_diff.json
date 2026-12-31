@@ -1,0 +1,5342 @@
+{
+  "procedure": "load state_5c; G.open_party; G.swap_party(emu, 9, 8); G.close_menus; actions.core.wait_overworld; WRAM $C000-$DFFF before/after",
+  "state_sha1": "fc6efcbd5cb07c1946533e72c6e12bdc2bebd7c5",
+  "wram_after_sha1": "fd312caed1a4406d3a67236fa7f1926a60fca37d",
+  "changed_bytes": 596,
+  "runs_by_var": [
+    {
+      "var": "wSoundID",
+      "from": "$C001",
+      "to": "$C001",
+      "n": 1,
+      "before": [
+        "0x02"
+      ],
+      "after": [
+        "0x90"
+      ]
+    },
+    {
+      "var": "wChannelCommandPointers",
+      "from": "$C006",
+      "to": "$C015",
+      "n": 14,
+      "before": [
+        "0x00",
+        "0x01",
+        "0x43",
+        "0x5B",
+        "0x5C",
+        "0x5D",
+        "0x76",
+        "0xBF",
+        "0xF5",
+        "0xF9"
+      ],
+      "after": [
+        "0x00",
+        "0x13",
+        "0x43",
+        "0x44",
+        "0x52",
+        "0x66",
+        "0x67",
+        "0xA8",
+        "0xAF",
+        "0xBC"
+      ]
+    },
+    {
+      "var": "wChannelSoundIDs",
+      "from": "$C026",
+      "to": "$C02D",
+      "n": 5,
+      "before": [
+        "0x02",
+        "0xC3"
+      ],
+      "after": [
+        "0x00",
+        "0xBA"
+      ]
+    },
+    {
+      "var": "wChannelFlags1",
+      "from": "$C02F",
+      "to": "$C035",
+      "n": 3,
+      "before": [
+        "0x04",
+        "0x08"
+      ],
+      "after": [
+        "0x00"
+      ]
+    },
+    {
+      "var": "wChannelDutyCycles",
+      "from": "$C03E",
+      "to": "$C043",
+      "n": 3,
+      "before": [
+        "0x00",
+        "0x40",
+        "0xC0"
+      ],
+      "after": [
+        "0x80"
+      ]
+    },
+    {
+      "var": "wChannelVibratoDelayCounters",
+      "from": "$C04E",
+      "to": "$C04F",
+      "n": 2,
+      "before": [
+        "0x09",
+        "0x10"
+      ],
+      "after": [
+        "0x00"
+      ]
+    },
+    {
+      "var": "wChannelVibratoExtents",
+      "from": "$C056",
+      "to": "$C058",
+      "n": 3,
+      "before": [
+        "0x00",
+        "0x21",
+        "0x22"
+      ],
+      "after": [
+        "0x00",
+        "0x11"
+      ]
+    },
+    {
+      "var": "wChannelVibratoRates",
+      "from": "$C05E",
+      "to": "$C060",
+      "n": 3,
+      "before": [
+        "0x00",
+        "0x43",
+        "0x66"
+      ],
+      "after": [
+        "0x00",
+        "0x80"
+      ]
+    },
+    {
+      "var": "wChannelFrequencyLowBytes",
+      "from": "$C066",
+      "to": "$C068",
+      "n": 3,
+      "before": [
+        "0x88",
+        "0xAC"
+      ],
+      "after": [
+        "0x20",
+        "0x58",
+        "0x6B"
+      ]
+    },
+    {
+      "var": "wChannelVibratoDelayCounterReloadValues",
+      "from": "$C06E",
+      "to": "$C070",
+      "n": 3,
+      "before": [
+        "0x00",
+        "0x09",
+        "0x10"
+      ],
+      "after": [
+        "0x00",
+        "0x18"
+      ]
+    },
+    {
+      "var": "wChannelNoteDelayCounters",
+      "from": "$C0B6",
+      "to": "$C0B9",
+      "n": 4,
+      "before": [
+        "0x09"
+      ],
+      "after": [
+        "0x01",
+        "0x06"
+      ]
+    },
+    {
+      "var": "wChannelNoteSpeeds",
+      "from": "$C0C6",
+      "to": "$C0C9",
+      "n": 4,
+      "before": [
+        "0x08"
+      ],
+      "after": [
+        "0x01",
+        "0x0C"
+      ]
+    },
+    {
+      "var": "wChannelOctaves",
+      "from": "$C0D6",
+      "to": "$C0D8",
+      "n": 3,
+      "before": [
+        "0x05",
+        "0x06"
+      ],
+      "after": [
+        "0x04"
+      ]
+    },
+    {
+      "var": "wChannelVolumes",
+      "from": "$C0DE",
+      "to": "$C0DF",
+      "n": 2,
+      "before": [
+        "0xC1",
+        "0xE1"
+      ],
+      "after": [
+        "0xC3",
+        "0xD3"
+      ]
+    },
+    {
+      "var": "wMusicWaveInstrument",
+      "from": "$C0E6",
+      "to": "$C0E6",
+      "n": 1,
+      "before": [
+        "0x00"
+      ],
+      "after": [
+        "0x02"
+      ]
+    },
+    {
+      "var": "wMusicTempo",
+      "from": "$C0E9",
+      "to": "$C0E9",
+      "n": 1,
+      "before": [
+        "0x90"
+      ],
+      "after": [
+        "0xA0"
+      ]
+    },
+    {
+      "var": "wSfxHeaderPointer",
+      "from": "$C0EC",
+      "to": "$C0ED",
+      "n": 2,
+      "before": [
+        "0x06",
+        "0x40"
+      ],
+      "after": [
+        "0x41",
+        "0xB0"
+      ]
+    },
+    {
+      "var": "wAudioROMBank",
+      "from": "$C0EF",
+      "to": "$C0EF",
+      "n": 1,
+      "before": [
+        "0x1F"
+      ],
+      "after": [
+        "0x02"
+      ]
+    },
+    {
+      "var": "wSprite01StateData2MovementDelay",
+      "from": "$C218",
+      "to": "$C218",
+      "n": 1,
+      "before": [
+        "0x1F"
+      ],
+      "after": [
+        "0x18"
+      ]
+    },
+    {
+      "var": "wTopMenuItemX",
+      "from": "$CC25",
+      "to": "$CC25",
+      "n": 1,
+      "before": [
+        "0x01"
+      ],
+      "after": [
+        "0x0B"
+      ]
+    },
+    {
+      "var": "wMaxMenuItem",
+      "from": "$CC28",
+      "to": "$CC28",
+      "n": 1,
+      "before": [
+        "0x02"
+      ],
+      "after": [
+        "0x06"
+      ]
+    },
+    {
+      "var": "wMenuWatchedKeys",
+      "from": "$CC29",
+      "to": "$CC29",
+      "n": 1,
+      "before": [
+        "0x0B"
+      ],
+      "after": [
+        "0xCB"
+      ]
+    },
+    {
+      "var": "wPartyAndBillsPCSavedMenuItem",
+      "from": "$CC2B",
+      "to": "$CC2B",
+      "n": 1,
+      "before": [
+        "0x00"
+      ],
+      "after": [
+        "0x08"
+      ]
+    },
+    {
+      "var": "wMenuCursorLocation",
+      "from": "$CC30",
+      "to": "$CC30",
+      "n": 1,
+      "before": [
+        "0xC9"
+      ],
+      "after": [
+        "0xD3"
+      ]
+    },
+    {
+      "var": "wTextDest",
+      "from": "$CC3A",
+      "to": "$CC3B",
+      "n": 2,
+      "before": [
+        "0x00"
+      ],
+      "after": [
+        "0xB9",
+        "0xC4"
+      ]
+    },
+    {
+      "var": "wNPCMovementDirections2",
+      "from": "$CC97",
+      "to": "$CC97",
+      "n": 1,
+      "before": [
+        "0x00"
+      ],
+      "after": [
+        "0xFF"
+      ]
+    },
+    {
+      "var": "wPikaPicAnimObjectDataBuffer",
+      "from": "$CC98",
+      "to": "$CCA0",
+      "n": 9,
+      "before": [
+        "0x00"
+      ],
+      "after": [
+        "0xFF"
+      ]
+    },
+    {
+      "var": "wNumStepsToTake",
+      "from": "$CCA1",
+      "to": "$CCB7",
+      "n": 23,
+      "before": [
+        "0x00"
+      ],
+      "after": [
+        "0xFF"
+      ]
+    },
+    {
+      "var": "wPikaPicAnimObjectDataBufferEnd",
+      "from": "$CCB8",
+      "to": "$CCC2",
+      "n": 11,
+      "before": [
+        "0x00"
+      ],
+      "after": [
+        "0xFF"
+      ]
+    },
+    {
+      "var": "wBadgeNumberTile",
+      "from": "$CD3D",
+      "to": "$CD3D",
+      "n": 1,
+      "before": [
+        "0x00"
+      ],
+      "after": [
+        "0x09"
+      ]
+    },
+    {
+      "var": "wFieldMovesLeftmostXCoord",
+      "from": "$CD42",
+      "to": "$CD42",
+      "n": 1,
+      "before": [
+        "0x00"
+      ],
+      "after": [
+        "0x0C"
+      ]
+    },
+    {
+      "var": "wSerialOtherGameboyRandomNumberListBlock",
+      "from": "$CD81",
+      "to": "$CEE8",
+      "n": 327,
+      "before": [
+        "0x01",
+        "0x02",
+        "0x03",
+        "0x04",
+        "0x05",
+        "0x06",
+        "0x07",
+        "0x08",
+        "0x09",
+        "0x0A",
+        "0x0B",
+        "0x0D",
+        "0x0E",
+        "0x0F",
+        "0x11",
+        "0x12",
+        "0x13",
+        "0x14",
+        "0x15",
+        "0x16",
+        "0x17",
+        "0x18",
+        "0x19",
+        "0x1A",
+        "0x1B",
+        "0x1C",
+        "0x1D",
+        "0x1E",
+        "0x1F",
+        "0x20",
+        "0x21",
+        "0x22",
+        "0x23",
+        "0x24",
+        "0x25",
+        "0x26",
+        "0x27",
+        "0x28",
+        "0x29",
+        "0x2A",
+        "0x2B",
+        "0x2C",
+        "0x2D",
+        "0x2E",
+        "0x2F",
+        "0x30",
+        "0x31",
+        "0x32",
+        "0x33",
+        "0x34",
+        "0x35",
+        "0x36",
+        "0x37",
+        "0x38",
+        "0x39",
+        "0x3A",
+        "0x3B",
+        "0x3C",
+        "0x3D",
+        "0x3E",
+        "0x3F",
+        "0x41",
+        "0x42",
+        "0x43",
+        "0x44",
+        "0x45",
+        "0x46",
+        "0x47",
+        "0x48",
+        "0x49",
+        "0x4A",
+        "0x4B",
+        "0x4C",
+        "0x4D",
+        "0x4E",
+        "0x4F",
+        "0x6A",
+        "0x6B",
+        "0x6C",
+        "0x6D",
+        "0x6E",
+        "0x6F",
+        "0x70",
+        "0x71",
+        "0x72",
+        "0x7F",
+        "0xE0",
+        "0xE1",
+        "0xE2",
+        "0xE3",
+        "0xE5",
+        "0xE6",
+        "0xE7",
+        "0xE8",
+        "0xE9",
+        "0xEA",
+        "0xEB",
+        "0xEC",
+        "0xED",
+        "0xEE",
+        "0xF4",
+        "0xFD"
+      ],
+      "after": [
+        "0x00",
+        "0x01",
+        "0x02",
+        "0x03",
+        "0x06",
+        "0x07",
+        "0x0C",
+        "0x0D",
+        "0x10",
+        "0x12",
+        "0x13",
+        "0x16",
+        "0x17",
+        "0x1C",
+        "0x1D",
+        "0x24",
+        "0x25",
+        "0x26",
+        "0x27",
+        "0x28",
+        "0x29",
+        "0x2A",
+        "0x2B",
+        "0x2C",
+        "0x34",
+        "0x35",
+        "0x36",
+        "0x37",
+        "0x38",
+        "0x39",
+        "0x3A",
+        "0x3B",
+        "0x3C",
+        "0x79",
+        "0x7A",
+        "0x7B",
+        "0x7C",
+        "0x7D",
+        "0x7E",
+        "0x7F",
+        "0x80",
+        "0x84",
+        "0x88",
+        "0x8A",
+        "0x8B",
+        "0x8C",
+        "0x8D",
+        "0x8E",
+        "0x8F",
+        "0x92",
+        "0x93",
+        "0x95",
+        "0x96",
+        "0x97",
+        "0x98",
+        "0xBA",
+        "0xEC"
+      ]
+    },
+    {
+      "var": "wTilePlayerStandingOn",
+      "from": "$CF0E",
+      "to": "$CF0E",
+      "n": 1,
+      "before": [
+        "0x00"
+      ],
+      "after": [
+        "0x1C"
+      ]
+    },
+    {
+      "var": "wPartyHPBarAttributes",
+      "from": "$CF3D",
+      "to": "$CF49",
+      "n": 11,
+      "before": [
+        "0x00"
+      ],
+      "after": [
+        "0x02",
+        "0x03",
+        "0x05",
+        "0x0B"
+      ]
+    },
+    {
+      "var": "wExpAmountGained",
+      "from": "$CF4A",
+      "to": "$CF4B",
+      "n": 2,
+      "before": [
+        "0x00"
+      ],
+      "after": [
+        "0x07",
+        "0x0B"
+      ]
+    },
+    {
+      "var": "wGainBoostedExp",
+      "from": "$CF4C",
+      "to": "$CF58",
+      "n": 11,
+      "before": [
+        "0x00"
+      ],
+      "after": [
+        "0x02",
+        "0x05",
+        "0x07",
+        "0x09",
+        "0x0B"
+      ]
+    },
+    {
+      "var": "wCurItem",
+      "from": "$CF90",
+      "to": "$CF90",
+      "n": 1,
+      "before": [
+        "0x00"
+      ],
+      "after": [
+        "0xFF"
+      ]
+    },
+    {
+      "var": "wWhichPokemon",
+      "from": "$CF91",
+      "to": "$CF91",
+      "n": 1,
+      "before": [
+        "0x00"
+      ],
+      "after": [
+        "0x08"
+      ]
+    },
+    {
+      "var": "wTileInFrontOfPlayer",
+      "from": "$CFC5",
+      "to": "$CFC5",
+      "n": 1,
+      "before": [
+        "0x00"
+      ],
+      "after": [
+        "0x01"
+      ]
+    },
+    {
+      "var": "wAudioFadeOutControl",
+      "from": "$CFC6",
+      "to": "$CFC6",
+      "n": 1,
+      "before": [
+        "0xBA"
+      ],
+      "after": [
+        "0x00"
+      ]
+    },
+    {
+      "var": "wAudioFadeOutCounter",
+      "from": "$CFC8",
+      "to": "$CFC8",
+      "n": 1,
+      "before": [
+        "0x03"
+      ],
+      "after": [
+        "0x0A"
+      ]
+    },
+    {
+      "var": "wBattleMonSpecies2",
+      "from": "$CFD8",
+      "to": "$CFD8",
+      "n": 1,
+      "before": [
+        "0x00"
+      ],
+      "after": [
+        "0xFF"
+      ]
+    },
+    {
+      "var": "wFarCopyDataSavedROMBank",
+      "from": "$D122",
+      "to": "$D122",
+      "n": 1,
+      "before": [
+        "0x19"
+      ],
+      "after": [
+        "0x05"
+      ]
+    },
+    {
+      "var": "wTextBoxID",
+      "from": "$D124",
+      "to": "$D124",
+      "n": 1,
+      "before": [
+        "0x00"
+      ],
+      "after": [
+        "0x01"
+      ]
+    },
+    {
+      "var": "wIgnoreInputCounter",
+      "from": "$D139",
+      "to": "$D139",
+      "n": 1,
+      "before": [
+        "0x47"
+      ],
+      "after": [
+        "0x30"
+      ]
+    },
+    {
+      "var": "wPartyMon3Nick",
+      "from": "$D2CA",
+      "to": "$D2D4",
+      "n": 11,
+      "before": [
+        "0xFF"
+      ],
+      "after": [
+        "0x00"
+      ]
+    },
+    {
+      "var": "wPartyMon4Nick",
+      "from": "$D2D5",
+      "to": "$D2DF",
+      "n": 11,
+      "before": [
+        "0xFF"
+      ],
+      "after": [
+        "0x00"
+      ]
+    },
+    {
+      "var": "wPartyMon5Nick",
+      "from": "$D2E0",
+      "to": "$D2EA",
+      "n": 11,
+      "before": [
+        "0xFF"
+      ],
+      "after": [
+        "0x00"
+      ]
+    },
+    {
+      "var": "wPartyMon6Nick",
+      "from": "$D2EB",
+      "to": "$D2F5",
+      "n": 10,
+      "before": [
+        "0xFF"
+      ],
+      "after": [
+        "0x00"
+      ]
+    },
+    {
+      "var": "wPokedexOwned",
+      "from": "$D2F6",
+      "to": "$D308",
+      "n": 19,
+      "before": [
+        "0x00"
+      ],
+      "after": [
+        "0xFF"
+      ]
+    },
+    {
+      "var": "wPokedexSeen",
+      "from": "$D309",
+      "to": "$D31B",
+      "n": 19,
+      "before": [
+        "0x00"
+      ],
+      "after": [
+        "0xFF"
+      ]
+    },
+    {
+      "var": "wNumBagItems",
+      "from": "$D31C",
+      "to": "$D31C",
+      "n": 1,
+      "before": [
+        "0x00"
+      ],
+      "after": [
+        "0xFF"
+      ]
+    },
+    {
+      "var": "wBagItems",
+      "from": "$D31E",
+      "to": "$D321",
+      "n": 4,
+      "before": [
+        "0x00"
+      ],
+      "after": [
+        "0xFF"
+      ]
+    },
+    {
+      "var": "wPlayTimeSeconds",
+      "from": "$DA43",
+      "to": "$DA43",
+      "n": 1,
+      "before": [
+        "0x0A"
+      ],
+      "after": [
+        "0x0F"
+      ]
+    },
+    {
+      "var": "wPlayTimeFrames",
+      "from": "$DA44",
+      "to": "$DA44",
+      "n": 1,
+      "before": [
+        "0x1E"
+      ],
+      "after": [
+        "0x09"
+      ]
+    },
+    {
+      "var": "wBGPPalsBuffer",
+      "from": "$DFBD",
+      "to": "$DFE4",
+      "n": 35,
+      "before": [
+        "0x00",
+        "0x01",
+        "0x07",
+        "0x16",
+        "0x22",
+        "0x91",
+        "0xC0",
+        "0xCE",
+        "0xD2",
+        "0xFF"
+      ],
+      "after": [
+        "0x00",
+        "0x01",
+        "0x02",
+        "0x04",
+        "0x05",
+        "0x07",
+        "0x22",
+        "0x3E",
+        "0x51",
+        "0x5A",
+        "0x5B",
+        "0x68",
+        "0x70",
+        "0x78",
+        "0x88",
+        "0x90",
+        "0x98",
+        "0xA0",
+        "0xB8",
+        "0xBA",
+        "0xBC"
+      ]
+    }
+  ],
+  "in_swapped_slot_ranges": {
+    "slot9.species": {
+      "range": "$D16C-$D16C",
+      "changed": 0,
+      "vars_changed": []
+    },
+    "slot9.struct": {
+      "range": "$D2F6-$D321",
+      "changed": 43,
+      "vars_changed": [
+        {
+          "var": "wPokedexOwned",
+          "from": "$D2F6",
+          "to": "$D308",
+          "n": 19,
+          "before": [
+            "0x00"
+          ],
+          "after": [
+            "0xFF"
+          ]
+        },
+        {
+          "var": "wPokedexSeen",
+          "from": "$D309",
+          "to": "$D31B",
+          "n": 19,
+          "before": [
+            "0x00"
+          ],
+          "after": [
+            "0xFF"
+          ]
+        },
+        {
+          "var": "wNumBagItems",
+          "from": "$D31C",
+          "to": "$D31C",
+          "n": 1,
+          "before": [
+            "0x00"
+          ],
+          "after": [
+            "0xFF"
+          ]
+        },
+        {
+          "var": "wBagItems",
+          "from": "$D31E",
+          "to": "$D321",
+          "n": 4,
+          "before": [
+            "0x00"
+          ],
+          "after": [
+            "0xFF"
+          ]
+        }
+      ]
+    },
+    "slot9.ot": {
+      "range": "$D2D5-$D2DF",
+      "changed": 11,
+      "vars_changed": [
+        {
+          "var": "wPartyMon4Nick",
+          "from": "$D2D5",
+          "to": "$D2DF",
+          "n": 11,
+          "before": [
+            "0xFF"
+          ],
+          "after": [
+            "0x00"
+          ]
+        }
+      ]
+    },
+    "slot9.nick": {
+      "range": "$D317-$D321",
+      "changed": 10,
+      "vars_changed": [
+        {
+          "var": "wPokedexSeen",
+          "from": "$D317",
+          "to": "$D31B",
+          "n": 5,
+          "before": [
+            "0x00"
+          ],
+          "after": [
+            "0xFF"
+          ]
+        },
+        {
+          "var": "wNumBagItems",
+          "from": "$D31C",
+          "to": "$D31C",
+          "n": 1,
+          "before": [
+            "0x00"
+          ],
+          "after": [
+            "0xFF"
+          ]
+        },
+        {
+          "var": "wBagItems",
+          "from": "$D31E",
+          "to": "$D321",
+          "n": 4,
+          "before": [
+            "0x00"
+          ],
+          "after": [
+            "0xFF"
+          ]
+        }
+      ]
+    },
+    "slot8.species": {
+      "range": "$D16B-$D16B",
+      "changed": 0,
+      "vars_changed": []
+    },
+    "slot8.struct": {
+      "range": "$D2CA-$D2F5",
+      "changed": 43,
+      "vars_changed": [
+        {
+          "var": "wPartyMon3Nick",
+          "from": "$D2CA",
+          "to": "$D2D4",
+          "n": 11,
+          "before": [
+            "0xFF"
+          ],
+          "after": [
+            "0x00"
+          ]
+        },
+        {
+          "var": "wPartyMon4Nick",
+          "from": "$D2D5",
+          "to": "$D2DF",
+          "n": 11,
+          "before": [
+            "0xFF"
+          ],
+          "after": [
+            "0x00"
+          ]
+        },
+        {
+          "var": "wPartyMon5Nick",
+          "from": "$D2E0",
+          "to": "$D2EA",
+          "n": 11,
+          "before": [
+            "0xFF"
+          ],
+          "after": [
+            "0x00"
+          ]
+        },
+        {
+          "var": "wPartyMon6Nick",
+          "from": "$D2EB",
+          "to": "$D2F5",
+          "n": 10,
+          "before": [
+            "0xFF"
+          ],
+          "after": [
+            "0x00"
+          ]
+        }
+      ]
+    },
+    "slot8.ot": {
+      "range": "$D2CA-$D2D4",
+      "changed": 11,
+      "vars_changed": [
+        {
+          "var": "wPartyMon3Nick",
+          "from": "$D2CA",
+          "to": "$D2D4",
+          "n": 11,
+          "before": [
+            "0xFF"
+          ],
+          "after": [
+            "0x00"
+          ]
+        }
+      ]
+    },
+    "slot8.nick": {
+      "range": "$D30C-$D316",
+      "changed": 11,
+      "vars_changed": [
+        {
+          "var": "wPokedexSeen",
+          "from": "$D30C",
+          "to": "$D316",
+          "n": 11,
+          "before": [
+            "0x00"
+          ],
+          "after": [
+            "0xFF"
+          ]
+        }
+      ]
+    }
+  },
+  "struct_exchange_check": {
+    "ranges": [
+      "$D2F6-$D321",
+      "$D2CA-$D2F5"
+    ],
+    "after_i_equals_before_j": true,
+    "after_j_equals_before_i": true,
+    "before_i": "00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 ff 00 00 00 00",
+    "before_j": "ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff"
+  },
+  "party_menu_at_open": {
+    "screen": [
+      "                    ",
+      "▶                   ",
+      "                    ",
+      "                    ",
+      "                    ",
+      "                    ",
+      "                    ",
+      "                    ",
+      "                    ",
+      "                    ",
+      "                    ",
+      "                    ",
+      "····················",
+      "·                  ·",
+      "·Choose a POKéMON. ·",
+      "·                  ·",
+      "·                  ·",
+      "····················"
+    ],
+    "wCurrentMenuItem": 0,
+    "wMaxMenuItem": 254
+  },
+  "diff": [
+    {
+      "addr": "$C001",
+      "name": "wSoundID",
+      "before": "0x02",
+      "after": "0x90",
+      "var": "wSoundID"
+    },
+    {
+      "addr": "$C006",
+      "name": "wChannelCommandPointers",
+      "before": "0x43",
+      "after": "0xAF",
+      "var": "wChannelCommandPointers"
+    },
+    {
+      "addr": "$C007",
+      "name": "wChannelCommandPointers+0x01",
+      "before": "0x5B",
+      "after": "0x66",
+      "var": "wChannelCommandPointers+0x01"
+    },
+    {
+      "addr": "$C008",
+      "name": "wChannelCommandPointers+0x02",
+      "before": "0xF5",
+      "after": "0x52",
+      "var": "wChannelCommandPointers+0x02"
+    },
+    {
+      "addr": "$C009",
+      "name": "wChannelCommandPointers+0x03",
+      "before": "0x5B",
+      "after": "0x67",
+      "var": "wChannelCommandPointers+0x03"
+    },
+    {
+      "addr": "$C00A",
+      "name": "wChannelCommandPointers+0x04",
+      "before": "0xBF",
+      "after": "0xBC",
+      "var": "wChannelCommandPointers+0x04"
+    },
+    {
+      "addr": "$C00B",
+      "name": "wChannelCommandPointers+0x05",
+      "before": "0x5C",
+      "after": "0x67",
+      "var": "wChannelCommandPointers+0x05"
+    },
+    {
+      "addr": "$C00C",
+      "name": "wChannelCommandPointers+0x06",
+      "before": "0x76",
+      "after": "0x00",
+      "var": "wChannelCommandPointers+0x06"
+    },
+    {
+      "addr": "$C00D",
+      "name": "wChannelCommandPointers+0x07",
+      "before": "0x5D",
+      "after": "0x00",
+      "var": "wChannelCommandPointers+0x07"
+    },
+    {
+      "addr": "$C00E",
+      "name": "wChannelCommandPointers+0x08",
+      "before": "0xF9",
+      "after": "0x13",
+      "var": "wChannelCommandPointers+0x08"
+    },
+    {
+      "addr": "$C00F",
+      "name": "wChannelCommandPointers+0x09",
+      "before": "0x43",
+      "after": "0x44",
+      "var": "wChannelCommandPointers+0x09"
+    },
+    {
+      "addr": "$C010",
+      "name": "wChannelCommandPointers+0x0A",
+      "before": "0x00",
+      "after": "0xA8",
+      "var": "wChannelCommandPointers+0x0A"
+    },
+    {
+      "addr": "$C011",
+      "name": "wChannelCommandPointers+0x0B",
+      "before": "0x00",
+      "after": "0x43",
+      "var": "wChannelCommandPointers+0x0B"
+    },
+    {
+      "addr": "$C014",
+      "name": "wChannelCommandPointers+0x0E",
+      "before": "0x01",
+      "after": "0x00",
+      "var": "wChannelCommandPointers+0x0E"
+    },
+    {
+      "addr": "$C015",
+      "name": "wChannelCommandPointers+0x0F",
+      "before": "0x43",
+      "after": "0x00",
+      "var": "wChannelCommandPointers+0x0F"
+    },
+    {
+      "addr": "$C026",
+      "name": "wChannelSoundIDs",
+      "before": "0xC3",
+      "after": "0xBA",
+      "var": "wChannelSoundIDs"
+    },
+    {
+      "addr": "$C027",
+      "name": "wChannelSoundIDs+0x01",
+      "before": "0xC3",
+      "after": "0xBA",
+      "var": "wChannelSoundIDs+0x01"
+    },
+    {
+      "addr": "$C028",
+      "name": "wChannelSoundIDs+0x02",
+      "before": "0xC3",
+      "after": "0xBA",
+      "var": "wChannelSoundIDs+0x02"
+    },
+    {
+      "addr": "$C029",
+      "name": "wChannelSoundIDs+0x03",
+      "before": "0xC3",
+      "after": "0x00",
+      "var": "wChannelSoundIDs+0x03"
+    },
+    {
+      "addr": "$C02D",
+      "name": "wChannelSoundIDs+0x07",
+      "before": "0x02",
+      "after": "0x00",
+      "var": "wChannelSoundIDs+0x07"
+    },
+    {
+      "addr": "$C02F",
+      "name": "wChannelFlags1+0x01",
+      "before": "0x08",
+      "after": "0x00",
+      "var": "wChannelFlags1+0x01"
+    },
+    {
+      "addr": "$C031",
+      "name": "wChannelFlags1+0x03",
+      "before": "0x04",
+      "after": "0x00",
+      "var": "wChannelFlags1+0x03"
+    },
+    {
+      "addr": "$C035",
+      "name": "wChannelFlags1+0x07",
+      "before": "0x04",
+      "after": "0x00",
+      "var": "wChannelFlags1+0x07"
+    },
+    {
+      "addr": "$C03E",
+      "name": "wChannelDutyCycles",
+      "before": "0xC0",
+      "after": "0x80",
+      "var": "wChannelDutyCycles"
+    },
+    {
+      "addr": "$C03F",
+      "name": "wChannelDutyCycles+0x01",
+      "before": "0x40",
+      "after": "0x80",
+      "var": "wChannelDutyCycles+0x01"
+    },
+    {
+      "addr": "$C043",
+      "name": "wChannelDutyCycles+0x05",
+      "before": "0x00",
+      "after": "0x80",
+      "var": "wChannelDutyCycles+0x05"
+    },
+    {
+      "addr": "$C04E",
+      "name": "wChannelVibratoDelayCounters",
+      "before": "0x09",
+      "after": "0x00",
+      "var": "wChannelVibratoDelayCounters"
+    },
+    {
+      "addr": "$C04F",
+      "name": "wChannelVibratoDelayCounters+0x01",
+      "before": "0x10",
+      "after": "0x00",
+      "var": "wChannelVibratoDelayCounters+0x01"
+    },
+    {
+      "addr": "$C056",
+      "name": "wChannelVibratoExtents",
+      "before": "0x21",
+      "after": "0x00",
+      "var": "wChannelVibratoExtents"
+    },
+    {
+      "addr": "$C057",
+      "name": "wChannelVibratoExtents+0x01",
+      "before": "0x22",
+      "after": "0x00",
+      "var": "wChannelVibratoExtents+0x01"
+    },
+    {
+      "addr": "$C058",
+      "name": "wChannelVibratoExtents+0x02",
+      "before": "0x00",
+      "after": "0x11",
+      "var": "wChannelVibratoExtents+0x02"
+    },
+    {
+      "addr": "$C05E",
+      "name": "wChannelVibratoRates",
+      "before": "0x43",
+      "after": "0x00",
+      "var": "wChannelVibratoRates"
+    },
+    {
+      "addr": "$C05F",
+      "name": "wChannelVibratoRates+0x01",
+      "before": "0x66",
+      "after": "0x00",
+      "var": "wChannelVibratoRates+0x01"
+    },
+    {
+      "addr": "$C060",
+      "name": "wChannelVibratoRates+0x02",
+      "before": "0x00",
+      "after": "0x80",
+      "var": "wChannelVibratoRates+0x02"
+    },
+    {
+      "addr": "$C066",
+      "name": "wChannelFrequencyLowBytes",
+      "before": "0xAC",
+      "after": "0x20",
+      "var": "wChannelFrequencyLowBytes"
+    },
+    {
+      "addr": "$C067",
+      "name": "wChannelFrequencyLowBytes+0x01",
+      "before": "0x88",
+      "after": "0x58",
+      "var": "wChannelFrequencyLowBytes+0x01"
+    },
+    {
+      "addr": "$C068",
+      "name": "wChannelFrequencyLowBytes+0x02",
+      "before": "0x88",
+      "after": "0x6B",
+      "var": "wChannelFrequencyLowBytes+0x02"
+    },
+    {
+      "addr": "$C06E",
+      "name": "wChannelVibratoDelayCounterReloadValues",
+      "before": "0x09",
+      "after": "0x00",
+      "var": "wChannelVibratoDelayCounterReloadValues"
+    },
+    {
+      "addr": "$C06F",
+      "name": "wChannelVibratoDelayCounterReloadValues+0x01",
+      "before": "0x10",
+      "after": "0x00",
+      "var": "wChannelVibratoDelayCounterReloadValues+0x01"
+    },
+    {
+      "addr": "$C070",
+      "name": "wChannelVibratoDelayCounterReloadValues+0x02",
+      "before": "0x00",
+      "after": "0x18",
+      "var": "wChannelVibratoDelayCounterReloadValues+0x02"
+    },
+    {
+      "addr": "$C0B6",
+      "name": "wChannelNoteDelayCounters",
+      "before": "0x09",
+      "after": "0x06",
+      "var": "wChannelNoteDelayCounters"
+    },
+    {
+      "addr": "$C0B7",
+      "name": "wChannelNoteDelayCounters+0x01",
+      "before": "0x09",
+      "after": "0x06",
+      "var": "wChannelNoteDelayCounters+0x01"
+    },
+    {
+      "addr": "$C0B8",
+      "name": "wChannelNoteDelayCounters+0x02",
+      "before": "0x09",
+      "after": "0x06",
+      "var": "wChannelNoteDelayCounters+0x02"
+    },
+    {
+      "addr": "$C0B9",
+      "name": "wChannelNoteDelayCounters+0x03",
+      "before": "0x09",
+      "after": "0x01",
+      "var": "wChannelNoteDelayCounters+0x03"
+    },
+    {
+      "addr": "$C0C6",
+      "name": "wChannelNoteSpeeds",
+      "before": "0x08",
+      "after": "0x0C",
+      "var": "wChannelNoteSpeeds"
+    },
+    {
+      "addr": "$C0C7",
+      "name": "wChannelNoteSpeeds+0x01",
+      "before": "0x08",
+      "after": "0x0C",
+      "var": "wChannelNoteSpeeds+0x01"
+    },
+    {
+      "addr": "$C0C8",
+      "name": "wChannelNoteSpeeds+0x02",
+      "before": "0x08",
+      "after": "0x0C",
+      "var": "wChannelNoteSpeeds+0x02"
+    },
+    {
+      "addr": "$C0C9",
+      "name": "wChannelNoteSpeeds+0x03",
+      "before": "0x08",
+      "after": "0x01",
+      "var": "wChannelNoteSpeeds+0x03"
+    },
+    {
+      "addr": "$C0D6",
+      "name": "wChannelOctaves",
+      "before": "0x06",
+      "after": "0x04",
+      "var": "wChannelOctaves"
+    },
+    {
+      "addr": "$C0D7",
+      "name": "wChannelOctaves+0x01",
+      "before": "0x05",
+      "after": "0x04",
+      "var": "wChannelOctaves+0x01"
+    },
+    {
+      "addr": "$C0D8",
+      "name": "wChannelOctaves+0x02",
+      "before": "0x05",
+      "after": "0x04",
+      "var": "wChannelOctaves+0x02"
+    },
+    {
+      "addr": "$C0DE",
+      "name": "wChannelVolumes",
+      "before": "0xC1",
+      "after": "0xC3",
+      "var": "wChannelVolumes"
+    },
+    {
+      "addr": "$C0DF",
+      "name": "wChannelVolumes+0x01",
+      "before": "0xE1",
+      "after": "0xD3",
+      "var": "wChannelVolumes+0x01"
+    },
+    {
+      "addr": "$C0E6",
+      "name": "wMusicWaveInstrument",
+      "before": "0x00",
+      "after": "0x02",
+      "var": "wMusicWaveInstrument"
+    },
+    {
+      "addr": "$C0E9",
+      "name": "wMusicTempo+0x01",
+      "before": "0x90",
+      "after": "0xA0",
+      "var": "wMusicTempo+0x01"
+    },
+    {
+      "addr": "$C0EC",
+      "name": "wSfxHeaderPointer",
+      "before": "0x40",
+      "after": "0x41",
+      "var": "wSfxHeaderPointer"
+    },
+    {
+      "addr": "$C0ED",
+      "name": "wSfxHeaderPointer+0x01",
+      "before": "0x06",
+      "after": "0xB0",
+      "var": "wSfxHeaderPointer+0x01"
+    },
+    {
+      "addr": "$C0EF",
+      "name": "wAudioROMBank",
+      "before": "0x1F",
+      "after": "0x02",
+      "var": "wAudioROMBank"
+    },
+    {
+      "addr": "$C218",
+      "name": "wSprite01StateData2MovementDelay",
+      "before": "0x1F",
+      "after": "0x18",
+      "var": "wSprite01StateData2MovementDelay"
+    },
+    {
+      "addr": "$CC25",
+      "name": "wTopMenuItemX",
+      "before": "0x01",
+      "after": "0x0B",
+      "var": "wTopMenuItemX"
+    },
+    {
+      "addr": "$CC28",
+      "name": "wMaxMenuItem",
+      "before": "0x02",
+      "after": "0x06",
+      "var": "wMaxMenuItem"
+    },
+    {
+      "addr": "$CC29",
+      "name": "wMenuWatchedKeys",
+      "before": "0x0B",
+      "after": "0xCB",
+      "var": "wMenuWatchedKeys"
+    },
+    {
+      "addr": "$CC2B",
+      "name": "wPartyAndBillsPCSavedMenuItem",
+      "before": "0x00",
+      "after": "0x08",
+      "var": "wPartyAndBillsPCSavedMenuItem"
+    },
+    {
+      "addr": "$CC30",
+      "name": "wMenuCursorLocation",
+      "before": "0xC9",
+      "after": "0xD3",
+      "var": "wMenuCursorLocation"
+    },
+    {
+      "addr": "$CC3A",
+      "name": "wTextDest",
+      "before": "0x00",
+      "after": "0xB9",
+      "var": "wTextDest"
+    },
+    {
+      "addr": "$CC3B",
+      "name": "wTextDest+0x01",
+      "before": "0x00",
+      "after": "0xC4",
+      "var": "wTextDest+0x01"
+    },
+    {
+      "addr": "$CC97",
+      "name": "wNPCMovementDirections2",
+      "before": "0x00",
+      "after": "0xFF",
+      "var": "wNPCMovementDirections2"
+    },
+    {
+      "addr": "$CC98",
+      "name": "wPikaPicAnimObjectDataBuffer",
+      "before": "0x00",
+      "after": "0xFF",
+      "var": "wPikaPicAnimObjectDataBuffer"
+    },
+    {
+      "addr": "$CC99",
+      "name": "wPikaPicAnimObjectDataBuffer+0x01",
+      "before": "0x00",
+      "after": "0xFF",
+      "var": "wPikaPicAnimObjectDataBuffer+0x01"
+    },
+    {
+      "addr": "$CC9A",
+      "name": "wPikaPicAnimObjectDataBuffer+0x02",
+      "before": "0x00",
+      "after": "0xFF",
+      "var": "wPikaPicAnimObjectDataBuffer+0x02"
+    },
+    {
+      "addr": "$CC9B",
+      "name": "wPikaPicAnimObjectDataBuffer+0x03",
+      "before": "0x00",
+      "after": "0xFF",
+      "var": "wPikaPicAnimObjectDataBuffer+0x03"
+    },
+    {
+      "addr": "$CC9C",
+      "name": "wPikaPicAnimObjectDataBuffer+0x04",
+      "before": "0x00",
+      "after": "0xFF",
+      "var": "wPikaPicAnimObjectDataBuffer+0x04"
+    },
+    {
+      "addr": "$CC9D",
+      "name": "wPikaPicAnimObjectDataBuffer+0x05",
+      "before": "0x00",
+      "after": "0xFF",
+      "var": "wPikaPicAnimObjectDataBuffer+0x05"
+    },
+    {
+      "addr": "$CC9E",
+      "name": "wPikaPicAnimObjectDataBuffer+0x06",
+      "before": "0x00",
+      "after": "0xFF",
+      "var": "wPikaPicAnimObjectDataBuffer+0x06"
+    },
+    {
+      "addr": "$CC9F",
+      "name": "wPikaPicAnimObjectDataBuffer+0x07",
+      "before": "0x00",
+      "after": "0xFF",
+      "var": "wPikaPicAnimObjectDataBuffer+0x07"
+    },
+    {
+      "addr": "$CCA0",
+      "name": "wPikaPicAnimObjectDataBuffer+0x08",
+      "before": "0x00",
+      "after": "0xFF",
+      "var": "wPikaPicAnimObjectDataBuffer+0x08"
+    },
+    {
+      "addr": "$CCA1",
+      "name": "wNumStepsToTake",
+      "before": "0x00",
+      "after": "0xFF",
+      "var": "wNumStepsToTake"
+    },
+    {
+      "addr": "$CCA2",
+      "name": "wNumStepsToTake+0x01",
+      "before": "0x00",
+      "after": "0xFF",
+      "var": "wNumStepsToTake+0x01"
+    },
+    {
+      "addr": "$CCA3",
+      "name": "wNumStepsToTake+0x02",
+      "before": "0x00",
+      "after": "0xFF",
+      "var": "wNumStepsToTake+0x02"
+    },
+    {
+      "addr": "$CCA4",
+      "name": "wNumStepsToTake+0x03",
+      "before": "0x00",
+      "after": "0xFF",
+      "var": "wNumStepsToTake+0x03"
+    },
+    {
+      "addr": "$CCA5",
+      "name": "wNumStepsToTake+0x04",
+      "before": "0x00",
+      "after": "0xFF",
+      "var": "wNumStepsToTake+0x04"
+    },
+    {
+      "addr": "$CCA6",
+      "name": "wNumStepsToTake+0x05",
+      "before": "0x00",
+      "after": "0xFF",
+      "var": "wNumStepsToTake+0x05"
+    },
+    {
+      "addr": "$CCA7",
+      "name": "wNumStepsToTake+0x06",
+      "before": "0x00",
+      "after": "0xFF",
+      "var": "wNumStepsToTake+0x06"
+    },
+    {
+      "addr": "$CCA8",
+      "name": "wNumStepsToTake+0x07",
+      "before": "0x00",
+      "after": "0xFF",
+      "var": "wNumStepsToTake+0x07"
+    },
+    {
+      "addr": "$CCA9",
+      "name": "wNumStepsToTake+0x08",
+      "before": "0x00",
+      "after": "0xFF",
+      "var": "wNumStepsToTake+0x08"
+    },
+    {
+      "addr": "$CCAA",
+      "name": "wNumStepsToTake+0x09",
+      "before": "0x00",
+      "after": "0xFF",
+      "var": "wNumStepsToTake+0x09"
+    },
+    {
+      "addr": "$CCAB",
+      "name": "wNumStepsToTake+0x0A",
+      "before": "0x00",
+      "after": "0xFF",
+      "var": "wNumStepsToTake+0x0A"
+    },
+    {
+      "addr": "$CCAC",
+      "name": "wNumStepsToTake+0x0B",
+      "before": "0x00",
+      "after": "0xFF",
+      "var": "wNumStepsToTake+0x0B"
+    },
+    {
+      "addr": "$CCAD",
+      "name": "wNumStepsToTake+0x0C",
+      "before": "0x00",
+      "after": "0xFF",
+      "var": "wNumStepsToTake+0x0C"
+    },
+    {
+      "addr": "$CCAE",
+      "name": "wNumStepsToTake+0x0D",
+      "before": "0x00",
+      "after": "0xFF",
+      "var": "wNumStepsToTake+0x0D"
+    },
+    {
+      "addr": "$CCAF",
+      "name": "wNumStepsToTake+0x0E",
+      "before": "0x00",
+      "after": "0xFF",
+      "var": "wNumStepsToTake+0x0E"
+    },
+    {
+      "addr": "$CCB0",
+      "name": "wNumStepsToTake+0x0F",
+      "before": "0x00",
+      "after": "0xFF",
+      "var": "wNumStepsToTake+0x0F"
+    },
+    {
+      "addr": "$CCB1",
+      "name": "wNumStepsToTake+0x10",
+      "before": "0x00",
+      "after": "0xFF",
+      "var": "wNumStepsToTake+0x10"
+    },
+    {
+      "addr": "$CCB2",
+      "name": "wNumStepsToTake+0x11",
+      "before": "0x00",
+      "after": "0xFF",
+      "var": "wNumStepsToTake+0x11"
+    },
+    {
+      "addr": "$CCB3",
+      "name": "wNumStepsToTake+0x12",
+      "before": "0x00",
+      "after": "0xFF",
+      "var": "wNumStepsToTake+0x12"
+    },
+    {
+      "addr": "$CCB4",
+      "name": "wNumStepsToTake+0x13",
+      "before": "0x00",
+      "after": "0xFF",
+      "var": "wNumStepsToTake+0x13"
+    },
+    {
+      "addr": "$CCB5",
+      "name": "wNumStepsToTake+0x14",
+      "before": "0x00",
+      "after": "0xFF",
+      "var": "wNumStepsToTake+0x14"
+    },
+    {
+      "addr": "$CCB6",
+      "name": "wNumStepsToTake+0x15",
+      "before": "0x00",
+      "after": "0xFF",
+      "var": "wNumStepsToTake+0x15"
+    },
+    {
+      "addr": "$CCB7",
+      "name": "wNumStepsToTake+0x16",
+      "before": "0x00",
+      "after": "0xFF",
+      "var": "wNumStepsToTake+0x16"
+    },
+    {
+      "addr": "$CCB8",
+      "name": "wPikaPicAnimObjectDataBufferEnd",
+      "before": "0x00",
+      "after": "0xFF",
+      "var": "wPikaPicAnimObjectDataBufferEnd"
+    },
+    {
+      "addr": "$CCB9",
+      "name": "wPikaPicAnimObjectDataBufferEnd+0x01",
+      "before": "0x00",
+      "after": "0xFF",
+      "var": "wPikaPicAnimObjectDataBufferEnd+0x01"
+    },
+    {
+      "addr": "$CCBA",
+      "name": "wPikaPicAnimObjectDataBufferEnd+0x02",
+      "before": "0x00",
+      "after": "0xFF",
+      "var": "wPikaPicAnimObjectDataBufferEnd+0x02"
+    },
+    {
+      "addr": "$CCBB",
+      "name": "wPikaPicAnimObjectDataBufferEnd+0x03",
+      "before": "0x00",
+      "after": "0xFF",
+      "var": "wPikaPicAnimObjectDataBufferEnd+0x03"
+    },
+    {
+      "addr": "$CCBC",
+      "name": "wPikaPicAnimObjectDataBufferEnd+0x04",
+      "before": "0x00",
+      "after": "0xFF",
+      "var": "wPikaPicAnimObjectDataBufferEnd+0x04"
+    },
+    {
+      "addr": "$CCBD",
+      "name": "wPikaPicAnimObjectDataBufferEnd+0x05",
+      "before": "0x00",
+      "after": "0xFF",
+      "var": "wPikaPicAnimObjectDataBufferEnd+0x05"
+    },
+    {
+      "addr": "$CCBE",
+      "name": "wPikaPicAnimObjectDataBufferEnd+0x06",
+      "before": "0x00",
+      "after": "0xFF",
+      "var": "wPikaPicAnimObjectDataBufferEnd+0x06"
+    },
+    {
+      "addr": "$CCBF",
+      "name": "wPikaPicAnimObjectDataBufferEnd+0x07",
+      "before": "0x00",
+      "after": "0xFF",
+      "var": "wPikaPicAnimObjectDataBufferEnd+0x07"
+    },
+    {
+      "addr": "$CCC0",
+      "name": "wPikaPicAnimObjectDataBufferEnd+0x08",
+      "before": "0x00",
+      "after": "0xFF",
+      "var": "wPikaPicAnimObjectDataBufferEnd+0x08"
+    },
+    {
+      "addr": "$CCC1",
+      "name": "wPikaPicAnimObjectDataBufferEnd+0x09",
+      "before": "0x00",
+      "after": "0xFF",
+      "var": "wPikaPicAnimObjectDataBufferEnd+0x09"
+    },
+    {
+      "addr": "$CCC2",
+      "name": "wPikaPicAnimObjectDataBufferEnd+0x0A",
+      "before": "0x00",
+      "after": "0xFF",
+      "var": "wPikaPicAnimObjectDataBufferEnd+0x0A"
+    },
+    {
+      "addr": "$CD3D",
+      "name": "wBadgeNumberTile",
+      "before": "0x00",
+      "after": "0x09",
+      "var": "wBadgeNumberTile"
+    },
+    {
+      "addr": "$CD42",
+      "name": "wFieldMovesLeftmostXCoord",
+      "before": "0x00",
+      "after": "0x0C",
+      "var": "wFieldMovesLeftmostXCoord"
+    },
+    {
+      "addr": "$CD81",
+      "name": "wSerialOtherGameboyRandomNumberListBlock",
+      "before": "0x7F",
+      "after": "0x10",
+      "var": "wSerialOtherGameboyRandomNumberListBlock"
+    },
+    {
+      "addr": "$CD82",
+      "name": "wSerialOtherGameboyRandomNumberListBlock+0x01",
+      "before": "0x7F",
+      "after": "0x10",
+      "var": "wSerialOtherGameboyRandomNumberListBlock+0x01"
+    },
+    {
+      "addr": "$CD83",
+      "name": "wSerialOtherGameboyRandomNumberListBlock+0x02",
+      "before": "0x7F",
+      "after": "0x10",
+      "var": "wSerialOtherGameboyRandomNumberListBlock+0x02"
+    },
+    {
+      "addr": "$CD84",
+      "name": "wSerialOtherGameboyRandomNumberListBlock+0x03",
+      "before": "0x7F",
+      "after": "0x10",
+      "var": "wSerialOtherGameboyRandomNumberListBlock+0x03"
+    },
+    {
+      "addr": "$CD85",
+      "name": "wSerialOtherGameboyRandomNumberListBlock+0x04",
+      "before": "0x7F",
+      "after": "0x10",
+      "var": "wSerialOtherGameboyRandomNumberListBlock+0x04"
+    },
+    {
+      "addr": "$CD86",
+      "name": "wSerialOtherGameboyRandomNumberListBlock+0x05",
+      "before": "0x7F",
+      "after": "0x10",
+      "var": "wSerialOtherGameboyRandomNumberListBlock+0x05"
+    },
+    {
+      "addr": "$CD87",
+      "name": "wSerialOtherGameboyRandomNumberListBlock+0x06",
+      "before": "0x7F",
+      "after": "0x10",
+      "var": "wSerialOtherGameboyRandomNumberListBlock+0x06"
+    },
+    {
+      "addr": "$CD88",
+      "name": "wSerialOtherGameboyRandomNumberListBlock+0x07",
+      "before": "0x7F",
+      "after": "0x10",
+      "var": "wSerialOtherGameboyRandomNumberListBlock+0x07"
+    },
+    {
+      "addr": "$CD89",
+      "name": "wSerialOtherGameboyRandomNumberListBlock+0x08",
+      "before": "0x7F",
+      "after": "0x10",
+      "var": "wSerialOtherGameboyRandomNumberListBlock+0x08"
+    },
+    {
+      "addr": "$CD8A",
+      "name": "wSerialOtherGameboyRandomNumberListBlock+0x09",
+      "before": "0x7F",
+      "after": "0x10",
+      "var": "wSerialOtherGameboyRandomNumberListBlock+0x09"
+    },
+    {
+      "addr": "$CD8B",
+      "name": "wSerialOtherGameboyRandomNumberListBlock+0x0A",
+      "before": "0x7F",
+      "after": "0x79",
+      "var": "wSerialOtherGameboyRandomNumberListBlock+0x0A"
+    },
+    {
+      "addr": "$CD8C",
+      "name": "wSerialOtherGameboyRandomNumberListBlock+0x0B",
+      "before": "0x7F",
+      "after": "0x7A",
+      "var": "wSerialOtherGameboyRandomNumberListBlock+0x0B"
+    },
+    {
+      "addr": "$CD8D",
+      "name": "wSerialOtherGameboyRandomNumberListBlock+0x0C",
+      "before": "0x7F",
+      "after": "0x7A",
+      "var": "wSerialOtherGameboyRandomNumberListBlock+0x0C"
+    },
+    {
+      "addr": "$CD8E",
+      "name": "wSerialOtherGameboyRandomNumberListBlock+0x0D",
+      "before": "0x7F",
+      "after": "0x7A",
+      "var": "wSerialOtherGameboyRandomNumberListBlock+0x0D"
+    },
+    {
+      "addr": "$CD8F",
+      "name": "wSerialOtherGameboyRandomNumberListBlock+0x0E",
+      "before": "0x7F",
+      "after": "0x7A",
+      "var": "wSerialOtherGameboyRandomNumberListBlock+0x0E"
+    },
+    {
+      "addr": "$CD90",
+      "name": "wSerialOtherGameboyRandomNumberListBlock+0x0F",
+      "before": "0x7F",
+      "after": "0x7A",
+      "var": "wSerialOtherGameboyRandomNumberListBlock+0x0F"
+    },
+    {
+      "addr": "$CD91",
+      "name": "wSerialOtherGameboyRandomNumberListBlock+0x10",
+      "before": "0x7F",
+      "after": "0x7A",
+      "var": "wSerialOtherGameboyRandomNumberListBlock+0x10"
+    },
+    {
+      "addr": "$CD92",
+      "name": "wSerialOtherGameboyRandomNumberListBlock+0x11",
+      "before": "0x7F",
+      "after": "0x7A",
+      "var": "wSerialOtherGameboyRandomNumberListBlock+0x11"
+    },
+    {
+      "addr": "$CD93",
+      "name": "wSerialOtherGameboyRandomNumberListBlock+0x12",
+      "before": "0x7F",
+      "after": "0x7A",
+      "var": "wSerialOtherGameboyRandomNumberListBlock+0x12"
+    },
+    {
+      "addr": "$CD94",
+      "name": "wSerialOtherGameboyRandomNumberListBlock+0x13",
+      "before": "0x7F",
+      "after": "0x7B",
+      "var": "wSerialOtherGameboyRandomNumberListBlock+0x13"
+    },
+    {
+      "addr": "$CD95",
+      "name": "wSerialOtherGameboyRandomNumberListBlock+0x14",
+      "before": "0x7F",
+      "after": "0x10",
+      "var": "wSerialOtherGameboyRandomNumberListBlock+0x14"
+    },
+    {
+      "addr": "$CD96",
+      "name": "wSerialOtherGameboyRandomNumberListBlock+0x15",
+      "before": "0x7F",
+      "after": "0x10",
+      "var": "wSerialOtherGameboyRandomNumberListBlock+0x15"
+    },
+    {
+      "addr": "$CD97",
+      "name": "wSerialOtherGameboyRandomNumberListBlock+0x16",
+      "before": "0xF4",
+      "after": "0x10",
+      "var": "wSerialOtherGameboyRandomNumberListBlock+0x16"
+    },
+    {
+      "addr": "$CD98",
+      "name": "wSerialOtherGameboyRandomNumberListBlock+0x17",
+      "before": "0xF4",
+      "after": "0x10",
+      "var": "wSerialOtherGameboyRandomNumberListBlock+0x17"
+    },
+    {
+      "addr": "$CD99",
+      "name": "wSerialOtherGameboyRandomNumberListBlock+0x18",
+      "before": "0xF4",
+      "after": "0x10",
+      "var": "wSerialOtherGameboyRandomNumberListBlock+0x18"
+    },
+    {
+      "addr": "$CD9A",
+      "name": "wSerialOtherGameboyRandomNumberListBlock+0x19",
+      "before": "0xF4",
+      "after": "0x10",
+      "var": "wSerialOtherGameboyRandomNumberListBlock+0x19"
+    },
+    {
+      "addr": "$CD9B",
+      "name": "wSerialOtherGameboyRandomNumberListBlock+0x1A",
+      "before": "0xF4",
+      "after": "0x10",
+      "var": "wSerialOtherGameboyRandomNumberListBlock+0x1A"
+    },
+    {
+      "addr": "$CD9C",
+      "name": "wSerialOtherGameboyRandomNumberListBlock+0x1B",
+      "before": "0xF4",
+      "after": "0x10",
+      "var": "wSerialOtherGameboyRandomNumberListBlock+0x1B"
+    },
+    {
+      "addr": "$CD9D",
+      "name": "wSerialOtherGameboyRandomNumberListBlock+0x1C",
+      "before": "0x49",
+      "after": "0x10",
+      "var": "wSerialOtherGameboyRandomNumberListBlock+0x1C"
+    },
+    {
+      "addr": "$CD9E",
+      "name": "wSerialOtherGameboyRandomNumberListBlock+0x1D",
+      "before": "0xF4",
+      "after": "0x10",
+      "var": "wSerialOtherGameboyRandomNumberListBlock+0x1D"
+    },
+    {
+      "addr": "$CD9F",
+      "name": "wSerialOtherGameboyRandomNumberListBlock+0x1E",
+      "before": "0x72",
+      "after": "0x7C",
+      "var": "wSerialOtherGameboyRandomNumberListBlock+0x1E"
+    },
+    {
+      "addr": "$CDA0",
+      "name": "wSerialOtherGameboyRandomNumberListBlock+0x1F",
+      "before": "0x30",
+      "after": "0x7F",
+      "var": "wSerialOtherGameboyRandomNumberListBlock+0x1F"
+    },
+    {
+      "addr": "$CDA1",
+      "name": "wSerialOtherGameboyRandomNumberListBlock+0x20",
+      "before": "0xF4",
+      "after": "0x7F",
+      "var": "wSerialOtherGameboyRandomNumberListBlock+0x20"
+    },
+    {
+      "addr": "$CDA2",
+      "name": "wSerialOtherGameboyRandomNumberListBlock+0x21",
+      "before": "0xF4",
+      "after": "0x7F",
+      "var": "wSerialOtherGameboyRandomNumberListBlock+0x21"
+    },
+    {
+      "addr": "$CDA3",
+      "name": "wSerialOtherGameboyRandomNumberListBlock+0x22",
+      "before": "0xF4",
+      "after": "0x7F",
+      "var": "wSerialOtherGameboyRandomNumberListBlock+0x22"
+    },
+    {
+      "addr": "$CDA4",
+      "name": "wSerialOtherGameboyRandomNumberListBlock+0x23",
+      "before": "0xF4",
+      "after": "0x7F",
+      "var": "wSerialOtherGameboyRandomNumberListBlock+0x23"
+    },
+    {
+      "addr": "$CDA5",
+      "name": "wSerialOtherGameboyRandomNumberListBlock+0x24",
+      "before": "0xF4",
+      "after": "0x7F",
+      "var": "wSerialOtherGameboyRandomNumberListBlock+0x24"
+    },
+    {
+      "addr": "$CDA6",
+      "name": "wSerialOtherGameboyRandomNumberListBlock+0x25",
+      "before": "0xF4",
+      "after": "0x7F",
+      "var": "wSerialOtherGameboyRandomNumberListBlock+0x25"
+    },
+    {
+      "addr": "$CDA8",
+      "name": "wSerialOtherGameboyRandomNumberListBlock+0x27",
+      "before": "0x7F",
+      "after": "0x7C",
+      "var": "wSerialOtherGameboyRandomNumberListBlock+0x27"
+    },
+    {
+      "addr": "$CDA9",
+      "name": "wSerialOtherGameboyRandomNumberListBlock+0x28",
+      "before": "0x7F",
+      "after": "0x10",
+      "var": "wSerialOtherGameboyRandomNumberListBlock+0x28"
+    },
+    {
+      "addr": "$CDAA",
+      "name": "wSerialOtherGameboyRandomNumberListBlock+0x29",
+      "before": "0x7F",
+      "after": "0x10",
+      "var": "wSerialOtherGameboyRandomNumberListBlock+0x29"
+    },
+    {
+      "addr": "$CDAB",
+      "name": "wSerialOtherGameboyRandomNumberListBlock+0x2A",
+      "before": "0xFD",
+      "after": "0x10",
+      "var": "wSerialOtherGameboyRandomNumberListBlock+0x2A"
+    },
+    {
+      "addr": "$CDAC",
+      "name": "wSerialOtherGameboyRandomNumberListBlock+0x2B",
+      "before": "0x01",
+      "after": "0x10",
+      "var": "wSerialOtherGameboyRandomNumberListBlock+0x2B"
+    },
+    {
+      "addr": "$CDAD",
+      "name": "wSerialOtherGameboyRandomNumberListBlock+0x2C",
+      "before": "0x02",
+      "after": "0x10",
+      "var": "wSerialOtherGameboyRandomNumberListBlock+0x2C"
+    },
+    {
+      "addr": "$CDAE",
+      "name": "wSerialOtherGameboyRandomNumberListBlock+0x2D",
+      "before": "0x03",
+      "after": "0x10",
+      "var": "wSerialOtherGameboyRandomNumberListBlock+0x2D"
+    },
+    {
+      "addr": "$CDAF",
+      "name": "wSerialOtherGameboyRandomNumberListBlock+0x2E",
+      "before": "0x04",
+      "after": "0x10",
+      "var": "wSerialOtherGameboyRandomNumberListBlock+0x2E"
+    },
+    {
+      "addr": "$CDB0",
+      "name": "wSerialOtherGameboyRandomNumberListBlock+0x2F",
+      "before": "0x05",
+      "after": "0x10",
+      "var": "wSerialOtherGameboyRandomNumberListBlock+0x2F"
+    },
+    {
+      "addr": "$CDB1",
+      "name": "wSerialOtherGameboyRandomNumberListBlock+0x30",
+      "before": "0x06",
+      "after": "0x10",
+      "var": "wSerialOtherGameboyRandomNumberListBlock+0x30"
+    },
+    {
+      "addr": "$CDB2",
+      "name": "wSerialOtherGameboyRandomNumberListBlock+0x31",
+      "before": "0x07",
+      "after": "0x10",
+      "var": "wSerialOtherGameboyRandomNumberListBlock+0x31"
+    },
+    {
+      "addr": "$CDB3",
+      "name": "wSerialOtherGameboyRandomNumberListBlock+0x32",
+      "before": "0x08",
+      "after": "0x7C",
+      "var": "wSerialOtherGameboyRandomNumberListBlock+0x32"
+    },
+    {
+      "addr": "$CDB4",
+      "name": "wSerialOtherGameboyRandomNumberListBlock+0x33",
+      "before": "0x09",
+      "after": "0xEC",
+      "var": "wSerialOtherGameboyRandomNumberListBlock+0x33"
+    },
+    {
+      "addr": "$CDB5",
+      "name": "wSerialOtherGameboyRandomNumberListBlock+0x34",
+      "before": "0x0A",
+      "after": "0x8F",
+      "var": "wSerialOtherGameboyRandomNumberListBlock+0x34"
+    },
+    {
+      "addr": "$CDB6",
+      "name": "wSerialOtherGameboyRandomNumberListBlock+0x35",
+      "before": "0x0B",
+      "after": "0x8E",
+      "var": "wSerialOtherGameboyRandomNumberListBlock+0x35"
+    },
+    {
+      "addr": "$CDB7",
+      "name": "wSerialOtherGameboyRandomNumberListBlock+0x36",
+      "before": "0xF4",
+      "after": "0x8A",
+      "var": "wSerialOtherGameboyRandomNumberListBlock+0x36"
+    },
+    {
+      "addr": "$CDB8",
+      "name": "wSerialOtherGameboyRandomNumberListBlock+0x37",
+      "before": "0x0D",
+      "after": "0xBA",
+      "var": "wSerialOtherGameboyRandomNumberListBlock+0x37"
+    },
+    {
+      "addr": "$CDB9",
+      "name": "wSerialOtherGameboyRandomNumberListBlock+0x38",
+      "before": "0x0E",
+      "after": "0x8C",
+      "var": "wSerialOtherGameboyRandomNumberListBlock+0x38"
+    },
+    {
+      "addr": "$CDBA",
+      "name": "wSerialOtherGameboyRandomNumberListBlock+0x39",
+      "before": "0x0F",
+      "after": "0x8E",
+      "var": "wSerialOtherGameboyRandomNumberListBlock+0x39"
+    },
+    {
+      "addr": "$CDBB",
+      "name": "wSerialOtherGameboyRandomNumberListBlock+0x3A",
+      "before": "0x7F",
+      "after": "0x8D",
+      "var": "wSerialOtherGameboyRandomNumberListBlock+0x3A"
+    },
+    {
+      "addr": "$CDBC",
+      "name": "wSerialOtherGameboyRandomNumberListBlock+0x3B",
+      "before": "0x7F",
+      "after": "0x7C",
+      "var": "wSerialOtherGameboyRandomNumberListBlock+0x3B"
+    },
+    {
+      "addr": "$CDBD",
+      "name": "wSerialOtherGameboyRandomNumberListBlock+0x3C",
+      "before": "0x7F",
+      "after": "0x10",
+      "var": "wSerialOtherGameboyRandomNumberListBlock+0x3C"
+    },
+    {
+      "addr": "$CDBE",
+      "name": "wSerialOtherGameboyRandomNumberListBlock+0x3D",
+      "before": "0x7F",
+      "after": "0x10",
+      "var": "wSerialOtherGameboyRandomNumberListBlock+0x3D"
+    },
+    {
+      "addr": "$CDC0",
+      "name": "wSerialOtherGameboyRandomNumberListBlock+0x3F",
+      "before": "0x11",
+      "after": "0x10",
+      "var": "wSerialOtherGameboyRandomNumberListBlock+0x3F"
+    },
+    {
+      "addr": "$CDC1",
+      "name": "wSerialOtherGameboyRandomNumberListBlock+0x40",
+      "before": "0x12",
+      "after": "0x10",
+      "var": "wSerialOtherGameboyRandomNumberListBlock+0x40"
+    },
+    {
+      "addr": "$CDC2",
+      "name": "wSerialOtherGameboyRandomNumberListBlock+0x41",
+      "before": "0x13",
+      "after": "0x10",
+      "var": "wSerialOtherGameboyRandomNumberListBlock+0x41"
+    },
+    {
+      "addr": "$CDC3",
+      "name": "wSerialOtherGameboyRandomNumberListBlock+0x42",
+      "before": "0x14",
+      "after": "0x10",
+      "var": "wSerialOtherGameboyRandomNumberListBlock+0x42"
+    },
+    {
+      "addr": "$CDC4",
+      "name": "wSerialOtherGameboyRandomNumberListBlock+0x43",
+      "before": "0x15",
+      "after": "0x10",
+      "var": "wSerialOtherGameboyRandomNumberListBlock+0x43"
+    },
+    {
+      "addr": "$CDC5",
+      "name": "wSerialOtherGameboyRandomNumberListBlock+0x44",
+      "before": "0x16",
+      "after": "0x10",
+      "var": "wSerialOtherGameboyRandomNumberListBlock+0x44"
+    },
+    {
+      "addr": "$CDC6",
+      "name": "wSerialOtherGameboyRandomNumberListBlock+0x45",
+      "before": "0x17",
+      "after": "0x10",
+      "var": "wSerialOtherGameboyRandomNumberListBlock+0x45"
+    },
+    {
+      "addr": "$CDC7",
+      "name": "wSerialOtherGameboyRandomNumberListBlock+0x46",
+      "before": "0x18",
+      "after": "0x7C",
+      "var": "wSerialOtherGameboyRandomNumberListBlock+0x46"
+    },
+    {
+      "addr": "$CDC8",
+      "name": "wSerialOtherGameboyRandomNumberListBlock+0x47",
+      "before": "0x19",
+      "after": "0x7F",
+      "var": "wSerialOtherGameboyRandomNumberListBlock+0x47"
+    },
+    {
+      "addr": "$CDC9",
+      "name": "wSerialOtherGameboyRandomNumberListBlock+0x48",
+      "before": "0x1A",
+      "after": "0x7F",
+      "var": "wSerialOtherGameboyRandomNumberListBlock+0x48"
+    },
+    {
+      "addr": "$CDCA",
+      "name": "wSerialOtherGameboyRandomNumberListBlock+0x49",
+      "before": "0x1B",
+      "after": "0x7F",
+      "var": "wSerialOtherGameboyRandomNumberListBlock+0x49"
+    },
+    {
+      "addr": "$CDCB",
+      "name": "wSerialOtherGameboyRandomNumberListBlock+0x4A",
+      "before": "0x1C",
+      "after": "0x7F",
+      "var": "wSerialOtherGameboyRandomNumberListBlock+0x4A"
+    },
+    {
+      "addr": "$CDCC",
+      "name": "wSerialOtherGameboyRandomNumberListBlock+0x4B",
+      "before": "0x1D",
+      "after": "0x7F",
+      "var": "wSerialOtherGameboyRandomNumberListBlock+0x4B"
+    },
+    {
+      "addr": "$CDCD",
+      "name": "wSerialOtherGameboyRandomNumberListBlock+0x4C",
+      "before": "0x1E",
+      "after": "0x7F",
+      "var": "wSerialOtherGameboyRandomNumberListBlock+0x4C"
+    },
+    {
+      "addr": "$CDCE",
+      "name": "wSerialOtherGameboyRandomNumberListBlock+0x4D",
+      "before": "0x1F",
+      "after": "0x7F",
+      "var": "wSerialOtherGameboyRandomNumberListBlock+0x4D"
+    },
+    {
+      "addr": "$CDD0",
+      "name": "wSerialOtherGameboyRandomNumberListBlock+0x4F",
+      "before": "0x7F",
+      "after": "0x7C",
+      "var": "wSerialOtherGameboyRandomNumberListBlock+0x4F"
+    },
+    {
+      "addr": "$CDD1",
+      "name": "wSerialOtherGameboyRandomNumberListBlock+0x50",
+      "before": "0x7F",
+      "after": "0x10",
+      "var": "wSerialOtherGameboyRandomNumberListBlock+0x50"
+    },
+    {
+      "addr": "$CDD2",
+      "name": "wSerialOtherGameboyRandomNumberListBlock+0x51",
+      "before": "0x7F",
+      "after": "0x10",
+      "var": "wSerialOtherGameboyRandomNumberListBlock+0x51"
+    },
+    {
+      "addr": "$CDD3",
+      "name": "wSerialOtherGameboyRandomNumberListBlock+0x52",
+      "before": "0x20",
+      "after": "0x10",
+      "var": "wSerialOtherGameboyRandomNumberListBlock+0x52"
+    },
+    {
+      "addr": "$CDD4",
+      "name": "wSerialOtherGameboyRandomNumberListBlock+0x53",
+      "before": "0x21",
+      "after": "0x10",
+      "var": "wSerialOtherGameboyRandomNumberListBlock+0x53"
+    },
+    {
+      "addr": "$CDD5",
+      "name": "wSerialOtherGameboyRandomNumberListBlock+0x54",
+      "before": "0x22",
+      "after": "0x10",
+      "var": "wSerialOtherGameboyRandomNumberListBlock+0x54"
+    },
+    {
+      "addr": "$CDD6",
+      "name": "wSerialOtherGameboyRandomNumberListBlock+0x55",
+      "before": "0x23",
+      "after": "0x10",
+      "var": "wSerialOtherGameboyRandomNumberListBlock+0x55"
+    },
+    {
+      "addr": "$CDD7",
+      "name": "wSerialOtherGameboyRandomNumberListBlock+0x56",
+      "before": "0x24",
+      "after": "0x10",
+      "var": "wSerialOtherGameboyRandomNumberListBlock+0x56"
+    },
+    {
+      "addr": "$CDD8",
+      "name": "wSerialOtherGameboyRandomNumberListBlock+0x57",
+      "before": "0x25",
+      "after": "0x10",
+      "var": "wSerialOtherGameboyRandomNumberListBlock+0x57"
+    },
+    {
+      "addr": "$CDD9",
+      "name": "wSerialOtherGameboyRandomNumberListBlock+0x58",
+      "before": "0x26",
+      "after": "0x10",
+      "var": "wSerialOtherGameboyRandomNumberListBlock+0x58"
+    },
+    {
+      "addr": "$CDDA",
+      "name": "wSerialOtherGameboyRandomNumberListBlock+0x59",
+      "before": "0x27",
+      "after": "0x10",
+      "var": "wSerialOtherGameboyRandomNumberListBlock+0x59"
+    },
+    {
+      "addr": "$CDDB",
+      "name": "wSerialOtherGameboyRandomNumberListBlock+0x5A",
+      "before": "0x28",
+      "after": "0x7C",
+      "var": "wSerialOtherGameboyRandomNumberListBlock+0x5A"
+    },
+    {
+      "addr": "$CDDC",
+      "name": "wSerialOtherGameboyRandomNumberListBlock+0x5B",
+      "before": "0x29",
+      "after": "0x7F",
+      "var": "wSerialOtherGameboyRandomNumberListBlock+0x5B"
+    },
+    {
+      "addr": "$CDDD",
+      "name": "wSerialOtherGameboyRandomNumberListBlock+0x5C",
+      "before": "0x2A",
+      "after": "0x88",
+      "var": "wSerialOtherGameboyRandomNumberListBlock+0x5C"
+    },
+    {
+      "addr": "$CDDE",
+      "name": "wSerialOtherGameboyRandomNumberListBlock+0x5D",
+      "before": "0x2B",
+      "after": "0x93",
+      "var": "wSerialOtherGameboyRandomNumberListBlock+0x5D"
+    },
+    {
+      "addr": "$CDDF",
+      "name": "wSerialOtherGameboyRandomNumberListBlock+0x5E",
+      "before": "0x2C",
+      "after": "0x84",
+      "var": "wSerialOtherGameboyRandomNumberListBlock+0x5E"
+    },
+    {
+      "addr": "$CDE0",
+      "name": "wSerialOtherGameboyRandomNumberListBlock+0x5F",
+      "before": "0x2D",
+      "after": "0x8C",
+      "var": "wSerialOtherGameboyRandomNumberListBlock+0x5F"
+    },
+    {
+      "addr": "$CDE1",
+      "name": "wSerialOtherGameboyRandomNumberListBlock+0x60",
+      "before": "0x2E",
+      "after": "0x7F",
+      "var": "wSerialOtherGameboyRandomNumberListBlock+0x60"
+    },
+    {
+      "addr": "$CDE2",
+      "name": "wSerialOtherGameboyRandomNumberListBlock+0x61",
+      "before": "0x2F",
+      "after": "0x7F",
+      "var": "wSerialOtherGameboyRandomNumberListBlock+0x61"
+    },
+    {
+      "addr": "$CDE4",
+      "name": "wSerialOtherGameboyRandomNumberListBlock+0x63",
+      "before": "0x7F",
+      "after": "0x7C",
+      "var": "wSerialOtherGameboyRandomNumberListBlock+0x63"
+    },
+    {
+      "addr": "$CDE5",
+      "name": "wSerialOtherGameboyRandomNumberListBlock+0x64",
+      "before": "0x7F",
+      "after": "0x10",
+      "var": "wSerialOtherGameboyRandomNumberListBlock+0x64"
+    },
+    {
+      "addr": "$CDE6",
+      "name": "wSerialOtherGameboyRandomNumberListBlock+0x65",
+      "before": "0x7F",
+      "after": "0x10",
+      "var": "wSerialOtherGameboyRandomNumberListBlock+0x65"
+    },
+    {
+      "addr": "$CDE7",
+      "name": "wSerialOtherGameboyRandomNumberListBlock+0x66",
+      "before": "0xF4",
+      "after": "0x10",
+      "var": "wSerialOtherGameboyRandomNumberListBlock+0x66"
+    },
+    {
+      "addr": "$CDE8",
+      "name": "wSerialOtherGameboyRandomNumberListBlock+0x67",
+      "before": "0x31",
+      "after": "0x10",
+      "var": "wSerialOtherGameboyRandomNumberListBlock+0x67"
+    },
+    {
+      "addr": "$CDE9",
+      "name": "wSerialOtherGameboyRandomNumberListBlock+0x68",
+      "before": "0x32",
+      "after": "0x10",
+      "var": "wSerialOtherGameboyRandomNumberListBlock+0x68"
+    },
+    {
+      "addr": "$CDEA",
+      "name": "wSerialOtherGameboyRandomNumberListBlock+0x69",
+      "before": "0x33",
+      "after": "0x10",
+      "var": "wSerialOtherGameboyRandomNumberListBlock+0x69"
+    },
+    {
+      "addr": "$CDEB",
+      "name": "wSerialOtherGameboyRandomNumberListBlock+0x6A",
+      "before": "0x34",
+      "after": "0x10",
+      "var": "wSerialOtherGameboyRandomNumberListBlock+0x6A"
+    },
+    {
+      "addr": "$CDEC",
+      "name": "wSerialOtherGameboyRandomNumberListBlock+0x6B",
+      "before": "0x35",
+      "after": "0x10",
+      "var": "wSerialOtherGameboyRandomNumberListBlock+0x6B"
+    },
+    {
+      "addr": "$CDED",
+      "name": "wSerialOtherGameboyRandomNumberListBlock+0x6C",
+      "before": "0x36",
+      "after": "0x10",
+      "var": "wSerialOtherGameboyRandomNumberListBlock+0x6C"
+    },
+    {
+      "addr": "$CDEE",
+      "name": "wSerialOtherGameboyRandomNumberListBlock+0x6D",
+      "before": "0x37",
+      "after": "0x10",
+      "var": "wSerialOtherGameboyRandomNumberListBlock+0x6D"
+    },
+    {
+      "addr": "$CDEF",
+      "name": "wSerialOtherGameboyRandomNumberListBlock+0x6E",
+      "before": "0x38",
+      "after": "0x7C",
+      "var": "wSerialOtherGameboyRandomNumberListBlock+0x6E"
+    },
+    {
+      "addr": "$CDF0",
+      "name": "wSerialOtherGameboyRandomNumberListBlock+0x6F",
+      "before": "0x39",
+      "after": "0x7F",
+      "var": "wSerialOtherGameboyRandomNumberListBlock+0x6F"
+    },
+    {
+      "addr": "$CDF1",
+      "name": "wSerialOtherGameboyRandomNumberListBlock+0x70",
+      "before": "0x3A",
+      "after": "0x7F",
+      "var": "wSerialOtherGameboyRandomNumberListBlock+0x70"
+    },
+    {
+      "addr": "$CDF2",
+      "name": "wSerialOtherGameboyRandomNumberListBlock+0x71",
+      "before": "0x3B",
+      "after": "0x7F",
+      "var": "wSerialOtherGameboyRandomNumberListBlock+0x71"
+    },
+    {
+      "addr": "$CDF3",
+      "name": "wSerialOtherGameboyRandomNumberListBlock+0x72",
+      "before": "0x3C",
+      "after": "0x7F",
+      "var": "wSerialOtherGameboyRandomNumberListBlock+0x72"
+    },
+    {
+      "addr": "$CDF4",
+      "name": "wSerialOtherGameboyRandomNumberListBlock+0x73",
+      "before": "0x3D",
+      "after": "0x7F",
+      "var": "wSerialOtherGameboyRandomNumberListBlock+0x73"
+    },
+    {
+      "addr": "$CDF5",
+      "name": "wSerialOtherGameboyRandomNumberListBlock+0x74",
+      "before": "0x3E",
+      "after": "0x7F",
+      "var": "wSerialOtherGameboyRandomNumberListBlock+0x74"
+    },
+    {
+      "addr": "$CDF6",
+      "name": "wSerialOtherGameboyRandomNumberListBlock+0x75",
+      "before": "0x3F",
+      "after": "0x7F",
+      "var": "wSerialOtherGameboyRandomNumberListBlock+0x75"
+    },
+    {
+      "addr": "$CDF8",
+      "name": "wSerialOtherGameboyRandomNumberListBlock+0x77",
+      "before": "0x7F",
+      "after": "0x7C",
+      "var": "wSerialOtherGameboyRandomNumberListBlock+0x77"
+    },
+    {
+      "addr": "$CDF9",
+      "name": "wSerialOtherGameboyRandomNumberListBlock+0x78",
+      "before": "0x7F",
+      "after": "0x24",
+      "var": "wSerialOtherGameboyRandomNumberListBlock+0x78"
+    },
+    {
+      "addr": "$CDFA",
+      "name": "wSerialOtherGameboyRandomNumberListBlock+0x79",
+      "before": "0x7F",
+      "after": "0x25",
+      "var": "wSerialOtherGameboyRandomNumberListBlock+0x79"
+    },
+    {
+      "addr": "$CDFB",
+      "name": "wSerialOtherGameboyRandomNumberListBlock+0x7A",
+      "before": "0xF4",
+      "after": "0x00",
+      "var": "wSerialOtherGameboyRandomNumberListBlock+0x7A"
+    },
+    {
+      "addr": "$CDFC",
+      "name": "wSerialOtherGameboyRandomNumberListBlock+0x7B",
+      "before": "0x41",
+      "after": "0x00",
+      "var": "wSerialOtherGameboyRandomNumberListBlock+0x7B"
+    },
+    {
+      "addr": "$CDFD",
+      "name": "wSerialOtherGameboyRandomNumberListBlock+0x7C",
+      "before": "0x42",
+      "after": "0x24",
+      "var": "wSerialOtherGameboyRandomNumberListBlock+0x7C"
+    },
+    {
+      "addr": "$CDFE",
+      "name": "wSerialOtherGameboyRandomNumberListBlock+0x7D",
+      "before": "0x43",
+      "after": "0x25",
+      "var": "wSerialOtherGameboyRandomNumberListBlock+0x7D"
+    },
+    {
+      "addr": "$CDFF",
+      "name": "wSerialOtherGameboyRandomNumberListBlock+0x7E",
+      "before": "0x44",
+      "after": "0x00",
+      "var": "wSerialOtherGameboyRandomNumberListBlock+0x7E"
+    },
+    {
+      "addr": "$CE00",
+      "name": "wSerialOtherGameboyRandomNumberListBlock+0x7F",
+      "before": "0x45",
+      "after": "0x00",
+      "var": "wSerialOtherGameboyRandomNumberListBlock+0x7F"
+    },
+    {
+      "addr": "$CE01",
+      "name": "wSerialOtherGameboyRandomNumberListBlock+0x80",
+      "before": "0x46",
+      "after": "0x24",
+      "var": "wSerialOtherGameboyRandomNumberListBlock+0x80"
+    },
+    {
+      "addr": "$CE02",
+      "name": "wSerialOtherGameboyRandomNumberListBlock+0x81",
+      "before": "0x47",
+      "after": "0x25",
+      "var": "wSerialOtherGameboyRandomNumberListBlock+0x81"
+    },
+    {
+      "addr": "$CE03",
+      "name": "wSerialOtherGameboyRandomNumberListBlock+0x82",
+      "before": "0x48",
+      "after": "0x7C",
+      "var": "wSerialOtherGameboyRandomNumberListBlock+0x82"
+    },
+    {
+      "addr": "$CE04",
+      "name": "wSerialOtherGameboyRandomNumberListBlock+0x83",
+      "before": "0xF4",
+      "after": "0x7F",
+      "var": "wSerialOtherGameboyRandomNumberListBlock+0x83"
+    },
+    {
+      "addr": "$CE05",
+      "name": "wSerialOtherGameboyRandomNumberListBlock+0x84",
+      "before": "0x4A",
+      "after": "0x98",
+      "var": "wSerialOtherGameboyRandomNumberListBlock+0x84"
+    },
+    {
+      "addr": "$CE06",
+      "name": "wSerialOtherGameboyRandomNumberListBlock+0x85",
+      "before": "0x4B",
+      "after": "0x84",
+      "var": "wSerialOtherGameboyRandomNumberListBlock+0x85"
+    },
+    {
+      "addr": "$CE07",
+      "name": "wSerialOtherGameboyRandomNumberListBlock+0x86",
+      "before": "0x4C",
+      "after": "0x8B",
+      "var": "wSerialOtherGameboyRandomNumberListBlock+0x86"
+    },
+    {
+      "addr": "$CE08",
+      "name": "wSerialOtherGameboyRandomNumberListBlock+0x87",
+      "before": "0x4D",
+      "after": "0x8B",
+      "var": "wSerialOtherGameboyRandomNumberListBlock+0x87"
+    },
+    {
+      "addr": "$CE09",
+      "name": "wSerialOtherGameboyRandomNumberListBlock+0x88",
+      "before": "0x4E",
+      "after": "0x8E",
+      "var": "wSerialOtherGameboyRandomNumberListBlock+0x88"
+    },
+    {
+      "addr": "$CE0A",
+      "name": "wSerialOtherGameboyRandomNumberListBlock+0x89",
+      "before": "0x4F",
+      "after": "0x96",
+      "var": "wSerialOtherGameboyRandomNumberListBlock+0x89"
+    },
+    {
+      "addr": "$CE0C",
+      "name": "wSerialOtherGameboyRandomNumberListBlock+0x8B",
+      "before": "0x7F",
+      "after": "0x7C",
+      "var": "wSerialOtherGameboyRandomNumberListBlock+0x8B"
+    },
+    {
+      "addr": "$CE0D",
+      "name": "wSerialOtherGameboyRandomNumberListBlock+0x8C",
+      "before": "0x7F",
+      "after": "0x34",
+      "var": "wSerialOtherGameboyRandomNumberListBlock+0x8C"
+    },
+    {
+      "addr": "$CE0E",
+      "name": "wSerialOtherGameboyRandomNumberListBlock+0x8D",
+      "before": "0x7F",
+      "after": "0x35",
+      "var": "wSerialOtherGameboyRandomNumberListBlock+0x8D"
+    },
+    {
+      "addr": "$CE0F",
+      "name": "wSerialOtherGameboyRandomNumberListBlock+0x8E",
+      "before": "0xF4",
+      "after": "0x00",
+      "var": "wSerialOtherGameboyRandomNumberListBlock+0x8E"
+    },
+    {
+      "addr": "$CE10",
+      "name": "wSerialOtherGameboyRandomNumberListBlock+0x8F",
+      "before": "0x6A",
+      "after": "0x00",
+      "var": "wSerialOtherGameboyRandomNumberListBlock+0x8F"
+    },
+    {
+      "addr": "$CE11",
+      "name": "wSerialOtherGameboyRandomNumberListBlock+0x90",
+      "before": "0x6B",
+      "after": "0x34",
+      "var": "wSerialOtherGameboyRandomNumberListBlock+0x90"
+    },
+    {
+      "addr": "$CE12",
+      "name": "wSerialOtherGameboyRandomNumberListBlock+0x91",
+      "before": "0x6C",
+      "after": "0x35",
+      "var": "wSerialOtherGameboyRandomNumberListBlock+0x91"
+    },
+    {
+      "addr": "$CE13",
+      "name": "wSerialOtherGameboyRandomNumberListBlock+0x92",
+      "before": "0x6D",
+      "after": "0x00",
+      "var": "wSerialOtherGameboyRandomNumberListBlock+0x92"
+    },
+    {
+      "addr": "$CE14",
+      "name": "wSerialOtherGameboyRandomNumberListBlock+0x93",
+      "before": "0xF4",
+      "after": "0x00",
+      "var": "wSerialOtherGameboyRandomNumberListBlock+0x93"
+    },
+    {
+      "addr": "$CE15",
+      "name": "wSerialOtherGameboyRandomNumberListBlock+0x94",
+      "before": "0xF4",
+      "after": "0x34",
+      "var": "wSerialOtherGameboyRandomNumberListBlock+0x94"
+    },
+    {
+      "addr": "$CE16",
+      "name": "wSerialOtherGameboyRandomNumberListBlock+0x95",
+      "before": "0xF4",
+      "after": "0x35",
+      "var": "wSerialOtherGameboyRandomNumberListBlock+0x95"
+    },
+    {
+      "addr": "$CE17",
+      "name": "wSerialOtherGameboyRandomNumberListBlock+0x96",
+      "before": "0xF4",
+      "after": "0x7C",
+      "var": "wSerialOtherGameboyRandomNumberListBlock+0x96"
+    },
+    {
+      "addr": "$CE18",
+      "name": "wSerialOtherGameboyRandomNumberListBlock+0x97",
+      "before": "0xF4",
+      "after": "0x7F",
+      "var": "wSerialOtherGameboyRandomNumberListBlock+0x97"
+    },
+    {
+      "addr": "$CE19",
+      "name": "wSerialOtherGameboyRandomNumberListBlock+0x98",
+      "before": "0xF4",
+      "after": "0x7F",
+      "var": "wSerialOtherGameboyRandomNumberListBlock+0x98"
+    },
+    {
+      "addr": "$CE1A",
+      "name": "wSerialOtherGameboyRandomNumberListBlock+0x99",
+      "before": "0x6E",
+      "after": "0x7F",
+      "var": "wSerialOtherGameboyRandomNumberListBlock+0x99"
+    },
+    {
+      "addr": "$CE1B",
+      "name": "wSerialOtherGameboyRandomNumberListBlock+0x9A",
+      "before": "0x6F",
+      "after": "0x7F",
+      "var": "wSerialOtherGameboyRandomNumberListBlock+0x9A"
+    },
+    {
+      "addr": "$CE1C",
+      "name": "wSerialOtherGameboyRandomNumberListBlock+0x9B",
+      "before": "0x70",
+      "after": "0x7F",
+      "var": "wSerialOtherGameboyRandomNumberListBlock+0x9B"
+    },
+    {
+      "addr": "$CE1D",
+      "name": "wSerialOtherGameboyRandomNumberListBlock+0x9C",
+      "before": "0x71",
+      "after": "0x7F",
+      "var": "wSerialOtherGameboyRandomNumberListBlock+0x9C"
+    },
+    {
+      "addr": "$CE1E",
+      "name": "wSerialOtherGameboyRandomNumberListBlock+0x9D",
+      "before": "0xF4",
+      "after": "0x7F",
+      "var": "wSerialOtherGameboyRandomNumberListBlock+0x9D"
+    },
+    {
+      "addr": "$CE20",
+      "name": "wSerialOtherGameboyRandomNumberListBlock+0x9F",
+      "before": "0x7F",
+      "after": "0x7C",
+      "var": "wSerialOtherGameboyRandomNumberListBlock+0x9F"
+    },
+    {
+      "addr": "$CE21",
+      "name": "wSerialOtherGameboyRandomNumberListBlock+0xA0",
+      "before": "0x7F",
+      "after": "0x06",
+      "var": "wSerialOtherGameboyRandomNumberListBlock+0xA0"
+    },
+    {
+      "addr": "$CE22",
+      "name": "wSerialOtherGameboyRandomNumberListBlock+0xA1",
+      "before": "0x7F",
+      "after": "0x07",
+      "var": "wSerialOtherGameboyRandomNumberListBlock+0xA1"
+    },
+    {
+      "addr": "$CE23",
+      "name": "wSerialOtherGameboyRandomNumberListBlock+0xA2",
+      "before": "0x7F",
+      "after": "0x01",
+      "var": "wSerialOtherGameboyRandomNumberListBlock+0xA2"
+    },
+    {
+      "addr": "$CE24",
+      "name": "wSerialOtherGameboyRandomNumberListBlock+0xA3",
+      "before": "0x7F",
+      "after": "0x01",
+      "var": "wSerialOtherGameboyRandomNumberListBlock+0xA3"
+    },
+    {
+      "addr": "$CE25",
+      "name": "wSerialOtherGameboyRandomNumberListBlock+0xA4",
+      "before": "0x7F",
+      "after": "0x01",
+      "var": "wSerialOtherGameboyRandomNumberListBlock+0xA4"
+    },
+    {
+      "addr": "$CE26",
+      "name": "wSerialOtherGameboyRandomNumberListBlock+0xA5",
+      "before": "0x7F",
+      "after": "0x01",
+      "var": "wSerialOtherGameboyRandomNumberListBlock+0xA5"
+    },
+    {
+      "addr": "$CE27",
+      "name": "wSerialOtherGameboyRandomNumberListBlock+0xA6",
+      "before": "0x7F",
+      "after": "0x01",
+      "var": "wSerialOtherGameboyRandomNumberListBlock+0xA6"
+    },
+    {
+      "addr": "$CE28",
+      "name": "wSerialOtherGameboyRandomNumberListBlock+0xA7",
+      "before": "0x7F",
+      "after": "0x01",
+      "var": "wSerialOtherGameboyRandomNumberListBlock+0xA7"
+    },
+    {
+      "addr": "$CE29",
+      "name": "wSerialOtherGameboyRandomNumberListBlock+0xA8",
+      "before": "0x7F",
+      "after": "0x0C",
+      "var": "wSerialOtherGameboyRandomNumberListBlock+0xA8"
+    },
+    {
+      "addr": "$CE2A",
+      "name": "wSerialOtherGameboyRandomNumberListBlock+0xA9",
+      "before": "0x7F",
+      "after": "0x0D",
+      "var": "wSerialOtherGameboyRandomNumberListBlock+0xA9"
+    },
+    {
+      "addr": "$CE2B",
+      "name": "wSerialOtherGameboyRandomNumberListBlock+0xAA",
+      "before": "0x7F",
+      "after": "0x7C",
+      "var": "wSerialOtherGameboyRandomNumberListBlock+0xAA"
+    },
+    {
+      "addr": "$CE2D",
+      "name": "wSerialOtherGameboyRandomNumberListBlock+0xAC",
+      "before": "0x7F",
+      "after": "0x92",
+      "var": "wSerialOtherGameboyRandomNumberListBlock+0xAC"
+    },
+    {
+      "addr": "$CE2E",
+      "name": "wSerialOtherGameboyRandomNumberListBlock+0xAD",
+      "before": "0x7F",
+      "after": "0x80",
+      "var": "wSerialOtherGameboyRandomNumberListBlock+0xAD"
+    },
+    {
+      "addr": "$CE2F",
+      "name": "wSerialOtherGameboyRandomNumberListBlock+0xAE",
+      "before": "0x7F",
+      "after": "0x95",
+      "var": "wSerialOtherGameboyRandomNumberListBlock+0xAE"
+    },
+    {
+      "addr": "$CE30",
+      "name": "wSerialOtherGameboyRandomNumberListBlock+0xAF",
+      "before": "0x7F",
+      "after": "0x84",
+      "var": "wSerialOtherGameboyRandomNumberListBlock+0xAF"
+    },
+    {
+      "addr": "$CE34",
+      "name": "wSerialOtherGameboyRandomNumberListBlock+0xB3",
+      "before": "0x7F",
+      "after": "0x7C",
+      "var": "wSerialOtherGameboyRandomNumberListBlock+0xB3"
+    },
+    {
+      "addr": "$CE35",
+      "name": "wSerialOtherGameboyRandomNumberListBlock+0xB4",
+      "before": "0x7F",
+      "after": "0x16",
+      "var": "wSerialOtherGameboyRandomNumberListBlock+0xB4"
+    },
+    {
+      "addr": "$CE36",
+      "name": "wSerialOtherGameboyRandomNumberListBlock+0xB5",
+      "before": "0x7F",
+      "after": "0x17",
+      "var": "wSerialOtherGameboyRandomNumberListBlock+0xB5"
+    },
+    {
+      "addr": "$CE37",
+      "name": "wSerialOtherGameboyRandomNumberListBlock+0xB6",
+      "before": "0x7F",
+      "after": "0x01",
+      "var": "wSerialOtherGameboyRandomNumberListBlock+0xB6"
+    },
+    {
+      "addr": "$CE38",
+      "name": "wSerialOtherGameboyRandomNumberListBlock+0xB7",
+      "before": "0x7F",
+      "after": "0x01",
+      "var": "wSerialOtherGameboyRandomNumberListBlock+0xB7"
+    },
+    {
+      "addr": "$CE39",
+      "name": "wSerialOtherGameboyRandomNumberListBlock+0xB8",
+      "before": "0x7F",
+      "after": "0x01",
+      "var": "wSerialOtherGameboyRandomNumberListBlock+0xB8"
+    },
+    {
+      "addr": "$CE3A",
+      "name": "wSerialOtherGameboyRandomNumberListBlock+0xB9",
+      "before": "0x7F",
+      "after": "0x01",
+      "var": "wSerialOtherGameboyRandomNumberListBlock+0xB9"
+    },
+    {
+      "addr": "$CE3B",
+      "name": "wSerialOtherGameboyRandomNumberListBlock+0xBA",
+      "before": "0x7F",
+      "after": "0x01",
+      "var": "wSerialOtherGameboyRandomNumberListBlock+0xBA"
+    },
+    {
+      "addr": "$CE3C",
+      "name": "wSerialOtherGameboyRandomNumberListBlock+0xBB",
+      "before": "0x7F",
+      "after": "0x01",
+      "var": "wSerialOtherGameboyRandomNumberListBlock+0xBB"
+    },
+    {
+      "addr": "$CE3D",
+      "name": "wSerialOtherGameboyRandomNumberListBlock+0xBC",
+      "before": "0x7F",
+      "after": "0x1C",
+      "var": "wSerialOtherGameboyRandomNumberListBlock+0xBC"
+    },
+    {
+      "addr": "$CE3E",
+      "name": "wSerialOtherGameboyRandomNumberListBlock+0xBD",
+      "before": "0x7F",
+      "after": "0x1D",
+      "var": "wSerialOtherGameboyRandomNumberListBlock+0xBD"
+    },
+    {
+      "addr": "$CE3F",
+      "name": "wSerialOtherGameboyRandomNumberListBlock+0xBE",
+      "before": "0x7F",
+      "after": "0x7C",
+      "var": "wSerialOtherGameboyRandomNumberListBlock+0xBE"
+    },
+    {
+      "addr": "$CE48",
+      "name": "wSerialOtherGameboyRandomNumberListBlock+0xC7",
+      "before": "0x7F",
+      "after": "0x7C",
+      "var": "wSerialOtherGameboyRandomNumberListBlock+0xC7"
+    },
+    {
+      "addr": "$CE49",
+      "name": "wSerialOtherGameboyRandomNumberListBlock+0xC8",
+      "before": "0x7F",
+      "after": "0x01",
+      "var": "wSerialOtherGameboyRandomNumberListBlock+0xC8"
+    },
+    {
+      "addr": "$CE4A",
+      "name": "wSerialOtherGameboyRandomNumberListBlock+0xC9",
+      "before": "0x7F",
+      "after": "0x01",
+      "var": "wSerialOtherGameboyRandomNumberListBlock+0xC9"
+    },
+    {
+      "addr": "$CE4B",
+      "name": "wSerialOtherGameboyRandomNumberListBlock+0xCA",
+      "before": "0x7F",
+      "after": "0x01",
+      "var": "wSerialOtherGameboyRandomNumberListBlock+0xCA"
+    },
+    {
+      "addr": "$CE4C",
+      "name": "wSerialOtherGameboyRandomNumberListBlock+0xCB",
+      "before": "0x7F",
+      "after": "0x01",
+      "var": "wSerialOtherGameboyRandomNumberListBlock+0xCB"
+    },
+    {
+      "addr": "$CE4D",
+      "name": "wSerialOtherGameboyRandomNumberListBlock+0xCC",
+      "before": "0x7F",
+      "after": "0x01",
+      "var": "wSerialOtherGameboyRandomNumberListBlock+0xCC"
+    },
+    {
+      "addr": "$CE4E",
+      "name": "wSerialOtherGameboyRandomNumberListBlock+0xCD",
+      "before": "0x7F",
+      "after": "0x01",
+      "var": "wSerialOtherGameboyRandomNumberListBlock+0xCD"
+    },
+    {
+      "addr": "$CE4F",
+      "name": "wSerialOtherGameboyRandomNumberListBlock+0xCE",
+      "before": "0x7F",
+      "after": "0x01",
+      "var": "wSerialOtherGameboyRandomNumberListBlock+0xCE"
+    },
+    {
+      "addr": "$CE50",
+      "name": "wSerialOtherGameboyRandomNumberListBlock+0xCF",
+      "before": "0x7F",
+      "after": "0x01",
+      "var": "wSerialOtherGameboyRandomNumberListBlock+0xCF"
+    },
+    {
+      "addr": "$CE51",
+      "name": "wSerialOtherGameboyRandomNumberListBlock+0xD0",
+      "before": "0x7F",
+      "after": "0x01",
+      "var": "wSerialOtherGameboyRandomNumberListBlock+0xD0"
+    },
+    {
+      "addr": "$CE52",
+      "name": "wSerialOtherGameboyRandomNumberListBlock+0xD1",
+      "before": "0x7F",
+      "after": "0x01",
+      "var": "wSerialOtherGameboyRandomNumberListBlock+0xD1"
+    },
+    {
+      "addr": "$CE53",
+      "name": "wSerialOtherGameboyRandomNumberListBlock+0xD2",
+      "before": "0x7F",
+      "after": "0x7C",
+      "var": "wSerialOtherGameboyRandomNumberListBlock+0xD2"
+    },
+    {
+      "addr": "$CE55",
+      "name": "wSerialOtherGameboyRandomNumberListBlock+0xD4",
+      "before": "0x7F",
+      "after": "0x8E",
+      "var": "wSerialOtherGameboyRandomNumberListBlock+0xD4"
+    },
+    {
+      "addr": "$CE56",
+      "name": "wSerialOtherGameboyRandomNumberListBlock+0xD5",
+      "before": "0x7F",
+      "after": "0x8F",
+      "var": "wSerialOtherGameboyRandomNumberListBlock+0xD5"
+    },
+    {
+      "addr": "$CE57",
+      "name": "wSerialOtherGameboyRandomNumberListBlock+0xD6",
+      "before": "0x7F",
+      "after": "0x93",
+      "var": "wSerialOtherGameboyRandomNumberListBlock+0xD6"
+    },
+    {
+      "addr": "$CE58",
+      "name": "wSerialOtherGameboyRandomNumberListBlock+0xD7",
+      "before": "0x7F",
+      "after": "0x88",
+      "var": "wSerialOtherGameboyRandomNumberListBlock+0xD7"
+    },
+    {
+      "addr": "$CE59",
+      "name": "wSerialOtherGameboyRandomNumberListBlock+0xD8",
+      "before": "0x7F",
+      "after": "0x8E",
+      "var": "wSerialOtherGameboyRandomNumberListBlock+0xD8"
+    },
+    {
+      "addr": "$CE5A",
+      "name": "wSerialOtherGameboyRandomNumberListBlock+0xD9",
+      "before": "0x7F",
+      "after": "0x8D",
+      "var": "wSerialOtherGameboyRandomNumberListBlock+0xD9"
+    },
+    {
+      "addr": "$CE5C",
+      "name": "wSerialOtherGameboyRandomNumberListBlock+0xDB",
+      "before": "0x7F",
+      "after": "0x7C",
+      "var": "wSerialOtherGameboyRandomNumberListBlock+0xDB"
+    },
+    {
+      "addr": "$CE5D",
+      "name": "wSerialOtherGameboyRandomNumberListBlock+0xDC",
+      "before": "0x7F",
+      "after": "0x01",
+      "var": "wSerialOtherGameboyRandomNumberListBlock+0xDC"
+    },
+    {
+      "addr": "$CE5E",
+      "name": "wSerialOtherGameboyRandomNumberListBlock+0xDD",
+      "before": "0x7F",
+      "after": "0x01",
+      "var": "wSerialOtherGameboyRandomNumberListBlock+0xDD"
+    },
+    {
+      "addr": "$CE5F",
+      "name": "wSerialOtherGameboyRandomNumberListBlock+0xDE",
+      "before": "0x7F",
+      "after": "0x01",
+      "var": "wSerialOtherGameboyRandomNumberListBlock+0xDE"
+    },
+    {
+      "addr": "$CE60",
+      "name": "wSerialOtherGameboyRandomNumberListBlock+0xDF",
+      "before": "0x7F",
+      "after": "0x01",
+      "var": "wSerialOtherGameboyRandomNumberListBlock+0xDF"
+    },
+    {
+      "addr": "$CE61",
+      "name": "wSerialOtherGameboyRandomNumberListBlock+0xE0",
+      "before": "0x7F",
+      "after": "0x01",
+      "var": "wSerialOtherGameboyRandomNumberListBlock+0xE0"
+    },
+    {
+      "addr": "$CE62",
+      "name": "wSerialOtherGameboyRandomNumberListBlock+0xE1",
+      "before": "0x7F",
+      "after": "0x01",
+      "var": "wSerialOtherGameboyRandomNumberListBlock+0xE1"
+    },
+    {
+      "addr": "$CE63",
+      "name": "wSerialOtherGameboyRandomNumberListBlock+0xE2",
+      "before": "0x7F",
+      "after": "0x01",
+      "var": "wSerialOtherGameboyRandomNumberListBlock+0xE2"
+    },
+    {
+      "addr": "$CE64",
+      "name": "wSerialOtherGameboyRandomNumberListBlock+0xE3",
+      "before": "0x7F",
+      "after": "0x01",
+      "var": "wSerialOtherGameboyRandomNumberListBlock+0xE3"
+    },
+    {
+      "addr": "$CE65",
+      "name": "wSerialOtherGameboyRandomNumberListBlock+0xE4",
+      "before": "0x7F",
+      "after": "0x01",
+      "var": "wSerialOtherGameboyRandomNumberListBlock+0xE4"
+    },
+    {
+      "addr": "$CE66",
+      "name": "wSerialOtherGameboyRandomNumberListBlock+0xE5",
+      "before": "0x7F",
+      "after": "0x01",
+      "var": "wSerialOtherGameboyRandomNumberListBlock+0xE5"
+    },
+    {
+      "addr": "$CE67",
+      "name": "wSerialOtherGameboyRandomNumberListBlock+0xE6",
+      "before": "0x7F",
+      "after": "0x7C",
+      "var": "wSerialOtherGameboyRandomNumberListBlock+0xE6"
+    },
+    {
+      "addr": "$CE70",
+      "name": "wSerialOtherGameboyRandomNumberListBlock+0xEF",
+      "before": "0x7F",
+      "after": "0x7C",
+      "var": "wSerialOtherGameboyRandomNumberListBlock+0xEF"
+    },
+    {
+      "addr": "$CE71",
+      "name": "wSerialOtherGameboyRandomNumberListBlock+0xF0",
+      "before": "0x7F",
+      "after": "0x01",
+      "var": "wSerialOtherGameboyRandomNumberListBlock+0xF0"
+    },
+    {
+      "addr": "$CE72",
+      "name": "wSerialOtherGameboyRandomNumberListBlock+0xF1",
+      "before": "0x7F",
+      "after": "0x01",
+      "var": "wSerialOtherGameboyRandomNumberListBlock+0xF1"
+    },
+    {
+      "addr": "$CE73",
+      "name": "wSerialOtherGameboyRandomNumberListBlock+0xF2",
+      "before": "0x7F",
+      "after": "0x01",
+      "var": "wSerialOtherGameboyRandomNumberListBlock+0xF2"
+    },
+    {
+      "addr": "$CE74",
+      "name": "wSerialOtherGameboyRandomNumberListBlock+0xF3",
+      "before": "0x7F",
+      "after": "0x01",
+      "var": "wSerialOtherGameboyRandomNumberListBlock+0xF3"
+    },
+    {
+      "addr": "$CE75",
+      "name": "wSerialOtherGameboyRandomNumberListBlock+0xF4",
+      "before": "0x7F",
+      "after": "0x01",
+      "var": "wSerialOtherGameboyRandomNumberListBlock+0xF4"
+    },
+    {
+      "addr": "$CE76",
+      "name": "wSerialOtherGameboyRandomNumberListBlock+0xF5",
+      "before": "0x7F",
+      "after": "0x01",
+      "var": "wSerialOtherGameboyRandomNumberListBlock+0xF5"
+    },
+    {
+      "addr": "$CE77",
+      "name": "wSerialOtherGameboyRandomNumberListBlock+0xF6",
+      "before": "0x7F",
+      "after": "0x01",
+      "var": "wSerialOtherGameboyRandomNumberListBlock+0xF6"
+    },
+    {
+      "addr": "$CE78",
+      "name": "wSerialOtherGameboyRandomNumberListBlock+0xF7",
+      "before": "0x7F",
+      "after": "0x01",
+      "var": "wSerialOtherGameboyRandomNumberListBlock+0xF7"
+    },
+    {
+      "addr": "$CE79",
+      "name": "wSerialOtherGameboyRandomNumberListBlock+0xF8",
+      "before": "0x7F",
+      "after": "0x01",
+      "var": "wSerialOtherGameboyRandomNumberListBlock+0xF8"
+    },
+    {
+      "addr": "$CE7A",
+      "name": "wSerialOtherGameboyRandomNumberListBlock+0xF9",
+      "before": "0x7F",
+      "after": "0x01",
+      "var": "wSerialOtherGameboyRandomNumberListBlock+0xF9"
+    },
+    {
+      "addr": "$CE7B",
+      "name": "wSerialOtherGameboyRandomNumberListBlock+0xFA",
+      "before": "0x7F",
+      "after": "0x7C",
+      "var": "wSerialOtherGameboyRandomNumberListBlock+0xFA"
+    },
+    {
+      "addr": "$CE7D",
+      "name": "wSerialOtherGameboyRandomNumberListBlock+0xFC",
+      "before": "0x7F",
+      "after": "0x84",
+      "var": "wSerialOtherGameboyRandomNumberListBlock+0xFC"
+    },
+    {
+      "addr": "$CE7E",
+      "name": "wSerialOtherGameboyRandomNumberListBlock+0xFD",
+      "before": "0x7F",
+      "after": "0x97",
+      "var": "wSerialOtherGameboyRandomNumberListBlock+0xFD"
+    },
+    {
+      "addr": "$CE7F",
+      "name": "wSerialOtherGameboyRandomNumberListBlock+0xFE",
+      "before": "0x7F",
+      "after": "0x88",
+      "var": "wSerialOtherGameboyRandomNumberListBlock+0xFE"
+    },
+    {
+      "addr": "$CE80",
+      "name": "wSerialOtherGameboyRandomNumberListBlock+0xFF",
+      "before": "0x7F",
+      "after": "0x93",
+      "var": "wSerialOtherGameboyRandomNumberListBlock+0xFF"
+    },
+    {
+      "addr": "$CE84",
+      "name": "wSerialOtherGameboyRandomNumberListBlock+0x103",
+      "before": "0x7F",
+      "after": "0x7C",
+      "var": "wSerialOtherGameboyRandomNumberListBlock+0x103"
+    },
+    {
+      "addr": "$CE85",
+      "name": "wSerialOtherGameboyRandomNumberListBlock+0x104",
+      "before": "0x7F",
+      "after": "0x01",
+      "var": "wSerialOtherGameboyRandomNumberListBlock+0x104"
+    },
+    {
+      "addr": "$CE86",
+      "name": "wSerialOtherGameboyRandomNumberListBlock+0x105",
+      "before": "0x7F",
+      "after": "0x01",
+      "var": "wSerialOtherGameboyRandomNumberListBlock+0x105"
+    },
+    {
+      "addr": "$CE87",
+      "name": "wSerialOtherGameboyRandomNumberListBlock+0x106",
+      "before": "0x7F",
+      "after": "0x01",
+      "var": "wSerialOtherGameboyRandomNumberListBlock+0x106"
+    },
+    {
+      "addr": "$CE88",
+      "name": "wSerialOtherGameboyRandomNumberListBlock+0x107",
+      "before": "0x7F",
+      "after": "0x01",
+      "var": "wSerialOtherGameboyRandomNumberListBlock+0x107"
+    },
+    {
+      "addr": "$CE89",
+      "name": "wSerialOtherGameboyRandomNumberListBlock+0x108",
+      "before": "0x7F",
+      "after": "0x01",
+      "var": "wSerialOtherGameboyRandomNumberListBlock+0x108"
+    },
+    {
+      "addr": "$CE8A",
+      "name": "wSerialOtherGameboyRandomNumberListBlock+0x109",
+      "before": "0x7F",
+      "after": "0x01",
+      "var": "wSerialOtherGameboyRandomNumberListBlock+0x109"
+    },
+    {
+      "addr": "$CE8B",
+      "name": "wSerialOtherGameboyRandomNumberListBlock+0x10A",
+      "before": "0x7F",
+      "after": "0x01",
+      "var": "wSerialOtherGameboyRandomNumberListBlock+0x10A"
+    },
+    {
+      "addr": "$CE8C",
+      "name": "wSerialOtherGameboyRandomNumberListBlock+0x10B",
+      "before": "0x7F",
+      "after": "0x01",
+      "var": "wSerialOtherGameboyRandomNumberListBlock+0x10B"
+    },
+    {
+      "addr": "$CE8D",
+      "name": "wSerialOtherGameboyRandomNumberListBlock+0x10C",
+      "before": "0x7F",
+      "after": "0x01",
+      "var": "wSerialOtherGameboyRandomNumberListBlock+0x10C"
+    },
+    {
+      "addr": "$CE8E",
+      "name": "wSerialOtherGameboyRandomNumberListBlock+0x10D",
+      "before": "0x7F",
+      "after": "0x01",
+      "var": "wSerialOtherGameboyRandomNumberListBlock+0x10D"
+    },
+    {
+      "addr": "$CE8F",
+      "name": "wSerialOtherGameboyRandomNumberListBlock+0x10E",
+      "before": "0x7F",
+      "after": "0x7D",
+      "var": "wSerialOtherGameboyRandomNumberListBlock+0x10E"
+    },
+    {
+      "addr": "$CE90",
+      "name": "wSerialOtherGameboyRandomNumberListBlock+0x10F",
+      "before": "0x7F",
+      "after": "0x7A",
+      "var": "wSerialOtherGameboyRandomNumberListBlock+0x10F"
+    },
+    {
+      "addr": "$CE91",
+      "name": "wSerialOtherGameboyRandomNumberListBlock+0x110",
+      "before": "0x7F",
+      "after": "0x7A",
+      "var": "wSerialOtherGameboyRandomNumberListBlock+0x110"
+    },
+    {
+      "addr": "$CE92",
+      "name": "wSerialOtherGameboyRandomNumberListBlock+0x111",
+      "before": "0x7F",
+      "after": "0x7A",
+      "var": "wSerialOtherGameboyRandomNumberListBlock+0x111"
+    },
+    {
+      "addr": "$CE93",
+      "name": "wSerialOtherGameboyRandomNumberListBlock+0x112",
+      "before": "0x7F",
+      "after": "0x7A",
+      "var": "wSerialOtherGameboyRandomNumberListBlock+0x112"
+    },
+    {
+      "addr": "$CE94",
+      "name": "wSerialOtherGameboyRandomNumberListBlock+0x113",
+      "before": "0x7F",
+      "after": "0x7A",
+      "var": "wSerialOtherGameboyRandomNumberListBlock+0x113"
+    },
+    {
+      "addr": "$CE95",
+      "name": "wSerialOtherGameboyRandomNumberListBlock+0x114",
+      "before": "0x7F",
+      "after": "0x7A",
+      "var": "wSerialOtherGameboyRandomNumberListBlock+0x114"
+    },
+    {
+      "addr": "$CE96",
+      "name": "wSerialOtherGameboyRandomNumberListBlock+0x115",
+      "before": "0x7F",
+      "after": "0x7A",
+      "var": "wSerialOtherGameboyRandomNumberListBlock+0x115"
+    },
+    {
+      "addr": "$CE97",
+      "name": "wSerialOtherGameboyRandomNumberListBlock+0x116",
+      "before": "0x7F",
+      "after": "0x7A",
+      "var": "wSerialOtherGameboyRandomNumberListBlock+0x116"
+    },
+    {
+      "addr": "$CE98",
+      "name": "wSerialOtherGameboyRandomNumberListBlock+0x117",
+      "before": "0x7F",
+      "after": "0x7E",
+      "var": "wSerialOtherGameboyRandomNumberListBlock+0x117"
+    },
+    {
+      "addr": "$CE99",
+      "name": "wSerialOtherGameboyRandomNumberListBlock+0x118",
+      "before": "0x7F",
+      "after": "0x26",
+      "var": "wSerialOtherGameboyRandomNumberListBlock+0x118"
+    },
+    {
+      "addr": "$CE9A",
+      "name": "wSerialOtherGameboyRandomNumberListBlock+0x119",
+      "before": "0x7F",
+      "after": "0x27",
+      "var": "wSerialOtherGameboyRandomNumberListBlock+0x119"
+    },
+    {
+      "addr": "$CE9B",
+      "name": "wSerialOtherGameboyRandomNumberListBlock+0x11A",
+      "before": "0x7F",
+      "after": "0x28",
+      "var": "wSerialOtherGameboyRandomNumberListBlock+0x11A"
+    },
+    {
+      "addr": "$CE9C",
+      "name": "wSerialOtherGameboyRandomNumberListBlock+0x11B",
+      "before": "0x7F",
+      "after": "0x29",
+      "var": "wSerialOtherGameboyRandomNumberListBlock+0x11B"
+    },
+    {
+      "addr": "$CE9D",
+      "name": "wSerialOtherGameboyRandomNumberListBlock+0x11C",
+      "before": "0x7F",
+      "after": "0x02",
+      "var": "wSerialOtherGameboyRandomNumberListBlock+0x11C"
+    },
+    {
+      "addr": "$CE9E",
+      "name": "wSerialOtherGameboyRandomNumberListBlock+0x11D",
+      "before": "0x7F",
+      "after": "0x03",
+      "var": "wSerialOtherGameboyRandomNumberListBlock+0x11D"
+    },
+    {
+      "addr": "$CE9F",
+      "name": "wSerialOtherGameboyRandomNumberListBlock+0x11E",
+      "before": "0x7F",
+      "after": "0x01",
+      "var": "wSerialOtherGameboyRandomNumberListBlock+0x11E"
+    },
+    {
+      "addr": "$CEA0",
+      "name": "wSerialOtherGameboyRandomNumberListBlock+0x11F",
+      "before": "0x7F",
+      "after": "0x01",
+      "var": "wSerialOtherGameboyRandomNumberListBlock+0x11F"
+    },
+    {
+      "addr": "$CEA1",
+      "name": "wSerialOtherGameboyRandomNumberListBlock+0x120",
+      "before": "0x7F",
+      "after": "0x01",
+      "var": "wSerialOtherGameboyRandomNumberListBlock+0x120"
+    },
+    {
+      "addr": "$CEA2",
+      "name": "wSerialOtherGameboyRandomNumberListBlock+0x121",
+      "before": "0x7F",
+      "after": "0x01",
+      "var": "wSerialOtherGameboyRandomNumberListBlock+0x121"
+    },
+    {
+      "addr": "$CEA3",
+      "name": "wSerialOtherGameboyRandomNumberListBlock+0x122",
+      "before": "0x7F",
+      "after": "0x10",
+      "var": "wSerialOtherGameboyRandomNumberListBlock+0x122"
+    },
+    {
+      "addr": "$CEA4",
+      "name": "wSerialOtherGameboyRandomNumberListBlock+0x123",
+      "before": "0x7F",
+      "after": "0x10",
+      "var": "wSerialOtherGameboyRandomNumberListBlock+0x123"
+    },
+    {
+      "addr": "$CEA5",
+      "name": "wSerialOtherGameboyRandomNumberListBlock+0x124",
+      "before": "0x7F",
+      "after": "0x10",
+      "var": "wSerialOtherGameboyRandomNumberListBlock+0x124"
+    },
+    {
+      "addr": "$CEA6",
+      "name": "wSerialOtherGameboyRandomNumberListBlock+0x125",
+      "before": "0x7F",
+      "after": "0x10",
+      "var": "wSerialOtherGameboyRandomNumberListBlock+0x125"
+    },
+    {
+      "addr": "$CEA7",
+      "name": "wSerialOtherGameboyRandomNumberListBlock+0x126",
+      "before": "0x7F",
+      "after": "0x10",
+      "var": "wSerialOtherGameboyRandomNumberListBlock+0x126"
+    },
+    {
+      "addr": "$CEA8",
+      "name": "wSerialOtherGameboyRandomNumberListBlock+0x127",
+      "before": "0x7F",
+      "after": "0x10",
+      "var": "wSerialOtherGameboyRandomNumberListBlock+0x127"
+    },
+    {
+      "addr": "$CEA9",
+      "name": "wSerialOtherGameboyRandomNumberListBlock+0x128",
+      "before": "0x7F",
+      "after": "0x10",
+      "var": "wSerialOtherGameboyRandomNumberListBlock+0x128"
+    },
+    {
+      "addr": "$CEAA",
+      "name": "wSerialOtherGameboyRandomNumberListBlock+0x129",
+      "before": "0x7F",
+      "after": "0x10",
+      "var": "wSerialOtherGameboyRandomNumberListBlock+0x129"
+    },
+    {
+      "addr": "$CEAB",
+      "name": "wSerialOtherGameboyRandomNumberListBlock+0x12A",
+      "before": "0x7F",
+      "after": "0x10",
+      "var": "wSerialOtherGameboyRandomNumberListBlock+0x12A"
+    },
+    {
+      "addr": "$CEAC",
+      "name": "wSerialOtherGameboyRandomNumberListBlock+0x12B",
+      "before": "0x7F",
+      "after": "0x10",
+      "var": "wSerialOtherGameboyRandomNumberListBlock+0x12B"
+    },
+    {
+      "addr": "$CEAD",
+      "name": "wSerialOtherGameboyRandomNumberListBlock+0x12C",
+      "before": "0x7F",
+      "after": "0x36",
+      "var": "wSerialOtherGameboyRandomNumberListBlock+0x12C"
+    },
+    {
+      "addr": "$CEAE",
+      "name": "wSerialOtherGameboyRandomNumberListBlock+0x12D",
+      "before": "0x7F",
+      "after": "0x37",
+      "var": "wSerialOtherGameboyRandomNumberListBlock+0x12D"
+    },
+    {
+      "addr": "$CEAF",
+      "name": "wSerialOtherGameboyRandomNumberListBlock+0x12E",
+      "before": "0x7F",
+      "after": "0x38",
+      "var": "wSerialOtherGameboyRandomNumberListBlock+0x12E"
+    },
+    {
+      "addr": "$CEB0",
+      "name": "wSerialOtherGameboyRandomNumberListBlock+0x12F",
+      "before": "0x7F",
+      "after": "0x39",
+      "var": "wSerialOtherGameboyRandomNumberListBlock+0x12F"
+    },
+    {
+      "addr": "$CEB1",
+      "name": "wSerialOtherGameboyRandomNumberListBlock+0x130",
+      "before": "0x7F",
+      "after": "0x12",
+      "var": "wSerialOtherGameboyRandomNumberListBlock+0x130"
+    },
+    {
+      "addr": "$CEB2",
+      "name": "wSerialOtherGameboyRandomNumberListBlock+0x131",
+      "before": "0x7F",
+      "after": "0x13",
+      "var": "wSerialOtherGameboyRandomNumberListBlock+0x131"
+    },
+    {
+      "addr": "$CEB3",
+      "name": "wSerialOtherGameboyRandomNumberListBlock+0x132",
+      "before": "0x7F",
+      "after": "0x01",
+      "var": "wSerialOtherGameboyRandomNumberListBlock+0x132"
+    },
+    {
+      "addr": "$CEB4",
+      "name": "wSerialOtherGameboyRandomNumberListBlock+0x133",
+      "before": "0x7F",
+      "after": "0x01",
+      "var": "wSerialOtherGameboyRandomNumberListBlock+0x133"
+    },
+    {
+      "addr": "$CEB5",
+      "name": "wSerialOtherGameboyRandomNumberListBlock+0x134",
+      "before": "0x7F",
+      "after": "0x01",
+      "var": "wSerialOtherGameboyRandomNumberListBlock+0x134"
+    },
+    {
+      "addr": "$CEB6",
+      "name": "wSerialOtherGameboyRandomNumberListBlock+0x135",
+      "before": "0x7F",
+      "after": "0x01",
+      "var": "wSerialOtherGameboyRandomNumberListBlock+0x135"
+    },
+    {
+      "addr": "$CEB7",
+      "name": "wSerialOtherGameboyRandomNumberListBlock+0x136",
+      "before": "0x7F",
+      "after": "0x10",
+      "var": "wSerialOtherGameboyRandomNumberListBlock+0x136"
+    },
+    {
+      "addr": "$CEB8",
+      "name": "wSerialOtherGameboyRandomNumberListBlock+0x137",
+      "before": "0x7F",
+      "after": "0x10",
+      "var": "wSerialOtherGameboyRandomNumberListBlock+0x137"
+    },
+    {
+      "addr": "$CEB9",
+      "name": "wSerialOtherGameboyRandomNumberListBlock+0x138",
+      "before": "0x7F",
+      "after": "0x10",
+      "var": "wSerialOtherGameboyRandomNumberListBlock+0x138"
+    },
+    {
+      "addr": "$CEBA",
+      "name": "wSerialOtherGameboyRandomNumberListBlock+0x139",
+      "before": "0x7F",
+      "after": "0x10",
+      "var": "wSerialOtherGameboyRandomNumberListBlock+0x139"
+    },
+    {
+      "addr": "$CEBB",
+      "name": "wSerialOtherGameboyRandomNumberListBlock+0x13A",
+      "before": "0x7F",
+      "after": "0x10",
+      "var": "wSerialOtherGameboyRandomNumberListBlock+0x13A"
+    },
+    {
+      "addr": "$CEBC",
+      "name": "wSerialOtherGameboyRandomNumberListBlock+0x13B",
+      "before": "0x7F",
+      "after": "0x10",
+      "var": "wSerialOtherGameboyRandomNumberListBlock+0x13B"
+    },
+    {
+      "addr": "$CEBD",
+      "name": "wSerialOtherGameboyRandomNumberListBlock+0x13C",
+      "before": "0x7F",
+      "after": "0x10",
+      "var": "wSerialOtherGameboyRandomNumberListBlock+0x13C"
+    },
+    {
+      "addr": "$CEBE",
+      "name": "wSerialOtherGameboyRandomNumberListBlock+0x13D",
+      "before": "0x7F",
+      "after": "0x10",
+      "var": "wSerialOtherGameboyRandomNumberListBlock+0x13D"
+    },
+    {
+      "addr": "$CEBF",
+      "name": "wSerialOtherGameboyRandomNumberListBlock+0x13E",
+      "before": "0x7F",
+      "after": "0x10",
+      "var": "wSerialOtherGameboyRandomNumberListBlock+0x13E"
+    },
+    {
+      "addr": "$CEC0",
+      "name": "wSerialOtherGameboyRandomNumberListBlock+0x13F",
+      "before": "0x7F",
+      "after": "0x10",
+      "var": "wSerialOtherGameboyRandomNumberListBlock+0x13F"
+    },
+    {
+      "addr": "$CEC1",
+      "name": "wSerialOtherGameboyRandomNumberListBlock+0x140",
+      "before": "0x7F",
+      "after": "0x2C",
+      "var": "wSerialOtherGameboyRandomNumberListBlock+0x140"
+    },
+    {
+      "addr": "$CEC2",
+      "name": "wSerialOtherGameboyRandomNumberListBlock+0x141",
+      "before": "0x7F",
+      "after": "0x2A",
+      "var": "wSerialOtherGameboyRandomNumberListBlock+0x141"
+    },
+    {
+      "addr": "$CEC3",
+      "name": "wSerialOtherGameboyRandomNumberListBlock+0x142",
+      "before": "0x7F",
+      "after": "0x2A",
+      "var": "wSerialOtherGameboyRandomNumberListBlock+0x142"
+    },
+    {
+      "addr": "$CEC4",
+      "name": "wSerialOtherGameboyRandomNumberListBlock+0x143",
+      "before": "0x7F",
+      "after": "0x2B",
+      "var": "wSerialOtherGameboyRandomNumberListBlock+0x143"
+    },
+    {
+      "addr": "$CEC5",
+      "name": "wSerialOtherGameboyRandomNumberListBlock+0x144",
+      "before": "0x7F",
+      "after": "0x02",
+      "var": "wSerialOtherGameboyRandomNumberListBlock+0x144"
+    },
+    {
+      "addr": "$CEC6",
+      "name": "wSerialOtherGameboyRandomNumberListBlock+0x145",
+      "before": "0x7F",
+      "after": "0x03",
+      "var": "wSerialOtherGameboyRandomNumberListBlock+0x145"
+    },
+    {
+      "addr": "$CEC7",
+      "name": "wSerialOtherGameboyRandomNumberListBlock+0x146",
+      "before": "0x7F",
+      "after": "0x01",
+      "var": "wSerialOtherGameboyRandomNumberListBlock+0x146"
+    },
+    {
+      "addr": "$CEC8",
+      "name": "wSerialOtherGameboyRandomNumberListBlock+0x147",
+      "before": "0x7F",
+      "after": "0x01",
+      "var": "wSerialOtherGameboyRandomNumberListBlock+0x147"
+    },
+    {
+      "addr": "$CEC9",
+      "name": "wSerialOtherGameboyRandomNumberListBlock+0x148",
+      "before": "0x7F",
+      "after": "0x01",
+      "var": "wSerialOtherGameboyRandomNumberListBlock+0x148"
+    },
+    {
+      "addr": "$CECA",
+      "name": "wSerialOtherGameboyRandomNumberListBlock+0x149",
+      "before": "0x7F",
+      "after": "0x01",
+      "var": "wSerialOtherGameboyRandomNumberListBlock+0x149"
+    },
+    {
+      "addr": "$CECB",
+      "name": "wSerialOtherGameboyRandomNumberListBlock+0x14A",
+      "before": "0x7F",
+      "after": "0x10",
+      "var": "wSerialOtherGameboyRandomNumberListBlock+0x14A"
+    },
+    {
+      "addr": "$CECC",
+      "name": "wSerialOtherGameboyRandomNumberListBlock+0x14B",
+      "before": "0x7F",
+      "after": "0x10",
+      "var": "wSerialOtherGameboyRandomNumberListBlock+0x14B"
+    },
+    {
+      "addr": "$CECD",
+      "name": "wSerialOtherGameboyRandomNumberListBlock+0x14C",
+      "before": "0x7F",
+      "after": "0x10",
+      "var": "wSerialOtherGameboyRandomNumberListBlock+0x14C"
+    },
+    {
+      "addr": "$CECE",
+      "name": "wSerialOtherGameboyRandomNumberListBlock+0x14D",
+      "before": "0x7F",
+      "after": "0x10",
+      "var": "wSerialOtherGameboyRandomNumberListBlock+0x14D"
+    },
+    {
+      "addr": "$CECF",
+      "name": "wSerialOtherGameboyRandomNumberListBlock+0x14E",
+      "before": "0x7F",
+      "after": "0x10",
+      "var": "wSerialOtherGameboyRandomNumberListBlock+0x14E"
+    },
+    {
+      "addr": "$CED0",
+      "name": "wSerialOtherGameboyRandomNumberListBlock+0x14F",
+      "before": "0x7F",
+      "after": "0x10",
+      "var": "wSerialOtherGameboyRandomNumberListBlock+0x14F"
+    },
+    {
+      "addr": "$CED1",
+      "name": "wSerialOtherGameboyRandomNumberListBlock+0x150",
+      "before": "0x7F",
+      "after": "0x10",
+      "var": "wSerialOtherGameboyRandomNumberListBlock+0x150"
+    },
+    {
+      "addr": "$CED2",
+      "name": "wSerialOtherGameboyRandomNumberListBlock+0x151",
+      "before": "0x7F",
+      "after": "0x10",
+      "var": "wSerialOtherGameboyRandomNumberListBlock+0x151"
+    },
+    {
+      "addr": "$CED3",
+      "name": "wSerialOtherGameboyRandomNumberListBlock+0x152",
+      "before": "0x7F",
+      "after": "0x10",
+      "var": "wSerialOtherGameboyRandomNumberListBlock+0x152"
+    },
+    {
+      "addr": "$CED4",
+      "name": "wSerialOtherGameboyRandomNumberListBlock+0x153",
+      "before": "0x7F",
+      "after": "0x10",
+      "var": "wSerialOtherGameboyRandomNumberListBlock+0x153"
+    },
+    {
+      "addr": "$CED5",
+      "name": "wSerialOtherGameboyRandomNumberListBlock+0x154",
+      "before": "0x7F",
+      "after": "0x3C",
+      "var": "wSerialOtherGameboyRandomNumberListBlock+0x154"
+    },
+    {
+      "addr": "$CED6",
+      "name": "wSerialOtherGameboyRandomNumberListBlock+0x155",
+      "before": "0x7F",
+      "after": "0x3A",
+      "var": "wSerialOtherGameboyRandomNumberListBlock+0x155"
+    },
+    {
+      "addr": "$CED7",
+      "name": "wSerialOtherGameboyRandomNumberListBlock+0x156",
+      "before": "0xE0",
+      "after": "0x3A",
+      "var": "wSerialOtherGameboyRandomNumberListBlock+0x156"
+    },
+    {
+      "addr": "$CED8",
+      "name": "wSerialOtherGameboyRandomNumberListBlock+0x157",
+      "before": "0xE1",
+      "after": "0x3B",
+      "var": "wSerialOtherGameboyRandomNumberListBlock+0x157"
+    },
+    {
+      "addr": "$CED9",
+      "name": "wSerialOtherGameboyRandomNumberListBlock+0x158",
+      "before": "0xE2",
+      "after": "0x12",
+      "var": "wSerialOtherGameboyRandomNumberListBlock+0x158"
+    },
+    {
+      "addr": "$CEDA",
+      "name": "wSerialOtherGameboyRandomNumberListBlock+0x159",
+      "before": "0xE3",
+      "after": "0x13",
+      "var": "wSerialOtherGameboyRandomNumberListBlock+0x159"
+    },
+    {
+      "addr": "$CEDB",
+      "name": "wSerialOtherGameboyRandomNumberListBlock+0x15A",
+      "before": "0xE1",
+      "after": "0x01",
+      "var": "wSerialOtherGameboyRandomNumberListBlock+0x15A"
+    },
+    {
+      "addr": "$CEDC",
+      "name": "wSerialOtherGameboyRandomNumberListBlock+0x15B",
+      "before": "0xE2",
+      "after": "0x01",
+      "var": "wSerialOtherGameboyRandomNumberListBlock+0x15B"
+    },
+    {
+      "addr": "$CEDD",
+      "name": "wSerialOtherGameboyRandomNumberListBlock+0x15C",
+      "before": "0xEE",
+      "after": "0x01",
+      "var": "wSerialOtherGameboyRandomNumberListBlock+0x15C"
+    },
+    {
+      "addr": "$CEDE",
+      "name": "wSerialOtherGameboyRandomNumberListBlock+0x15D",
+      "before": "0xE5",
+      "after": "0x01",
+      "var": "wSerialOtherGameboyRandomNumberListBlock+0x15D"
+    },
+    {
+      "addr": "$CEDF",
+      "name": "wSerialOtherGameboyRandomNumberListBlock+0x15E",
+      "before": "0xE6",
+      "after": "0x10",
+      "var": "wSerialOtherGameboyRandomNumberListBlock+0x15E"
+    },
+    {
+      "addr": "$CEE0",
+      "name": "wSerialOtherGameboyRandomNumberListBlock+0x15F",
+      "before": "0xE7",
+      "after": "0x10",
+      "var": "wSerialOtherGameboyRandomNumberListBlock+0x15F"
+    },
+    {
+      "addr": "$CEE1",
+      "name": "wSerialOtherGameboyRandomNumberListBlock+0x160",
+      "before": "0xE8",
+      "after": "0x10",
+      "var": "wSerialOtherGameboyRandomNumberListBlock+0x160"
+    },
+    {
+      "addr": "$CEE2",
+      "name": "wSerialOtherGameboyRandomNumberListBlock+0x161",
+      "before": "0xE9",
+      "after": "0x10",
+      "var": "wSerialOtherGameboyRandomNumberListBlock+0x161"
+    },
+    {
+      "addr": "$CEE3",
+      "name": "wSerialOtherGameboyRandomNumberListBlock+0x162",
+      "before": "0xEA",
+      "after": "0x10",
+      "var": "wSerialOtherGameboyRandomNumberListBlock+0x162"
+    },
+    {
+      "addr": "$CEE4",
+      "name": "wSerialOtherGameboyRandomNumberListBlock+0x163",
+      "before": "0xEB",
+      "after": "0x10",
+      "var": "wSerialOtherGameboyRandomNumberListBlock+0x163"
+    },
+    {
+      "addr": "$CEE5",
+      "name": "wSerialOtherGameboyRandomNumberListBlock+0x164",
+      "before": "0xEC",
+      "after": "0x10",
+      "var": "wSerialOtherGameboyRandomNumberListBlock+0x164"
+    },
+    {
+      "addr": "$CEE6",
+      "name": "wSerialOtherGameboyRandomNumberListBlock+0x165",
+      "before": "0xED",
+      "after": "0x10",
+      "var": "wSerialOtherGameboyRandomNumberListBlock+0x165"
+    },
+    {
+      "addr": "$CEE7",
+      "name": "wSerialOtherGameboyRandomNumberListBlock+0x166",
+      "before": "0x7F",
+      "after": "0x10",
+      "var": "wSerialOtherGameboyRandomNumberListBlock+0x166"
+    },
+    {
+      "addr": "$CEE8",
+      "name": "wSerialOtherGameboyRandomNumberListBlock+0x167",
+      "before": "0x7F",
+      "after": "0x10",
+      "var": "wSerialOtherGameboyRandomNumberListBlock+0x167"
+    },
+    {
+      "addr": "$CF0E",
+      "name": "wTilePlayerStandingOn",
+      "before": "0x00",
+      "after": "0x1C",
+      "var": "wTilePlayerStandingOn"
+    },
+    {
+      "addr": "$CF3D",
+      "name": "wPartyHPBarAttributes+0x07",
+      "before": "0x00",
+      "after": "0x05",
+      "var": "wPartyHPBarAttributes+0x07"
+    },
+    {
+      "addr": "$CF3E",
+      "name": "wPartyHPBarAttributes+0x08",
+      "before": "0x00",
+      "after": "0x03",
+      "var": "wPartyHPBarAttributes+0x08"
+    },
+    {
+      "addr": "$CF3F",
+      "name": "wPartyHPBarAttributes+0x09",
+      "before": "0x00",
+      "after": "0x0B",
+      "var": "wPartyHPBarAttributes+0x09"
+    },
+    {
+      "addr": "$CF40",
+      "name": "wPartyHPBarAttributes+0x0A",
+      "before": "0x00",
+      "after": "0x03",
+      "var": "wPartyHPBarAttributes+0x0A"
+    },
+    {
+      "addr": "$CF41",
+      "name": "wPartyHPBarAttributes+0x0B",
+      "before": "0x00",
+      "after": "0x02",
+      "var": "wPartyHPBarAttributes+0x0B"
+    },
+    {
+      "addr": "$CF43",
+      "name": "wPartyHPBarAttributes+0x0D",
+      "before": "0x00",
+      "after": "0x05",
+      "var": "wPartyHPBarAttributes+0x0D"
+    },
+    {
+      "addr": "$CF44",
+      "name": "wPartyHPBarAttributes+0x0E",
+      "before": "0x00",
+      "after": "0x05",
+      "var": "wPartyHPBarAttributes+0x0E"
+    },
+    {
+      "addr": "$CF45",
+      "name": "wPartyHPBarAttributes+0x0F",
+      "before": "0x00",
+      "after": "0x0B",
+      "var": "wPartyHPBarAttributes+0x0F"
+    },
+    {
+      "addr": "$CF46",
+      "name": "wPartyHPBarAttributes+0x10",
+      "before": "0x00",
+      "after": "0x05",
+      "var": "wPartyHPBarAttributes+0x10"
+    },
+    {
+      "addr": "$CF47",
+      "name": "wPartyHPBarAttributes+0x11",
+      "before": "0x00",
+      "after": "0x02",
+      "var": "wPartyHPBarAttributes+0x11"
+    },
+    {
+      "addr": "$CF49",
+      "name": "wPartyHPBarAttributes+0x13",
+      "before": "0x00",
+      "after": "0x05",
+      "var": "wPartyHPBarAttributes+0x13"
+    },
+    {
+      "addr": "$CF4A",
+      "name": "wExpAmountGained",
+      "before": "0x00",
+      "after": "0x07",
+      "var": "wExpAmountGained"
+    },
+    {
+      "addr": "$CF4B",
+      "name": "wExpAmountGained+0x01",
+      "before": "0x00",
+      "after": "0x0B",
+      "var": "wExpAmountGained+0x01"
+    },
+    {
+      "addr": "$CF4C",
+      "name": "wGainBoostedExp",
+      "before": "0x00",
+      "after": "0x07",
+      "var": "wGainBoostedExp"
+    },
+    {
+      "addr": "$CF4D",
+      "name": "wGainBoostedExp+0x01",
+      "before": "0x00",
+      "after": "0x02",
+      "var": "wGainBoostedExp+0x01"
+    },
+    {
+      "addr": "$CF4F",
+      "name": "wGainBoostedExp+0x03",
+      "before": "0x00",
+      "after": "0x05",
+      "var": "wGainBoostedExp+0x03"
+    },
+    {
+      "addr": "$CF50",
+      "name": "wGainBoostedExp+0x04",
+      "before": "0x00",
+      "after": "0x09",
+      "var": "wGainBoostedExp+0x04"
+    },
+    {
+      "addr": "$CF51",
+      "name": "wGainBoostedExp+0x05",
+      "before": "0x00",
+      "after": "0x0B",
+      "var": "wGainBoostedExp+0x05"
+    },
+    {
+      "addr": "$CF52",
+      "name": "wGainBoostedExp+0x06",
+      "before": "0x00",
+      "after": "0x09",
+      "var": "wGainBoostedExp+0x06"
+    },
+    {
+      "addr": "$CF53",
+      "name": "wGainBoostedExp+0x07",
+      "before": "0x00",
+      "after": "0x02",
+      "var": "wGainBoostedExp+0x07"
+    },
+    {
+      "addr": "$CF55",
+      "name": "wGainBoostedExp+0x09",
+      "before": "0x00",
+      "after": "0x05",
+      "var": "wGainBoostedExp+0x09"
+    },
+    {
+      "addr": "$CF56",
+      "name": "wGainBoostedExp+0x0A",
+      "before": "0x00",
+      "after": "0x0B",
+      "var": "wGainBoostedExp+0x0A"
+    },
+    {
+      "addr": "$CF57",
+      "name": "wGainBoostedExp+0x0B",
+      "before": "0x00",
+      "after": "0x0B",
+      "var": "wGainBoostedExp+0x0B"
+    },
+    {
+      "addr": "$CF58",
+      "name": "wGainBoostedExp+0x0C",
+      "before": "0x00",
+      "after": "0x0B",
+      "var": "wGainBoostedExp+0x0C"
+    },
+    {
+      "addr": "$CF90",
+      "name": "wCurItem",
+      "before": "0x00",
+      "after": "0xFF",
+      "var": "wCurItem"
+    },
+    {
+      "addr": "$CF91",
+      "name": "wWhichPokemon",
+      "before": "0x00",
+      "after": "0x08",
+      "var": "wWhichPokemon"
+    },
+    {
+      "addr": "$CFC5",
+      "name": "wTileInFrontOfPlayer",
+      "before": "0x00",
+      "after": "0x01",
+      "var": "wTileInFrontOfPlayer"
+    },
+    {
+      "addr": "$CFC6",
+      "name": "wAudioFadeOutControl",
+      "before": "0xBA",
+      "after": "0x00",
+      "var": "wAudioFadeOutControl"
+    },
+    {
+      "addr": "$CFC8",
+      "name": "wAudioFadeOutCounter",
+      "before": "0x03",
+      "after": "0x0A",
+      "var": "wAudioFadeOutCounter"
+    },
+    {
+      "addr": "$CFD8",
+      "name": "wBattleMonSpecies2",
+      "before": "0x00",
+      "after": "0xFF",
+      "var": "wBattleMonSpecies2"
+    },
+    {
+      "addr": "$D122",
+      "name": "wFarCopyDataSavedROMBank",
+      "before": "0x19",
+      "after": "0x05",
+      "var": "wFarCopyDataSavedROMBank"
+    },
+    {
+      "addr": "$D124",
+      "name": "wTextBoxID",
+      "before": "0x00",
+      "after": "0x01",
+      "var": "wTextBoxID"
+    },
+    {
+      "addr": "$D139",
+      "name": "wIgnoreInputCounter",
+      "before": "0x47",
+      "after": "0x30",
+      "var": "wIgnoreInputCounter"
+    },
+    {
+      "addr": "$D2CA",
+      "name": "wPartyMon3Nick",
+      "before": "0xFF",
+      "after": "0x00",
+      "var": "wPartyMon3Nick"
+    },
+    {
+      "addr": "$D2CB",
+      "name": "wPartyMon3Nick+0x01",
+      "before": "0xFF",
+      "after": "0x00",
+      "var": "wPartyMon3Nick+0x01"
+    },
+    {
+      "addr": "$D2CC",
+      "name": "wPartyMon3Nick+0x02",
+      "before": "0xFF",
+      "after": "0x00",
+      "var": "wPartyMon3Nick+0x02"
+    },
+    {
+      "addr": "$D2CD",
+      "name": "wPartyMon3Nick+0x03",
+      "before": "0xFF",
+      "after": "0x00",
+      "var": "wPartyMon3Nick+0x03"
+    },
+    {
+      "addr": "$D2CE",
+      "name": "wPartyMon3Nick+0x04",
+      "before": "0xFF",
+      "after": "0x00",
+      "var": "wPartyMon3Nick+0x04"
+    },
+    {
+      "addr": "$D2CF",
+      "name": "wPartyMon3Nick+0x05",
+      "before": "0xFF",
+      "after": "0x00",
+      "var": "wPartyMon3Nick+0x05"
+    },
+    {
+      "addr": "$D2D0",
+      "name": "wPartyMon3Nick+0x06",
+      "before": "0xFF",
+      "after": "0x00",
+      "var": "wPartyMon3Nick+0x06"
+    },
+    {
+      "addr": "$D2D1",
+      "name": "wPartyMon3Nick+0x07",
+      "before": "0xFF",
+      "after": "0x00",
+      "var": "wPartyMon3Nick+0x07"
+    },
+    {
+      "addr": "$D2D2",
+      "name": "wPartyMon3Nick+0x08",
+      "before": "0xFF",
+      "after": "0x00",
+      "var": "wPartyMon3Nick+0x08"
+    },
+    {
+      "addr": "$D2D3",
+      "name": "wPartyMon3Nick+0x09",
+      "before": "0xFF",
+      "after": "0x00",
+      "var": "wPartyMon3Nick+0x09"
+    },
+    {
+      "addr": "$D2D4",
+      "name": "wPartyMon3Nick+0x0A",
+      "before": "0xFF",
+      "after": "0x00",
+      "var": "wPartyMon3Nick+0x0A"
+    },
+    {
+      "addr": "$D2D5",
+      "name": "wPartyMon4Nick",
+      "before": "0xFF",
+      "after": "0x00",
+      "var": "wPartyMon4Nick"
+    },
+    {
+      "addr": "$D2D6",
+      "name": "wPartyMon4Nick+0x01",
+      "before": "0xFF",
+      "after": "0x00",
+      "var": "wPartyMon4Nick+0x01"
+    },
+    {
+      "addr": "$D2D7",
+      "name": "wPartyMon4Nick+0x02",
+      "before": "0xFF",
+      "after": "0x00",
+      "var": "wPartyMon4Nick+0x02"
+    },
+    {
+      "addr": "$D2D8",
+      "name": "wPartyMon4Nick+0x03",
+      "before": "0xFF",
+      "after": "0x00",
+      "var": "wPartyMon4Nick+0x03"
+    },
+    {
+      "addr": "$D2D9",
+      "name": "wPartyMon4Nick+0x04",
+      "before": "0xFF",
+      "after": "0x00",
+      "var": "wPartyMon4Nick+0x04"
+    },
+    {
+      "addr": "$D2DA",
+      "name": "wPartyMon4Nick+0x05",
+      "before": "0xFF",
+      "after": "0x00",
+      "var": "wPartyMon4Nick+0x05"
+    },
+    {
+      "addr": "$D2DB",
+      "name": "wPartyMon4Nick+0x06",
+      "before": "0xFF",
+      "after": "0x00",
+      "var": "wPartyMon4Nick+0x06"
+    },
+    {
+      "addr": "$D2DC",
+      "name": "wPartyMon4Nick+0x07",
+      "before": "0xFF",
+      "after": "0x00",
+      "var": "wPartyMon4Nick+0x07"
+    },
+    {
+      "addr": "$D2DD",
+      "name": "wPartyMon4Nick+0x08",
+      "before": "0xFF",
+      "after": "0x00",
+      "var": "wPartyMon4Nick+0x08"
+    },
+    {
+      "addr": "$D2DE",
+      "name": "wPartyMon4Nick+0x09",
+      "before": "0xFF",
+      "after": "0x00",
+      "var": "wPartyMon4Nick+0x09"
+    },
+    {
+      "addr": "$D2DF",
+      "name": "wPartyMon4Nick+0x0A",
+      "before": "0xFF",
+      "after": "0x00",
+      "var": "wPartyMon4Nick+0x0A"
+    },
+    {
+      "addr": "$D2E0",
+      "name": "wPartyMon5Nick",
+      "before": "0xFF",
+      "after": "0x00",
+      "var": "wPartyMon5Nick"
+    },
+    {
+      "addr": "$D2E1",
+      "name": "wPartyMon5Nick+0x01",
+      "before": "0xFF",
+      "after": "0x00",
+      "var": "wPartyMon5Nick+0x01"
+    },
+    {
+      "addr": "$D2E2",
+      "name": "wPartyMon5Nick+0x02",
+      "before": "0xFF",
+      "after": "0x00",
+      "var": "wPartyMon5Nick+0x02"
+    },
+    {
+      "addr": "$D2E3",
+      "name": "wPartyMon5Nick+0x03",
+      "before": "0xFF",
+      "after": "0x00",
+      "var": "wPartyMon5Nick+0x03"
+    },
+    {
+      "addr": "$D2E4",
+      "name": "wPartyMon5Nick+0x04",
+      "before": "0xFF",
+      "after": "0x00",
+      "var": "wPartyMon5Nick+0x04"
+    },
+    {
+      "addr": "$D2E5",
+      "name": "wPartyMon5Nick+0x05",
+      "before": "0xFF",
+      "after": "0x00",
+      "var": "wPartyMon5Nick+0x05"
+    },
+    {
+      "addr": "$D2E6",
+      "name": "wPartyMon5Nick+0x06",
+      "before": "0xFF",
+      "after": "0x00",
+      "var": "wPartyMon5Nick+0x06"
+    },
+    {
+      "addr": "$D2E7",
+      "name": "wPartyMon5Nick+0x07",
+      "before": "0xFF",
+      "after": "0x00",
+      "var": "wPartyMon5Nick+0x07"
+    },
+    {
+      "addr": "$D2E8",
+      "name": "wPartyMon5Nick+0x08",
+      "before": "0xFF",
+      "after": "0x00",
+      "var": "wPartyMon5Nick+0x08"
+    },
+    {
+      "addr": "$D2E9",
+      "name": "wPartyMon5Nick+0x09",
+      "before": "0xFF",
+      "after": "0x00",
+      "var": "wPartyMon5Nick+0x09"
+    },
+    {
+      "addr": "$D2EA",
+      "name": "wPartyMon5Nick+0x0A",
+      "before": "0xFF",
+      "after": "0x00",
+      "var": "wPartyMon5Nick+0x0A"
+    },
+    {
+      "addr": "$D2EB",
+      "name": "wPartyMon6Nick",
+      "before": "0xFF",
+      "after": "0x00",
+      "var": "wPartyMon6Nick"
+    },
+    {
+      "addr": "$D2EC",
+      "name": "wPartyMon6Nick+0x01",
+      "before": "0xFF",
+      "after": "0x00",
+      "var": "wPartyMon6Nick+0x01"
+    },
+    {
+      "addr": "$D2ED",
+      "name": "wPartyMon6Nick+0x02",
+      "before": "0xFF",
+      "after": "0x00",
+      "var": "wPartyMon6Nick+0x02"
+    },
+    {
+      "addr": "$D2EE",
+      "name": "wPartyMon6Nick+0x03",
+      "before": "0xFF",
+      "after": "0x00",
+      "var": "wPartyMon6Nick+0x03"
+    },
+    {
+      "addr": "$D2EF",
+      "name": "wPartyMon6Nick+0x04",
+      "before": "0xFF",
+      "after": "0x00",
+      "var": "wPartyMon6Nick+0x04"
+    },
+    {
+      "addr": "$D2F0",
+      "name": "wPartyMon6Nick+0x05",
+      "before": "0xFF",
+      "after": "0x00",
+      "var": "wPartyMon6Nick+0x05"
+    },
+    {
+      "addr": "$D2F2",
+      "name": "wPartyMon6Nick+0x07",
+      "before": "0xFF",
+      "after": "0x00",
+      "var": "wPartyMon6Nick+0x07"
+    },
+    {
+      "addr": "$D2F3",
+      "name": "wPartyMon6Nick+0x08",
+      "before": "0xFF",
+      "after": "0x00",
+      "var": "wPartyMon6Nick+0x08"
+    },
+    {
+      "addr": "$D2F4",
+      "name": "wPartyMon6Nick+0x09",
+      "before": "0xFF",
+      "after": "0x00",
+      "var": "wPartyMon6Nick+0x09"
+    },
+    {
+      "addr": "$D2F5",
+      "name": "wPartyMon6Nick+0x0A",
+      "before": "0xFF",
+      "after": "0x00",
+      "var": "wPartyMon6Nick+0x0A"
+    },
+    {
+      "addr": "$D2F6",
+      "name": "wMainDataStart",
+      "before": "0x00",
+      "after": "0xFF",
+      "var": "wPokedexOwned"
+    },
+    {
+      "addr": "$D2F7",
+      "name": "wMainDataStart+0x01",
+      "before": "0x00",
+      "after": "0xFF",
+      "var": "wPokedexOwned+0x01"
+    },
+    {
+      "addr": "$D2F8",
+      "name": "wMainDataStart+0x02",
+      "before": "0x00",
+      "after": "0xFF",
+      "var": "wPokedexOwned+0x02"
+    },
+    {
+      "addr": "$D2F9",
+      "name": "wMainDataStart+0x03",
+      "before": "0x00",
+      "after": "0xFF",
+      "var": "wPokedexOwned+0x03"
+    },
+    {
+      "addr": "$D2FA",
+      "name": "wMainDataStart+0x04",
+      "before": "0x00",
+      "after": "0xFF",
+      "var": "wPokedexOwned+0x04"
+    },
+    {
+      "addr": "$D2FB",
+      "name": "wMainDataStart+0x05",
+      "before": "0x00",
+      "after": "0xFF",
+      "var": "wPokedexOwned+0x05"
+    },
+    {
+      "addr": "$D2FC",
+      "name": "wMainDataStart+0x06",
+      "before": "0x00",
+      "after": "0xFF",
+      "var": "wPokedexOwned+0x06"
+    },
+    {
+      "addr": "$D2FD",
+      "name": "wMainDataStart+0x07",
+      "before": "0x00",
+      "after": "0xFF",
+      "var": "wPokedexOwned+0x07"
+    },
+    {
+      "addr": "$D2FE",
+      "name": "wMainDataStart+0x08",
+      "before": "0x00",
+      "after": "0xFF",
+      "var": "wPokedexOwned+0x08"
+    },
+    {
+      "addr": "$D2FF",
+      "name": "wMainDataStart+0x09",
+      "before": "0x00",
+      "after": "0xFF",
+      "var": "wPokedexOwned+0x09"
+    },
+    {
+      "addr": "$D300",
+      "name": "wMainDataStart+0x0A",
+      "before": "0x00",
+      "after": "0xFF",
+      "var": "wPokedexOwned+0x0A"
+    },
+    {
+      "addr": "$D301",
+      "name": "wMainDataStart+0x0B",
+      "before": "0x00",
+      "after": "0xFF",
+      "var": "wPokedexOwned+0x0B"
+    },
+    {
+      "addr": "$D302",
+      "name": "wMainDataStart+0x0C",
+      "before": "0x00",
+      "after": "0xFF",
+      "var": "wPokedexOwned+0x0C"
+    },
+    {
+      "addr": "$D303",
+      "name": "wMainDataStart+0x0D",
+      "before": "0x00",
+      "after": "0xFF",
+      "var": "wPokedexOwned+0x0D"
+    },
+    {
+      "addr": "$D304",
+      "name": "wMainDataStart+0x0E",
+      "before": "0x00",
+      "after": "0xFF",
+      "var": "wPokedexOwned+0x0E"
+    },
+    {
+      "addr": "$D305",
+      "name": "wMainDataStart+0x0F",
+      "before": "0x00",
+      "after": "0xFF",
+      "var": "wPokedexOwned+0x0F"
+    },
+    {
+      "addr": "$D306",
+      "name": "wMainDataStart+0x10",
+      "before": "0x00",
+      "after": "0xFF",
+      "var": "wPokedexOwned+0x10"
+    },
+    {
+      "addr": "$D307",
+      "name": "wMainDataStart+0x11",
+      "before": "0x00",
+      "after": "0xFF",
+      "var": "wPokedexOwned+0x11"
+    },
+    {
+      "addr": "$D308",
+      "name": "wMainDataStart+0x12",
+      "before": "0x00",
+      "after": "0xFF",
+      "var": "wPokedexOwned+0x12"
+    },
+    {
+      "addr": "$D309",
+      "name": "wPokedexOwnedEnd",
+      "before": "0x00",
+      "after": "0xFF",
+      "var": "wPokedexSeen"
+    },
+    {
+      "addr": "$D30A",
+      "name": "wPokedexOwnedEnd+0x01",
+      "before": "0x00",
+      "after": "0xFF",
+      "var": "wPokedexSeen+0x01"
+    },
+    {
+      "addr": "$D30B",
+      "name": "wPokedexOwnedEnd+0x02",
+      "before": "0x00",
+      "after": "0xFF",
+      "var": "wPokedexSeen+0x02"
+    },
+    {
+      "addr": "$D30C",
+      "name": "wPokedexOwnedEnd+0x03",
+      "before": "0x00",
+      "after": "0xFF",
+      "var": "wPokedexSeen+0x03"
+    },
+    {
+      "addr": "$D30D",
+      "name": "wPokedexOwnedEnd+0x04",
+      "before": "0x00",
+      "after": "0xFF",
+      "var": "wPokedexSeen+0x04"
+    },
+    {
+      "addr": "$D30E",
+      "name": "wPokedexOwnedEnd+0x05",
+      "before": "0x00",
+      "after": "0xFF",
+      "var": "wPokedexSeen+0x05"
+    },
+    {
+      "addr": "$D30F",
+      "name": "wPokedexOwnedEnd+0x06",
+      "before": "0x00",
+      "after": "0xFF",
+      "var": "wPokedexSeen+0x06"
+    },
+    {
+      "addr": "$D310",
+      "name": "wPokedexOwnedEnd+0x07",
+      "before": "0x00",
+      "after": "0xFF",
+      "var": "wPokedexSeen+0x07"
+    },
+    {
+      "addr": "$D311",
+      "name": "wPokedexOwnedEnd+0x08",
+      "before": "0x00",
+      "after": "0xFF",
+      "var": "wPokedexSeen+0x08"
+    },
+    {
+      "addr": "$D312",
+      "name": "wPokedexOwnedEnd+0x09",
+      "before": "0x00",
+      "after": "0xFF",
+      "var": "wPokedexSeen+0x09"
+    },
+    {
+      "addr": "$D313",
+      "name": "wPokedexOwnedEnd+0x0A",
+      "before": "0x00",
+      "after": "0xFF",
+      "var": "wPokedexSeen+0x0A"
+    },
+    {
+      "addr": "$D314",
+      "name": "wPokedexOwnedEnd+0x0B",
+      "before": "0x00",
+      "after": "0xFF",
+      "var": "wPokedexSeen+0x0B"
+    },
+    {
+      "addr": "$D315",
+      "name": "wPokedexOwnedEnd+0x0C",
+      "before": "0x00",
+      "after": "0xFF",
+      "var": "wPokedexSeen+0x0C"
+    },
+    {
+      "addr": "$D316",
+      "name": "wPokedexOwnedEnd+0x0D",
+      "before": "0x00",
+      "after": "0xFF",
+      "var": "wPokedexSeen+0x0D"
+    },
+    {
+      "addr": "$D317",
+      "name": "wPokedexOwnedEnd+0x0E",
+      "before": "0x00",
+      "after": "0xFF",
+      "var": "wPokedexSeen+0x0E"
+    },
+    {
+      "addr": "$D318",
+      "name": "wPokedexOwnedEnd+0x0F",
+      "before": "0x00",
+      "after": "0xFF",
+      "var": "wPokedexSeen+0x0F"
+    },
+    {
+      "addr": "$D319",
+      "name": "wPokedexOwnedEnd+0x10",
+      "before": "0x00",
+      "after": "0xFF",
+      "var": "wPokedexSeen+0x10"
+    },
+    {
+      "addr": "$D31A",
+      "name": "wPokedexOwnedEnd+0x11",
+      "before": "0x00",
+      "after": "0xFF",
+      "var": "wPokedexSeen+0x11"
+    },
+    {
+      "addr": "$D31B",
+      "name": "wPokedexOwnedEnd+0x12",
+      "before": "0x00",
+      "after": "0xFF",
+      "var": "wPokedexSeen+0x12"
+    },
+    {
+      "addr": "$D31C",
+      "name": "wNumBagItems",
+      "before": "0x00",
+      "after": "0xFF",
+      "var": "wNumBagItems"
+    },
+    {
+      "addr": "$D31E",
+      "name": "wBagItems+0x01",
+      "before": "0x00",
+      "after": "0xFF",
+      "var": "wBagItems+0x01"
+    },
+    {
+      "addr": "$D31F",
+      "name": "wBagItems+0x02",
+      "before": "0x00",
+      "after": "0xFF",
+      "var": "wBagItems+0x02"
+    },
+    {
+      "addr": "$D320",
+      "name": "wBagItems+0x03",
+      "before": "0x00",
+      "after": "0xFF",
+      "var": "wBagItems+0x03"
+    },
+    {
+      "addr": "$D321",
+      "name": "wBagItems+0x04",
+      "before": "0x00",
+      "after": "0xFF",
+      "var": "wBagItems+0x04"
+    },
+    {
+      "addr": "$DA43",
+      "name": "wPlayTimeSeconds",
+      "before": "0x0A",
+      "after": "0x0F",
+      "var": "wPlayTimeSeconds"
+    },
+    {
+      "addr": "$DA44",
+      "name": "wPlayTimeFrames",
+      "before": "0x1E",
+      "after": "0x09",
+      "var": "wPlayTimeFrames"
+    },
+    {
+      "addr": "$DFBD",
+      "name": "wBGPPalsBuffer+0xC8",
+      "before": "0x00",
+      "after": "0x07",
+      "var": "wBGPPalsBuffer+0xC8"
+    },
+    {
+      "addr": "$DFBF",
+      "name": "wBGPPalsBuffer+0xCA",
+      "before": "0x00",
+      "after": "0x88",
+      "var": "wBGPPalsBuffer+0xCA"
+    },
+    {
+      "addr": "$DFC0",
+      "name": "wBGPPalsBuffer+0xCB",
+      "before": "0x00",
+      "after": "0x5B",
+      "var": "wBGPPalsBuffer+0xCB"
+    },
+    {
+      "addr": "$DFC1",
+      "name": "wBGPPalsBuffer+0xCC",
+      "before": "0x00",
+      "after": "0x98",
+      "var": "wBGPPalsBuffer+0xCC"
+    },
+    {
+      "addr": "$DFC2",
+      "name": "wBGPPalsBuffer+0xCD",
+      "before": "0x00",
+      "after": "0x5A",
+      "var": "wBGPPalsBuffer+0xCD"
+    },
+    {
+      "addr": "$DFC3",
+      "name": "wBGPPalsBuffer+0xCE",
+      "before": "0x00",
+      "after": "0xB8",
+      "var": "wBGPPalsBuffer+0xCE"
+    },
+    {
+      "addr": "$DFC4",
+      "name": "wBGPPalsBuffer+0xCF",
+      "before": "0x00",
+      "after": "0x22",
+      "var": "wBGPPalsBuffer+0xCF"
+    },
+    {
+      "addr": "$DFC5",
+      "name": "wBGPPalsBuffer+0xD0",
+      "before": "0x91",
+      "after": "0xBC",
+      "var": "wBGPPalsBuffer+0xD0"
+    },
+    {
+      "addr": "$DFC7",
+      "name": "wBGPPalsBuffer+0xD2",
+      "before": "0x07",
+      "after": "0x05",
+      "var": "wBGPPalsBuffer+0xD2"
+    },
+    {
+      "addr": "$DFC8",
+      "name": "wBGPPalsBuffer+0xD3",
+      "before": "0x00",
+      "after": "0xBA",
+      "var": "wBGPPalsBuffer+0xD3"
+    },
+    {
+      "addr": "$DFC9",
+      "name": "wBGPPalsBuffer+0xD4",
+      "before": "0xCE",
+      "after": "0x02",
+      "var": "wBGPPalsBuffer+0xD4"
+    },
+    {
+      "addr": "$DFCA",
+      "name": "wBGPPalsBuffer+0xD5",
+      "before": "0x22",
+      "after": "0x01",
+      "var": "wBGPPalsBuffer+0xD5"
+    },
+    {
+      "addr": "$DFCB",
+      "name": "wBGPPalsBuffer+0xD6",
+      "before": "0xD2",
+      "after": "0x04",
+      "var": "wBGPPalsBuffer+0xD6"
+    },
+    {
+      "addr": "$DFCC",
+      "name": "wBGPPalsBuffer+0xD7",
+      "before": "0x22",
+      "after": "0x00",
+      "var": "wBGPPalsBuffer+0xD7"
+    },
+    {
+      "addr": "$DFCD",
+      "name": "wBGPPalsBuffer+0xD8",
+      "before": "0x00",
+      "after": "0x90",
+      "var": "wBGPPalsBuffer+0xD8"
+    },
+    {
+      "addr": "$DFCE",
+      "name": "wBGPPalsBuffer+0xD9",
+      "before": "0x00",
+      "after": "0x3E",
+      "var": "wBGPPalsBuffer+0xD9"
+    },
+    {
+      "addr": "$DFCF",
+      "name": "wBGPPalsBuffer+0xDA",
+      "before": "0x07",
+      "after": "0x90",
+      "var": "wBGPPalsBuffer+0xDA"
+    },
+    {
+      "addr": "$DFD0",
+      "name": "wBGPPalsBuffer+0xDB",
+      "before": "0x01",
+      "after": "0x3E",
+      "var": "wBGPPalsBuffer+0xDB"
+    },
+    {
+      "addr": "$DFD3",
+      "name": "wBGPPalsBuffer+0xDE",
+      "before": "0x07",
+      "after": "0x70",
+      "var": "wBGPPalsBuffer+0xDE"
+    },
+    {
+      "addr": "$DFD4",
+      "name": "wBGPPalsBuffer+0xDF",
+      "before": "0x00",
+      "after": "0x01",
+      "var": "wBGPPalsBuffer+0xDF"
+    },
+    {
+      "addr": "$DFD5",
+      "name": "wBGPPalsBuffer+0xE0",
+      "before": "0xCE",
+      "after": "0x78",
+      "var": "wBGPPalsBuffer+0xE0"
+    },
+    {
+      "addr": "$DFD6",
+      "name": "wBGPPalsBuffer+0xE1",
+      "before": "0x22",
+      "after": "0x3E",
+      "var": "wBGPPalsBuffer+0xE1"
+    },
+    {
+      "addr": "$DFD7",
+      "name": "wBGPPalsBuffer+0xE2",
+      "before": "0xD2",
+      "after": "0x01",
+      "var": "wBGPPalsBuffer+0xE2"
+    },
+    {
+      "addr": "$DFD8",
+      "name": "wBGPPalsBuffer+0xE3",
+      "before": "0x22",
+      "after": "0x00",
+      "var": "wBGPPalsBuffer+0xE3"
+    },
+    {
+      "addr": "$DFD9",
+      "name": "wBGPPalsBuffer+0xE4",
+      "before": "0x00",
+      "after": "0x90",
+      "var": "wBGPPalsBuffer+0xE4"
+    },
+    {
+      "addr": "$DFDA",
+      "name": "wBGPPalsBuffer+0xE5",
+      "before": "0x00",
+      "after": "0x3E",
+      "var": "wBGPPalsBuffer+0xE5"
+    },
+    {
+      "addr": "$DFDB",
+      "name": "wBGPPalsBuffer+0xE6",
+      "before": "0x07",
+      "after": "0x70",
+      "var": "wBGPPalsBuffer+0xE6"
+    },
+    {
+      "addr": "$DFDD",
+      "name": "wBGPPalsBuffer+0xE8",
+      "before": "0x07",
+      "after": "0x78",
+      "var": "wBGPPalsBuffer+0xE8"
+    },
+    {
+      "addr": "$DFDE",
+      "name": "wBGPPalsBuffer+0xE9",
+      "before": "0x01",
+      "after": "0x3E",
+      "var": "wBGPPalsBuffer+0xE9"
+    },
+    {
+      "addr": "$DFDF",
+      "name": "wBGPPalsBuffer+0xEA",
+      "before": "0x16",
+      "after": "0xA0",
+      "var": "wBGPPalsBuffer+0xEA"
+    },
+    {
+      "addr": "$DFE0",
+      "name": "wBGPPalsBuffer+0xEB",
+      "before": "0xC0",
+      "after": "0xA0",
+      "var": "wBGPPalsBuffer+0xEB"
+    },
+    {
+      "addr": "$DFE1",
+      "name": "wBGPPalsBuffer+0xEC",
+      "before": "0x07",
+      "after": "0x68",
+      "var": "wBGPPalsBuffer+0xEC"
+    },
+    {
+      "addr": "$DFE2",
+      "name": "wBGPPalsBuffer+0xED",
+      "before": "0x00",
+      "after": "0x51",
+      "var": "wBGPPalsBuffer+0xED"
+    },
+    {
+      "addr": "$DFE3",
+      "name": "wBGPPalsBuffer+0xEE",
+      "before": "0xC0",
+      "after": "0x90",
+      "var": "wBGPPalsBuffer+0xEE"
+    },
+    {
+      "addr": "$DFE4",
+      "name": "wBGPPalsBuffer+0xEF",
+      "before": "0xFF",
+      "after": "0x3E",
+      "var": "wBGPPalsBuffer+0xEF"
+    }
+  ]
+}

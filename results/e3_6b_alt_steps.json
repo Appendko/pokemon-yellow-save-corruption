@@ -1,0 +1,3290 @@
+[
+  {
+    "prefix": "steps 1-5 = results/e3_6b_steps.json steps 1-5 (replayed, not re-recorded)",
+    "wram_sha1_after_prefix": "28e4221e19a1f180918a49faa0763e7c283b622c"
+  },
+  {
+    "n": 6,
+    "step": "look at the thing (index 30) and the target (index 73)",
+    "changed_bytes": 289,
+    "wram_sha1": "762a7ba707f93ff277394b2865b67c39ec1b202a",
+    "game_diff_vars": [],
+    "key": {
+      "wPartyCount": "0xFF",
+      "wNumBagItems": "0xFF",
+      "dex_seen": 152,
+      "dex_owned": 152,
+      "wCurMap": "0x25",
+      "wLastMap": "0x00",
+      "wCurMapTileset": "0x01",
+      "wXCoord": 7,
+      "wYCoord": 1,
+      "wNumberOfWarps": 3,
+      "wWarpEntries[0:12]": "07 02 00 ff 07 03 00 ff 01 07 00 26",
+      "wDestinationWarpID": "0x02",
+      "wPalPacket+1": "0x01",
+      "wDefaultPaletteCommand": "0x09",
+      "wOnSGB": 1
+    },
+    "SetPal_Overworld_calls": 0,
+    "screen": [
+      "····················",
+      "···········        ·",
+      "····················",
+      "·····              ·",
+      "····· ·×··         ·",
+      "····4         ×10  ·",
+      "····· GREAT BALL    ",
+      "              × 7  O",
+      "KéMON▶ULTRA BALL    ",
+      "              × 0  T",
+      "EM    CANCEL        ",
+      "                   ·",
+      "····················",
+      "·                  ·",
+      "····               ·",
+      "·                  ·",
+      "····               ·",
+      "····················"
+    ],
+    "extra": {
+      "thing": {
+        "row": 2,
+        "display_slot": 30,
+        "name_text": "TM22",
+        "qty_text": "×<08>6",
+        "name_tiles": "93 8c f8 f8 7f 7f 7f 7f 7f 7f 7f 7f 7f",
+        "qty_tiles": "f1 08 fc 7f",
+        "display_id_addr": "$D359",
+        "display_id": "0xDE",
+        "display_qty_addr": "$D35A",
+        "display_qty": 186,
+        "display_item": "TM22",
+        "effective_slot": 30,
+        "effective_id_addr": "$D359",
+        "effective_id_var": "wPlayerID+0x01",
+        "effective_id_name": "wPlayerID+0x01",
+        "effective_id": "0xDE",
+        "effective_qty_addr": "$D35A",
+        "effective_qty_var": "wMapMusicSoundID",
+        "effective_qty_name": "wMapMusicSoundID",
+        "effective_qty": 186,
+        "display_equals_effective": true,
+        "prompt_log": [
+          "prompt: text prompt (WaitForTextScrollButtonPress) after down at slot 27 (scroll offset 25, menu item 2); A",
+          "prompt: text prompt (WaitForTextScrollButtonPress) after down at slot 28 (scroll offset 26, menu item 2); A",
+          "prompt: text prompt (WaitForTextScrollButtonPress) after down at slot 29 (scroll offset 27, menu item 2); A"
+        ]
+      },
+      "target": {
+        "row": 2,
+        "display_slot": 73,
+        "name_text": "ULTRA BALL",
+        "qty_text": "× 0",
+        "name_tiles": "94 8b 93 91 80 7f 81 80 8b 8b 7f 7f 7f",
+        "qty_tiles": "f1 7f f6 7f",
+        "display_id_addr": "$D3AF",
+        "display_id": "0x02",
+        "display_qty_addr": "$D3B0",
+        "display_qty": 0,
+        "display_item": "ULTRA BALL",
+        "effective_slot": 73,
+        "effective_id_addr": "$D3AF",
+        "effective_id_var": "wWarpEntries+0x01",
+        "effective_id_name": "wWarpEntries+0x01",
+        "effective_id": "0x02",
+        "effective_qty_addr": "$D3B0",
+        "effective_qty_var": "wWarpEntries+0x02",
+        "effective_qty_name": "wWarpEntries+0x02",
+        "effective_qty": 0,
+        "display_equals_effective": true,
+        "prompt_log": []
+      }
+    },
+    "game_diff": [],
+    "excluded_summary": {
+      "audio": {
+        "bytes": 18,
+        "vars": {
+          "wChannelCommandPointers": 5,
+          "wChannelSoundIDs": 1,
+          "wChannelFlags1": 2,
+          "wChannelVibratoDelayCounters": 1,
+          "wChannelVibratoRates": 1,
+          "wChannelFrequencyLowBytes": 3,
+          "wChannelNoteDelayCounters": 3,
+          "wChannelOctaves": 1,
+          "wChannelVolumes": 1
+        }
+      },
+      "tilemap": {
+        "bytes": 157,
+        "vars": {
+          "wTileMap": 157
+        }
+      },
+      "menu/text/battle work RAM": {
+        "bytes": 54,
+        "vars": {
+          "wCurrentMenuItem": 1,
+          "wLastMenuItem": 1,
+          "wMenuCursorLocation": 2,
+          "wListScrollOffset": 1,
+          "wTextDest": 2,
+          "wPredefID": 1,
+          "wPredefHL": 2,
+          "wPredefDE": 2,
+          "wPredefBC": 2,
+          "wBattleMenuCurrentPP": 4,
+          "wStatusScreenCurrentPP": 2,
+          "wPPUpCountAndMaxPP": 5,
+          "wNormalMaxPPList": 2,
+          "wEvoDataBufferEnd": 7,
+          "wBuffer": 1,
+          "wChangeMonPicPlayerTurnSpecies": 1,
+          "wAlphabetCase": 1,
+          "wEvoCancelled": 1,
+          "wHPBarNewHP": 1,
+          "wHPBarTempHP": 7,
+          "wPredefParentBank": 1,
+          "wUnusedNamePointer": 2,
+          "wCurItem": 1,
+          "wWhichPokemon": 1,
+          "wCurSpecies": 1,
+          "wNameListType": 1,
+          "wIgnoreInputCounter": 1
+        }
+      },
+      "play time": {
+        "bytes": 2,
+        "vars": {
+          "wPlayTimeSeconds": 1,
+          "wPlayTimeFrames": 1
+        }
+      },
+      "CGB palette state": {
+        "bytes": 58,
+        "vars": {
+          "wBGPPalsBuffer": 58
+        }
+      }
+    },
+    "screenshot": "results/e3_6b_alt_06.png",
+    "screenshot_top_colours": [
+      [
+        "#F8F8F8",
+        16974
+      ],
+      [
+        "#181818",
+        5287
+      ],
+      [
+        "#B888F8",
+        498
+      ],
+      [
+        "#58B8F8",
+        281
+      ]
+    ]
+  },
+  {
+    "n": 7,
+    "step": "swap_items(30,73)  [variant alt]",
+    "changed_bytes": 77,
+    "wram_sha1": "efb2884d3bc16575acb089924ff3bad170345670",
+    "game_diff_vars": [
+      {
+        "var": "wPlayerID",
+        "from": "$D359",
+        "to": "$D359",
+        "n": 1,
+        "before": [
+          "0xDE"
+        ],
+        "after": [
+          "0x02"
+        ]
+      },
+      {
+        "var": "wMapMusicSoundID",
+        "from": "$D35A",
+        "to": "$D35A",
+        "n": 1,
+        "before": [
+          "0xBA"
+        ],
+        "after": [
+          "0x00"
+        ]
+      },
+      {
+        "var": "wWarpEntries",
+        "from": "$D3AF",
+        "to": "$D3B0",
+        "n": 2,
+        "before": [
+          "0x00",
+          "0x02"
+        ],
+        "after": [
+          "0xBA",
+          "0xDE"
+        ]
+      }
+    ],
+    "key": {
+      "wPartyCount": "0xFF",
+      "wNumBagItems": "0xFF",
+      "dex_seen": 152,
+      "dex_owned": 152,
+      "wCurMap": "0x25",
+      "wLastMap": "0x00",
+      "wCurMapTileset": "0x01",
+      "wXCoord": 7,
+      "wYCoord": 1,
+      "wNumberOfWarps": 3,
+      "wWarpEntries[0:12]": "07 de ba ff 07 03 00 ff 01 07 00 26",
+      "wDestinationWarpID": "0x02",
+      "wPalPacket+1": "0x01",
+      "wDefaultPaletteCommand": "0x09",
+      "wOnSGB": 1
+    },
+    "SetPal_Overworld_calls": 0,
+    "screen": [
+      "····················",
+      "···········        ·",
+      "····················",
+      "·····              ·",
+      "····· ·×··         ·",
+      "····4         ×10  ·",
+      "····· GREAT BALL    ",
+      "              × 7  O",
+      "KéMON▶TM22          ",
+      "              ×·6  T",
+      "EM    CANCEL        ",
+      "                   ·",
+      "····················",
+      "·                  ·",
+      "····               ·",
+      "·                  ·",
+      "····               ·",
+      "····················"
+    ],
+    "extra": {
+      "thing_index_after": {
+        "row": 0,
+        "display_slot": 30,
+        "name_text": "ULTRA BALL",
+        "qty_text": "× 0",
+        "name_tiles": "94 8b 93 91 80 7f 81 80 8b 8b 7f 7f 7f",
+        "qty_tiles": "f1 7f f6 7f",
+        "display_id_addr": "$D359",
+        "display_id": "0x02",
+        "display_qty_addr": "$D35A",
+        "display_qty": 0,
+        "display_item": "ULTRA BALL",
+        "effective_slot": 30,
+        "effective_id_addr": "$D359",
+        "effective_id_var": "wPlayerID+0x01",
+        "effective_id_name": "wPlayerID+0x01",
+        "effective_id": "0x02",
+        "effective_qty_addr": "$D35A",
+        "effective_qty_var": "wMapMusicSoundID",
+        "effective_qty_name": "wMapMusicSoundID",
+        "effective_qty": 0,
+        "display_equals_effective": true,
+        "prompt_log": []
+      },
+      "target_index_after": {
+        "row": 2,
+        "display_slot": 73,
+        "name_text": "TM22",
+        "qty_text": "×<08>6",
+        "name_tiles": "93 8c f8 f8 7f 7f 7f 7f 7f 7f 7f 7f 7f",
+        "qty_tiles": "f1 08 fc 7f",
+        "display_id_addr": "$D3AF",
+        "display_id": "0xDE",
+        "display_qty_addr": "$D3B0",
+        "display_qty": 186,
+        "display_item": "TM22",
+        "effective_slot": 73,
+        "effective_id_addr": "$D3AF",
+        "effective_id_var": "wWarpEntries+0x01",
+        "effective_id_name": "wWarpEntries+0x01",
+        "effective_id": "0xDE",
+        "effective_qty_addr": "$D3B0",
+        "effective_qty_var": "wWarpEntries+0x02",
+        "effective_qty_name": "wWarpEntries+0x02",
+        "effective_qty": 186,
+        "display_equals_effective": true,
+        "prompt_log": []
+      }
+    },
+    "game_diff": [
+      {
+        "addr": "$D359",
+        "name": "wPlayerID+0x01",
+        "before": "0xDE",
+        "after": "0x02",
+        "var": "wPlayerID+0x01"
+      },
+      {
+        "addr": "$D35A",
+        "name": "wMapMusicSoundID",
+        "before": "0xBA",
+        "after": "0x00",
+        "var": "wMapMusicSoundID"
+      },
+      {
+        "addr": "$D3AF",
+        "name": "wWarpEntries+0x01",
+        "before": "0x02",
+        "after": "0xDE",
+        "var": "wWarpEntries+0x01"
+      },
+      {
+        "addr": "$D3B0",
+        "name": "wWarpEntries+0x02",
+        "before": "0x00",
+        "after": "0xBA",
+        "var": "wWarpEntries+0x02"
+      }
+    ],
+    "excluded_summary": {
+      "audio": {
+        "bytes": 12,
+        "vars": {
+          "wChannelCommandPointers": 3,
+          "wChannelFlags1": 1,
+          "wChannelVibratoDelayCounters": 1,
+          "wChannelVibratoRates": 1,
+          "wChannelFrequencyLowBytes": 3,
+          "wChannelNoteDelayCounters": 3
+        }
+      },
+      "tilemap": {
+        "bytes": 11,
+        "vars": {
+          "wTileMap": 11
+        }
+      },
+      "menu/text/battle work RAM": {
+        "bytes": 18,
+        "vars": {
+          "wPredefBC": 1,
+          "wBattleMenuCurrentPP": 4,
+          "wStatusScreenCurrentPP": 1,
+          "wNormalMaxPPList": 2,
+          "wEvoDataBufferEnd": 6,
+          "wCurItem": 1,
+          "wMaxItemQuantity": 1,
+          "wCurSpecies": 1,
+          "wIgnoreInputCounter": 1
+        }
+      },
+      "play time": {
+        "bytes": 3,
+        "vars": {
+          "wPlayTimeMinutes": 1,
+          "wPlayTimeSeconds": 1,
+          "wPlayTimeFrames": 1
+        }
+      },
+      "CGB palette state": {
+        "bytes": 29,
+        "vars": {
+          "wBGPPalsBuffer": 29
+        }
+      }
+    },
+    "screenshot": "results/e3_6b_alt_07.png",
+    "screenshot_top_colours": [
+      [
+        "#F8F8F8",
+        16979
+      ],
+      [
+        "#181818",
+        5253
+      ],
+      [
+        "#B888F8",
+        515
+      ],
+      [
+        "#58B8F8",
+        293
+      ]
+    ]
+  },
+  {
+    "n": 8,
+    "step": "toss 68 at list index 73 (TM22 as shown on screen)",
+    "changed_bytes": 203,
+    "wram_sha1": "bf7b7e760dcc26f7bf189d902874a3f037c19508",
+    "game_diff_vars": [
+      {
+        "var": "wWarpEntries",
+        "from": "$D3B0",
+        "to": "$D3B0",
+        "n": 1,
+        "before": [
+          "0xBA"
+        ],
+        "after": [
+          "0x76"
+        ]
+      }
+    ],
+    "key": {
+      "wPartyCount": "0xFF",
+      "wNumBagItems": "0xFF",
+      "dex_seen": 152,
+      "dex_owned": 152,
+      "wCurMap": "0x25",
+      "wLastMap": "0x00",
+      "wCurMapTileset": "0x01",
+      "wXCoord": 7,
+      "wYCoord": 1,
+      "wNumberOfWarps": 3,
+      "wWarpEntries[0:12]": "07 de 76 ff 07 03 00 ff 01 07 00 26",
+      "wDestinationWarpID": "0x02",
+      "wPalPacket+1": "0x01",
+      "wDefaultPaletteCommand": "0x09",
+      "wOnSGB": 1
+    },
+    "SetPal_Overworld_calls": 1,
+    "screen": [
+      "····················",
+      "···········        ·",
+      "····················",
+      "·····              ·",
+      "····· ·×··         ·",
+      "·····         ×10  ·",
+      "····· GREAT BALL   ·",
+      "·····         × 7  ·",
+      "·····▶TM22         ·",
+      "·····         ×·8  ·",
+      "····· CANCEL       ·",
+      "·····              ·",
+      "····················",
+      "····················",
+      "····················",
+      "····················",
+      "····················",
+      "····················"
+    ],
+    "extra": {
+      "list_index": 73,
+      "effective_slot": 73,
+      "id_addr": "$D3AF",
+      "qty_addr": "$D3B0",
+      "id_before": "0xDE",
+      "qty_before": 186,
+      "toss": 68,
+      "threw_away_screen": [
+        "····················",
+        "···········        ·",
+        "····················",
+        "·····              ·",
+        "····· ·×··         ·",
+        "····4         ×10  ·",
+        "····· GREAT BALL    ",
+        "              × 7  O",
+        "KéMON▷TM22          ",
+        "              ×·····",
+        "EM    CANCEL ···×68·",
+        "             · ·····",
+        "····················",
+        "·                  ·",
+        "·Threw away        ·",
+        "·                  ·",
+        "·TM22.            ▼·",
+        "····················"
+      ],
+      "chooser_at_n": {
+        "wItemQuantity": 68,
+        "wMaxItemQuantity": 186,
+        "tiles_15_10": "7c f1 fc fe",
+        "text": "<7C>×68"
+      },
+      "prompt_log": [],
+      "id_after": "0xDE",
+      "qty_after": 118
+    },
+    "game_diff": [
+      {
+        "addr": "$D3B0",
+        "name": "wWarpEntries+0x02",
+        "before": "0xBA",
+        "after": "0x76",
+        "var": "wWarpEntries+0x02"
+      }
+    ],
+    "excluded_summary": {
+      "audio": {
+        "bytes": 13,
+        "vars": {
+          "wChannelCommandPointers": 4,
+          "wChannelVibratoDelayCounters": 1,
+          "wChannelVibratoRates": 1,
+          "wChannelFrequencyLowBytes": 3,
+          "wChannelNoteDelayCounters": 3,
+          "wChannelOctaves": 1
+        }
+      },
+      "tilemap": {
+        "bytes": 120,
+        "vars": {
+          "wTileMap": 120
+        }
+      },
+      "menu/text/battle work RAM": {
+        "bytes": 27,
+        "vars": {
+          "wBagSavedMenuItem": 1,
+          "wTextDest": 2,
+          "wHPBarTempHP": 5,
+          "wHPBarHPDifference": 8,
+          "wAIItem": 1,
+          "wUsedItemOnWhichPokemon": 1,
+          "wExpAmountGained": 2,
+          "wGainBoostedExp": 3,
+          "wItemQuantity": 1,
+          "wMaxItemQuantity": 1,
+          "wMenuExitMethod": 1,
+          "wIgnoreInputCounter": 1
+        }
+      },
+      "play time": {
+        "bytes": 2,
+        "vars": {
+          "wPlayTimeSeconds": 1,
+          "wPlayTimeFrames": 1
+        }
+      },
+      "CGB palette state": {
+        "bytes": 40,
+        "vars": {
+          "wBGPPalsBuffer": 40
+        }
+      }
+    },
+    "screenshot": "results/e3_6b_alt_08.png",
+    "screenshot_top_colours": [
+      [
+        "#F8F8F8",
+        13531
+      ],
+      [
+        "#181818",
+        7593
+      ],
+      [
+        "#B888F8",
+        1358
+      ],
+      [
+        "#58B8F8",
+        558
+      ]
+    ]
+  },
+  {
+    "n": 9,
+    "step": "close_menus; wait_overworld",
+    "changed_bytes": 308,
+    "wram_sha1": "58eda25242bef82401059a9e682fc7635a408e07",
+    "game_diff_vars": [
+      {
+        "var": "wSavedSpriteImageIndex",
+        "from": "$D5CC",
+        "to": "$D5CC",
+        "n": 1,
+        "before": [
+          "0x28"
+        ],
+        "after": [
+          "0x18"
+        ]
+      },
+      {
+        "var": "wStatusFlags5",
+        "from": "$D72F",
+        "to": "$D72F",
+        "n": 1,
+        "before": [
+          "0x40"
+        ],
+        "after": [
+          "0x00"
+        ]
+      }
+    ],
+    "key": {
+      "wPartyCount": "0xFF",
+      "wNumBagItems": "0xFF",
+      "dex_seen": 152,
+      "dex_owned": 152,
+      "wCurMap": "0x25",
+      "wLastMap": "0x00",
+      "wCurMapTileset": "0x01",
+      "wXCoord": 7,
+      "wYCoord": 1,
+      "wNumberOfWarps": 3,
+      "wWarpEntries[0:12]": "07 de 76 ff 07 03 00 ff 01 07 00 26",
+      "wDestinationWarpID": "0x02",
+      "wPalPacket+1": "0x01",
+      "wDefaultPaletteCommand": "0x09",
+      "wOnSGB": 1
+    },
+    "SetPal_Overworld_calls": 0,
+    "screen": [
+      "····················",
+      "····················",
+      "····················",
+      "····················",
+      "····················",
+      "····················",
+      "····················",
+      "····················",
+      "····················",
+      "····················",
+      "····················",
+      "····················",
+      "····················",
+      "····················",
+      "····················",
+      "····················",
+      "····················",
+      "····················"
+    ],
+    "extra": {
+      "saved": null
+    },
+    "game_diff": [
+      {
+        "addr": "$D5CC",
+        "name": "wSavedSpriteImageIndex",
+        "before": "0x28",
+        "after": "0x18",
+        "var": "wSavedSpriteImageIndex"
+      },
+      {
+        "addr": "$D72F",
+        "name": "wStatusFlags5",
+        "before": "0x40",
+        "after": "0x00",
+        "var": "wStatusFlags5"
+      }
+    ],
+    "excluded_summary": {
+      "audio": {
+        "bytes": 12,
+        "vars": {
+          "wChannelCommandPointers": 3,
+          "wChannelVibratoDelayCounters": 1,
+          "wChannelVibratoRates": 1,
+          "wChannelFrequencyLowBytes": 2,
+          "wChannelNoteDelayCounters": 3,
+          "wChannelOctaves": 2
+        }
+      },
+      "sprite state": {
+        "bytes": 2,
+        "vars": {
+          "wSpritePlayerStateData1ImageIndex": 1,
+          "wSprite01StateData2MovementDelay": 1
+        }
+      },
+      "OAM": {
+        "bytes": 16,
+        "vars": {
+          "wShadowOAM": 1,
+          "wShadowOAMSprite00XCoord": 1,
+          "wShadowOAMSprite00TileID": 1,
+          "wShadowOAMSprite01": 1,
+          "wShadowOAMSprite01XCoord": 1,
+          "wShadowOAMSprite01TileID": 1,
+          "wShadowOAMSprite02": 1,
+          "wShadowOAMSprite02XCoord": 1,
+          "wShadowOAMSprite02TileID": 1,
+          "wShadowOAMSprite03": 1,
+          "wShadowOAMSprite03XCoord": 1,
+          "wShadowOAMSprite03TileID": 1,
+          "wShadowOAMSprite04": 1,
+          "wShadowOAMSprite05": 1,
+          "wShadowOAMSprite06": 1,
+          "wShadowOAMSprite07": 1
+        }
+      },
+      "tilemap": {
+        "bytes": 206,
+        "vars": {
+          "wTileMap": 206
+        }
+      },
+      "menu/text/battle work RAM": {
+        "bytes": 25,
+        "vars": {
+          "wTopMenuItemY": 1,
+          "wTopMenuItemX": 1,
+          "wCurrentMenuItem": 1,
+          "wMaxMenuItem": 1,
+          "wMenuWatchedKeys": 1,
+          "wLastMenuItem": 1,
+          "wMenuCursorLocation": 2,
+          "wMenuWatchMovingOutOfBounds": 1,
+          "wCheckFor180DegreeTurn": 1,
+          "wPredefID": 1,
+          "wPredefHL": 2,
+          "wPredefDE": 2,
+          "wPredefBC": 2,
+          "wBankswitchHomeSavedROMBank": 1,
+          "wBankswitchHomeTemp": 1,
+          "wPredefParentBank": 1,
+          "wFontLoaded": 1,
+          "wVBlankSavedROMBank": 1,
+          "wChosenMenuItem": 1,
+          "wMenuExitMethod": 1,
+          "wIgnoreInputCounter": 1
+        }
+      },
+      "play time": {
+        "bytes": 2,
+        "vars": {
+          "wPlayTimeSeconds": 1,
+          "wPlayTimeFrames": 1
+        }
+      },
+      "CGB palette state": {
+        "bytes": 43,
+        "vars": {
+          "wBGPPalsBuffer": 43
+        }
+      }
+    },
+    "screenshot": "results/e3_6b_alt_09.png",
+    "screenshot_top_colours": [
+      [
+        "#181818",
+        16352
+      ],
+      [
+        "#F8F8F8",
+        4095
+      ],
+      [
+        "#B888F8",
+        1773
+      ],
+      [
+        "#58B8F8",
+        820
+      ]
+    ]
+  },
+  {
+    "n": 10,
+    "step": "walk_to(3,7, order='yx')",
+    "changed_bytes": 698,
+    "wram_sha1": "9fc3435bac5738d571df594fa03e70ac8bf3e853",
+    "game_diff_vars": [
+      {
+        "var": "wPartyMon1HP",
+        "from": "$D16C",
+        "to": "$D16C",
+        "n": 1,
+        "before": [
+          "0xFF"
+        ],
+        "after": [
+          "0xFD"
+        ]
+      },
+      {
+        "var": "wCurrentTileBlockMapViewPointer",
+        "from": "$D35E",
+        "to": "$D35F",
+        "n": 2,
+        "before": [
+          "0xC6",
+          "0xF6"
+        ],
+        "after": [
+          "0x12",
+          "0xC7"
+        ]
+      },
+      {
+        "var": "wYCoord",
+        "from": "$D360",
+        "to": "$D360",
+        "n": 1,
+        "before": [
+          "0x01"
+        ],
+        "after": [
+          "0x07"
+        ]
+      },
+      {
+        "var": "wXCoord",
+        "from": "$D361",
+        "to": "$D361",
+        "n": 1,
+        "before": [
+          "0x07"
+        ],
+        "after": [
+          "0x03"
+        ]
+      },
+      {
+        "var": "wYOffsetSinceLastSpecialWarp",
+        "from": "$D4E1",
+        "to": "$D4E1",
+        "n": 1,
+        "before": [
+          "0xFD"
+        ],
+        "after": [
+          "0x00"
+        ]
+      },
+      {
+        "var": "wXOffsetSinceLastSpecialWarp",
+        "from": "$D4E2",
+        "to": "$D4E2",
+        "n": 1,
+        "before": [
+          "0x02"
+        ],
+        "after": [
+          "0x00"
+        ]
+      },
+      {
+        "var": "wMapViewVRAMPointer",
+        "from": "$D525",
+        "to": "$D526",
+        "n": 2,
+        "before": [
+          "0x00",
+          "0x98"
+        ],
+        "after": [
+          "0x98",
+          "0x99"
+        ]
+      },
+      {
+        "var": "wPlayerLastStopDirection",
+        "from": "$D528",
+        "to": "$D528",
+        "n": 1,
+        "before": [
+          "0x01"
+        ],
+        "after": [
+          "0x02"
+        ]
+      },
+      {
+        "var": "wPlayerDirection",
+        "from": "$D529",
+        "to": "$D529",
+        "n": 1,
+        "before": [
+          "0x04"
+        ],
+        "after": [
+          "0x02"
+        ]
+      },
+      {
+        "var": "wMovementFlags",
+        "from": "$D735",
+        "to": "$D735",
+        "n": 1,
+        "before": [
+          "0x00"
+        ],
+        "after": [
+          "0x04"
+        ]
+      }
+    ],
+    "key": {
+      "wPartyCount": "0xFF",
+      "wNumBagItems": "0xFF",
+      "dex_seen": 152,
+      "dex_owned": 152,
+      "wCurMap": "0x25",
+      "wLastMap": "0x00",
+      "wCurMapTileset": "0x01",
+      "wXCoord": 3,
+      "wYCoord": 7,
+      "wNumberOfWarps": 3,
+      "wWarpEntries[0:12]": "07 de 76 ff 07 03 00 ff 01 07 00 26",
+      "wDestinationWarpID": "0x02",
+      "wPalPacket+1": "0x01",
+      "wDefaultPaletteCommand": "0x09",
+      "wOnSGB": 1
+    },
+    "SetPal_Overworld_calls": 0,
+    "screen": [
+      "····················",
+      "····················",
+      "····················",
+      "····················",
+      "····················",
+      "····················",
+      "····················",
+      "····················",
+      "····················",
+      "····················",
+      "····················",
+      "····················",
+      "····················",
+      "····················",
+      "····················",
+      "····················",
+      "····················",
+      "····················"
+    ],
+    "game_diff": [
+      {
+        "addr": "$D16C",
+        "name": "wPartyMon1HP+0x01",
+        "before": "0xFF",
+        "after": "0xFD",
+        "var": "wPartyMon1HP+0x01"
+      },
+      {
+        "addr": "$D35E",
+        "name": "wCurrentTileBlockMapViewPointer",
+        "before": "0xF6",
+        "after": "0x12",
+        "var": "wCurrentTileBlockMapViewPointer"
+      },
+      {
+        "addr": "$D35F",
+        "name": "wCurrentTileBlockMapViewPointer+0x01",
+        "before": "0xC6",
+        "after": "0xC7",
+        "var": "wCurrentTileBlockMapViewPointer+0x01"
+      },
+      {
+        "addr": "$D360",
+        "name": "wYCoord",
+        "before": "0x01",
+        "after": "0x07",
+        "var": "wYCoord"
+      },
+      {
+        "addr": "$D361",
+        "name": "wXCoord",
+        "before": "0x07",
+        "after": "0x03",
+        "var": "wXCoord"
+      },
+      {
+        "addr": "$D4E1",
+        "name": "wYOffsetSinceLastSpecialWarp",
+        "before": "0xFD",
+        "after": "0x00",
+        "var": "wYOffsetSinceLastSpecialWarp"
+      },
+      {
+        "addr": "$D4E2",
+        "name": "wXOffsetSinceLastSpecialWarp",
+        "before": "0x02",
+        "after": "0x00",
+        "var": "wXOffsetSinceLastSpecialWarp"
+      },
+      {
+        "addr": "$D525",
+        "name": "wMapViewVRAMPointer",
+        "before": "0x00",
+        "after": "0x98",
+        "var": "wMapViewVRAMPointer"
+      },
+      {
+        "addr": "$D526",
+        "name": "wMapViewVRAMPointer+0x01",
+        "before": "0x98",
+        "after": "0x99",
+        "var": "wMapViewVRAMPointer+0x01"
+      },
+      {
+        "addr": "$D528",
+        "name": "wPlayerLastStopDirection",
+        "before": "0x01",
+        "after": "0x02",
+        "var": "wPlayerLastStopDirection"
+      },
+      {
+        "addr": "$D529",
+        "name": "wPlayerDirection",
+        "before": "0x04",
+        "after": "0x02",
+        "var": "wPlayerDirection"
+      },
+      {
+        "addr": "$D735",
+        "name": "wMovementFlags",
+        "before": "0x00",
+        "after": "0x04",
+        "var": "wMovementFlags"
+      }
+    ],
+    "excluded_summary": {
+      "audio": {
+        "bytes": 17,
+        "vars": {
+          "wSoundID": 1,
+          "wChannelCommandPointers": 4,
+          "wChannelFlags1": 1,
+          "wChannelDutyCycles": 1,
+          "wChannelVibratoDelayCounters": 1,
+          "wChannelVibratoRates": 1,
+          "wChannelFrequencyLowBytes": 2,
+          "wChannelNoteDelayCounters": 3,
+          "wChannelOctaves": 1,
+          "wChannelVolumes": 1,
+          "wSfxHeaderPointer": 1
+        }
+      },
+      "sprite state": {
+        "bytes": 39,
+        "vars": {
+          "wSpritePlayerStateData1ImageIndex": 1,
+          "wSpritePlayerStateData1IntraAnimFrameCounter": 1,
+          "wSpritePlayerStateData1AnimFrameCounter": 1,
+          "wSpritePlayerStateData1FacingDirection": 1,
+          "wSprite01StateData1YPixels": 1,
+          "wSprite01StateData1XPixels": 1,
+          "wSprite01StateData1YAdjusted": 1,
+          "wSprite01StateData1XAdjusted": 1,
+          "wSprite02StateData1YPixels": 1,
+          "wSprite02StateData1XPixels": 1,
+          "wSprite03StateData1YPixels": 1,
+          "wSprite03StateData1XPixels": 1,
+          "wSprite04StateData1YPixels": 1,
+          "wSprite04StateData1XPixels": 1,
+          "wSprite05StateData1YPixels": 1,
+          "wSprite05StateData1XPixels": 1,
+          "wSprite06StateData1YPixels": 1,
+          "wSprite06StateData1XPixels": 1,
+          "wSprite07StateData1YPixels": 1,
+          "wSprite07StateData1XPixels": 1,
+          "wSprite08StateData1YPixels": 1,
+          "wSprite08StateData1XPixels": 1,
+          "wSprite09StateData1YPixels": 1,
+          "wSprite09StateData1XPixels": 1,
+          "wSprite10StateData1YPixels": 1,
+          "wSprite10StateData1XPixels": 1,
+          "wSprite11StateData1YPixels": 1,
+          "wSprite11StateData1XPixels": 1,
+          "wSprite12StateData1YPixels": 1,
+          "wSprite12StateData1XPixels": 1,
+          "wSprite13StateData1YPixels": 1,
+          "wSprite13StateData1XPixels": 1,
+          "wSprite14StateData1YPixels": 1,
+          "wSprite14StateData1XPixels": 1,
+          "wSpritePikachuStateData1YPixels": 1,
+          "wSpritePikachuStateData1XPixels": 1,
+          "wSpritePikachuStateData1YAdjusted": 1,
+          "wSpritePikachuStateData1XAdjusted": 1,
+          "wSprite01StateData2MovementDelay": 1
+        }
+      },
+      "OAM": {
+        "bytes": 12,
+        "vars": {
+          "wShadowOAMSprite00TileID": 1,
+          "wShadowOAMSprite01TileID": 1,
+          "wShadowOAMSprite02TileID": 1,
+          "wShadowOAMSprite03TileID": 1,
+          "wShadowOAMSprite04": 1,
+          "wShadowOAMSprite04XCoord": 1,
+          "wShadowOAMSprite05": 1,
+          "wShadowOAMSprite05XCoord": 1,
+          "wShadowOAMSprite06": 1,
+          "wShadowOAMSprite06XCoord": 1,
+          "wShadowOAMSprite07": 1,
+          "wShadowOAMSprite07XCoord": 1
+        }
+      },
+      "tilemap": {
+        "bytes": 240,
+        "vars": {
+          "wTileMap": 240
+        }
+      },
+      "union scratch": {
+        "bytes": 296,
+        "vars": {
+          "wShadowOAMBackupSprite01": 1,
+          "wShadowOAMBackupSprite01XCoord": 1,
+          "wShadowOAMBackupSprite01TileID": 1,
+          "wShadowOAMBackupSprite01Attributes": 1,
+          "wShadowOAMBackupSprite02": 1,
+          "wShadowOAMBackupSprite02XCoord": 1,
+          "wShadowOAMBackupSprite02TileID": 1,
+          "wShadowOAMBackupSprite02Attributes": 1,
+          "wShadowOAMBackupSprite03": 1,
+          "wShadowOAMBackupSprite03XCoord": 1,
+          "wShadowOAMBackupSprite03TileID": 1,
+          "wShadowOAMBackupSprite03Attributes": 1,
+          "wShadowOAMBackupSprite04": 1,
+          "wShadowOAMBackupSprite04XCoord": 1,
+          "wShadowOAMBackupSprite04TileID": 1,
+          "wShadowOAMBackupSprite04Attributes": 1,
+          "wAnimatedObject0Duration": 1,
+          "wAnimatedObject0DurationOffset": 1,
+          "wAnimatedObject0FrameIndex": 1,
+          "wAnimatedObject0FieldB": 1,
+          "wAnimatedObject0FieldC": 1,
+          "wAnimatedObject0FieldD": 1,
+          "wAnimatedObject0FieldE": 1,
+          "wAnimatedObject0FieldF": 1,
+          "wAnimatedObject1": 1,
+          "wAnimatedObject1FramesetID": 1,
+          "wAnimatedObject1AnimSeqID": 1,
+          "wAnimatedObject1TileID": 1,
+          "wAnimatedObject1XCoord": 1,
+          "wAnimatedObject1YCoord": 1,
+          "wAnimatedObject1XOffset": 1,
+          "wAnimatedObject1YOffset": 1,
+          "wAnimatedObject2": 1,
+          "wAnimatedObject2FramesetID": 1,
+          "wAnimatedObject2AnimSeqID": 1,
+          "wAnimatedObject2TileID": 1,
+          "wAnimatedObject2XCoord": 1,
+          "wAnimatedObject2YCoord": 1,
+          "wAnimatedObject2XOffset": 1,
+          "wAnimatedObject2YOffset": 1,
+          "wAnimatedObject2Duration": 1,
+          "wAnimatedObject2DurationOffset": 1,
+          "wAnimatedObject2FrameIndex": 1,
+          "wAnimatedObject2FieldB": 1,
+          "wAnimatedObject2FieldC": 1,
+          "wAnimatedObject2FieldD": 1,
+          "wAnimatedObject2FieldE": 1,
+          "wAnimatedObject2FieldF": 1,
+          "wAnimatedObject3Duration": 1,
+          "wAnimatedObject3DurationOffset": 1,
+          "wAnimatedObject3FrameIndex": 1,
+          "wAnimatedObject3FieldB": 1,
+          "wAnimatedObject3FieldC": 1,
+          "wAnimatedObject3FieldD": 1,
+          "wAnimatedObject3FieldE": 1,
+          "wAnimatedObject3FieldF": 1,
+          "wAnimatedObject4": 1,
+          "wAnimatedObject4FramesetID": 1,
+          "wAnimatedObject4AnimSeqID": 1,
+          "wAnimatedObject4TileID": 1,
+          "wAnimatedObject4XCoord": 1,
+          "wAnimatedObject4YCoord": 1,
+          "wAnimatedObject4XOffset": 1,
+          "wAnimatedObject4YOffset": 1,
+          "wAnimatedObject5": 1,
+          "wAnimatedObject5FramesetID": 1,
+          "wAnimatedObject5AnimSeqID": 1,
+          "wAnimatedObject5TileID": 1,
+          "wAnimatedObject5XCoord": 1,
+          "wAnimatedObject5YCoord": 1,
+          "wAnimatedObject5XOffset": 1,
+          "wAnimatedObject5YOffset": 1,
+          "wAnimatedObject5Duration": 1,
+          "wAnimatedObject5DurationOffset": 1,
+          "wAnimatedObject5FrameIndex": 1,
+          "wAnimatedObject5FieldB": 1,
+          "wAnimatedObject5FieldC": 1,
+          "wAnimatedObject5FieldD": 1,
+          "wAnimatedObject5FieldE": 1,
+          "wAnimatedObject5FieldF": 1,
+          "wAnimatedObject6Duration": 1,
+          "wAnimatedObject6DurationOffset": 1,
+          "wAnimatedObject6FrameIndex": 1,
+          "wAnimatedObject6FieldB": 1,
+          "wAnimatedObject6FieldC": 1,
+          "wAnimatedObject6FieldD": 1,
+          "wAnimatedObject6FieldE": 1,
+          "wAnimatedObject6FieldF": 1,
+          "wAnimatedObject7": 1,
+          "wAnimatedObject7FramesetID": 1,
+          "wAnimatedObject7AnimSeqID": 1,
+          "wAnimatedObject7TileID": 1,
+          "wAnimatedObject7XCoord": 1,
+          "wAnimatedObject7YCoord": 1,
+          "wAnimatedObject7XOffset": 1,
+          "wAnimatedObject7YOffset": 1,
+          "wAnimatedObject8": 1,
+          "wAnimatedObject8FramesetID": 1,
+          "wAnimatedObject8AnimSeqID": 1,
+          "wAnimatedObject8TileID": 1,
+          "wAnimatedObject8XCoord": 1,
+          "wAnimatedObject8YCoord": 1,
+          "wAnimatedObject8XOffset": 1,
+          "wAnimatedObject8YOffset": 1,
+          "wAnimatedObject8Duration": 1,
+          "wAnimatedObject8DurationOffset": 1,
+          "wAnimatedObject8FrameIndex": 1,
+          "wAnimatedObject8FieldB": 1,
+          "wAnimatedObject8FieldC": 1,
+          "wAnimatedObject8FieldD": 1,
+          "wAnimatedObject8FieldE": 1,
+          "wAnimatedObject8FieldF": 1,
+          "wAnimatedObject9Duration": 1,
+          "wAnimatedObject9DurationOffset": 1,
+          "wAnimatedObject9FrameIndex": 1,
+          "wAnimatedObject9FieldB": 1,
+          "wAnimatedObject9FieldC": 1,
+          "wAnimatedObject9FieldD": 1,
+          "wAnimatedObject9FieldE": 1,
+          "wAnimatedObject9FieldF": 1,
+          "wNumLoadedAnimatedObjects": 1,
+          "wCurrentAnimatedObjectOAMBufferOffset": 3,
+          "wAnimatedObjectSpawnStateDataPointer": 2,
+          "wAnimatedObjectFramesDataPointer": 2,
+          "wCurAnimatedObjectOAMAttributes": 1,
+          "wCurrentAnimatedObjectVTileOffset": 1,
+          "wCurrentAnimatedObjectXCoord": 1,
+          "wCurrentAnimatedObjectYCoord": 1,
+          "wCurrentAnimatedObjectXOffset": 1,
+          "wCurrentAnimatedObjectYOffset": 1,
+          "wAnimatedObjectGlobalYOffset": 1,
+          "wAnimatedObjectGlobalXOffset": 1,
+          "wSerialEnemyMonsPatchList": 1,
+          "wSurfingMinigameRoutineNumber": 1,
+          "wSurfingMinigamePikachuState": 1,
+          "wSurfingMinigameWaveFunctionNumber": 2,
+          "wSurfingMinigameWaveRandomValue": 1,
+          "wSurfingMinigamePikachuHP": 3,
+          "wSurfingMinigameRadnessMeter": 1,
+          "wSurfingMinigameRadnessScore": 2,
+          "wSurfingMinigameBoardAngleTimer": 1,
+          "wSurfingMinigameCrashTimer": 1,
+          "wSurfingMinigameUnusedToggle": 1,
+          "wSurfingMinigamePikachuSpeed": 2,
+          "wSurfingMinigameDistance": 3,
+          "wSurfingMinigameWaveHeightBuffer": 2,
+          "wSurfingMinigamePikachuObjectHeight": 1,
+          "wSurfingMinigameWaterSprayCounter": 1,
+          "wSurfingMinigameJumpArcMagnitude": 1,
+          "wSurfingMinigameJumpDescending": 1,
+          "wSurfingMinigameJumpArcFraction": 1,
+          "wSurfingMinigameBGMapReadBuffer": 25,
+          "wSurfingMinigameSCX2": 1,
+          "wSurfingMinigameSCXHi": 1,
+          "wSurfingMinigameWaveHeight": 16,
+          "wSurfingMinigameXOffset": 1,
+          "wSurfingMinigameTrickFlags": 1,
+          "wSurfingMinigameGameOver": 1,
+          "wSurfingMinigameGameOverDelay": 1,
+          "wSurfingMinigameRoutineDelay": 1,
+          "wSurfingMinigameIntroAnimationFinished": 1,
+          "wSurfingMinigameDataEnd": 84
+        }
+      },
+      "menu/text/battle work RAM": {
+        "bytes": 48,
+        "vars": {
+          "wRedrawRowOrColumnSrcTiles": 40,
+          "wPredefDE": 2,
+          "wTilePlayerStandingOn": 1,
+          "wWhichPokemon": 1,
+          "wTileInFrontOfPlayer": 1,
+          "wChosenMenuItem": 1,
+          "wIgnoreInputCounter": 1,
+          "wStepCounter": 1
+        }
+      },
+      "play time": {
+        "bytes": 2,
+        "vars": {
+          "wPlayTimeSeconds": 1,
+          "wPlayTimeFrames": 1
+        }
+      },
+      "CGB palette state": {
+        "bytes": 32,
+        "vars": {
+          "wCGBPal": 2,
+          "wBGPPalsBuffer": 30
+        }
+      }
+    },
+    "screenshot": "results/e3_6b_alt_10.png",
+    "screenshot_top_colours": [
+      [
+        "#181818",
+        13385
+      ],
+      [
+        "#F8F8F8",
+        6989
+      ],
+      [
+        "#B888F8",
+        2252
+      ],
+      [
+        "#58B8F8",
+        414
+      ]
+    ]
+  },
+  {
+    "n": 11,
+    "step": "exit door: hold DOWN until wCurMap changes, then 300 frames",
+    "changed_bytes": 2422,
+    "wram_sha1": "5d24521f64cdc32ee54a980955afd5400e3cb33e",
+    "game_diff_vars": [
+      {
+        "var": "wMapMusicSoundID",
+        "from": "$D35A",
+        "to": "$D35A",
+        "n": 1,
+        "before": [
+          "0x00"
+        ],
+        "after": [
+          "0xBA"
+        ]
+      },
+      {
+        "var": "wCurMap",
+        "from": "$D35D",
+        "to": "$D35D",
+        "n": 1,
+        "before": [
+          "0x25"
+        ],
+        "after": [
+          "0x00"
+        ]
+      },
+      {
+        "var": "wCurrentTileBlockMapViewPointer",
+        "from": "$D35E",
+        "to": "$D35E",
+        "n": 1,
+        "before": [
+          "0x12"
+        ],
+        "after": [
+          "0x2B"
+        ]
+      },
+      {
+        "var": "wYCoord",
+        "from": "$D360",
+        "to": "$D360",
+        "n": 1,
+        "before": [
+          "0x07"
+        ],
+        "after": [
+          "0x06"
+        ]
+      },
+      {
+        "var": "wXCoord",
+        "from": "$D361",
+        "to": "$D361",
+        "n": 1,
+        "before": [
+          "0x03"
+        ],
+        "after": [
+          "0x05"
+        ]
+      },
+      {
+        "var": "wYBlockCoord",
+        "from": "$D362",
+        "to": "$D362",
+        "n": 1,
+        "before": [
+          "0x01"
+        ],
+        "after": [
+          "0x00"
+        ]
+      },
+      {
+        "var": "wCurMapHeader",
+        "from": "$D366",
+        "to": "$D366",
+        "n": 1,
+        "before": [
+          "0x01"
+        ],
+        "after": [
+          "0x00"
+        ]
+      },
+      {
+        "var": "wCurMapHeight",
+        "from": "$D367",
+        "to": "$D367",
+        "n": 1,
+        "before": [
+          "0x04"
+        ],
+        "after": [
+          "0x09"
+        ]
+      },
+      {
+        "var": "wCurMapWidth",
+        "from": "$D368",
+        "to": "$D368",
+        "n": 1,
+        "before": [
+          "0x04"
+        ],
+        "after": [
+          "0x0A"
+        ]
+      },
+      {
+        "var": "wCurMapDataPtr",
+        "from": "$D369",
+        "to": "$D36A",
+        "n": 2,
+        "before": [
+          "0x41",
+          "0x47"
+        ],
+        "after": [
+          "0x42",
+          "0xFD"
+        ]
+      },
+      {
+        "var": "wCurMapTextPtr",
+        "from": "$D36B",
+        "to": "$D36C",
+        "n": 2,
+        "before": [
+          "0x06",
+          "0x41"
+        ],
+        "after": [
+          "0x4F",
+          "0xAA"
+        ]
+      },
+      {
+        "var": "wCurMapScriptPtr",
+        "from": "$D36D",
+        "to": "$D36E",
+        "n": 2,
+        "before": [
+          "0x02",
+          "0x41"
+        ],
+        "after": [
+          "0x4D",
+          "0xFA"
+        ]
+      },
+      {
+        "var": "wCurMapConnections",
+        "from": "$D36F",
+        "to": "$D36F",
+        "n": 1,
+        "before": [
+          "0x00"
+        ],
+        "after": [
+          "0x0C"
+        ]
+      },
+      {
+        "var": "wNorthConnectedMap",
+        "from": "$D370",
+        "to": "$D370",
+        "n": 1,
+        "before": [
+          "0xFF"
+        ],
+        "after": [
+          "0x0C"
+        ]
+      },
+      {
+        "var": "wNorthConnectionStripSrc",
+        "from": "$D371",
+        "to": "$D372",
+        "n": 2,
+        "before": [
+          "0x00"
+        ],
+        "after": [
+          "0x41",
+          "0x92"
+        ]
+      },
+      {
+        "var": "wNorthConnectionStripDest",
+        "from": "$D373",
+        "to": "$D374",
+        "n": 2,
+        "before": [
+          "0x00"
+        ],
+        "after": [
+          "0xC6",
+          "0xEB"
+        ]
+      },
+      {
+        "var": "wNorthConnectionStripLength",
+        "from": "$D375",
+        "to": "$D375",
+        "n": 1,
+        "before": [
+          "0x00"
+        ],
+        "after": [
+          "0x0A"
+        ]
+      },
+      {
+        "var": "wNorthConnectedMapWidth",
+        "from": "$D376",
+        "to": "$D376",
+        "n": 1,
+        "before": [
+          "0x00"
+        ],
+        "after": [
+          "0x0A"
+        ]
+      },
+      {
+        "var": "wNorthConnectedMapYAlignment",
+        "from": "$D377",
+        "to": "$D377",
+        "n": 1,
+        "before": [
+          "0x00"
+        ],
+        "after": [
+          "0x23"
+        ]
+      },
+      {
+        "var": "wNorthConnectedMapViewPointer",
+        "from": "$D379",
+        "to": "$D37A",
+        "n": 2,
+        "before": [
+          "0x00"
+        ],
+        "after": [
+          "0x09",
+          "0xC8"
+        ]
+      },
+      {
+        "var": "wSouthConnectedMap",
+        "from": "$D37B",
+        "to": "$D37B",
+        "n": 1,
+        "before": [
+          "0xFF"
+        ],
+        "after": [
+          "0x20"
+        ]
+      },
+      {
+        "var": "wSouthConnectionStripSrc",
+        "from": "$D37C",
+        "to": "$D37D",
+        "n": 2,
+        "before": [
+          "0x00"
+        ],
+        "after": [
+          "0x50",
+          "0x7D"
+        ]
+      },
+      {
+        "var": "wSouthConnectionStripDest",
+        "from": "$D37E",
+        "to": "$D37F",
+        "n": 2,
+        "before": [
+          "0x00"
+        ],
+        "after": [
+          "0xAB",
+          "0xC7"
+        ]
+      },
+      {
+        "var": "wSouthConnectionStripLength",
+        "from": "$D380",
+        "to": "$D380",
+        "n": 1,
+        "before": [
+          "0x00"
+        ],
+        "after": [
+          "0x0A"
+        ]
+      },
+      {
+        "var": "wSouthConnectedMapWidth",
+        "from": "$D381",
+        "to": "$D381",
+        "n": 1,
+        "before": [
+          "0x00"
+        ],
+        "after": [
+          "0x0A"
+        ]
+      },
+      {
+        "var": "wSouthConnectedMapViewPointer",
+        "from": "$D384",
+        "to": "$D385",
+        "n": 2,
+        "before": [
+          "0x00"
+        ],
+        "after": [
+          "0xC6",
+          "0xF9"
+        ]
+      },
+      {
+        "var": "wSpriteSet",
+        "from": "$D39D",
+        "to": "$D3A6",
+        "n": 10,
+        "before": [
+          "0x00",
+          "0x33"
+        ],
+        "after": [
+          "0x02",
+          "0x03",
+          "0x04",
+          "0x07",
+          "0x0B",
+          "0x0D",
+          "0x22",
+          "0x2F",
+          "0x47",
+          "0x52"
+        ]
+      },
+      {
+        "var": "wSpriteSetID",
+        "from": "$D3A7",
+        "to": "$D3A7",
+        "n": 1,
+        "before": [
+          "0x00"
+        ],
+        "after": [
+          "0x01"
+        ]
+      },
+      {
+        "var": "wObjectDataPointerTemp",
+        "from": "$D3A8",
+        "to": "$D3A9",
+        "n": 2,
+        "before": [
+          "0x22",
+          "0x41"
+        ],
+        "after": [
+          "0x42",
+          "0xC3"
+        ]
+      },
+      {
+        "var": "wMapBackgroundTile",
+        "from": "$D3AC",
+        "to": "$D3AC",
+        "n": 1,
+        "before": [
+          "0x0A"
+        ],
+        "after": [
+          "0x0B"
+        ]
+      },
+      {
+        "var": "wWarpEntries",
+        "from": "$D3AE",
+        "to": "$D3B9",
+        "n": 11,
+        "before": [
+          "0x00",
+          "0x01",
+          "0x03",
+          "0x07",
+          "0x26",
+          "0x76",
+          "0xDE",
+          "0xFF"
+        ],
+        "after": [
+          "0x00",
+          "0x01",
+          "0x05",
+          "0x0B",
+          "0x0C",
+          "0x0D",
+          "0x25",
+          "0x27",
+          "0x28"
+        ]
+      },
+      {
+        "var": "wDestinationWarpID",
+        "from": "$D42E",
+        "to": "$D42E",
+        "n": 1,
+        "before": [
+          "0x02"
+        ],
+        "after": [
+          "0x00"
+        ]
+      },
+      {
+        "var": "wPikachuSpawnState",
+        "from": "$D430",
+        "to": "$D430",
+        "n": 1,
+        "before": [
+          "0x00"
+        ],
+        "after": [
+          "0x03"
+        ]
+      },
+      {
+        "var": "wNumSigns",
+        "from": "$D4AF",
+        "to": "$D4AF",
+        "n": 1,
+        "before": [
+          "0x01"
+        ],
+        "after": [
+          "0x04"
+        ]
+      },
+      {
+        "var": "wSignCoords",
+        "from": "$D4B0",
+        "to": "$D4B7",
+        "n": 8,
+        "before": [
+          "0x00",
+          "0x01",
+          "0x03"
+        ],
+        "after": [
+          "0x03",
+          "0x05",
+          "0x07",
+          "0x09",
+          "0x0B",
+          "0x0D"
+        ]
+      },
+      {
+        "var": "wSignTextIDs",
+        "from": "$D4D0",
+        "to": "$D4D3",
+        "n": 4,
+        "before": [
+          "0x00",
+          "0x02"
+        ],
+        "after": [
+          "0x04",
+          "0x05",
+          "0x06",
+          "0x07"
+        ]
+      },
+      {
+        "var": "wNumSprites",
+        "from": "$D4E0",
+        "to": "$D4E0",
+        "n": 1,
+        "before": [
+          "0x01"
+        ],
+        "after": [
+          "0x03"
+        ]
+      },
+      {
+        "var": "wYOffsetSinceLastSpecialWarp",
+        "from": "$D4E1",
+        "to": "$D4E1",
+        "n": 1,
+        "before": [
+          "0x00"
+        ],
+        "after": [
+          "0x01"
+        ]
+      },
+      {
+        "var": "wMapSpriteData",
+        "from": "$D4E3",
+        "to": "$D4E8",
+        "n": 3,
+        "before": [
+          "0x00",
+          "0xD2"
+        ],
+        "after": [
+          "0x02",
+          "0x03",
+          "0xFF"
+        ]
+      },
+      {
+        "var": "wCurrentMapHeight2",
+        "from": "$D523",
+        "to": "$D523",
+        "n": 1,
+        "before": [
+          "0x08"
+        ],
+        "after": [
+          "0x12"
+        ]
+      },
+      {
+        "var": "wCurrentMapWidth2",
+        "from": "$D524",
+        "to": "$D524",
+        "n": 1,
+        "before": [
+          "0x08"
+        ],
+        "after": [
+          "0x14"
+        ]
+      },
+      {
+        "var": "wMapViewVRAMPointer",
+        "from": "$D525",
+        "to": "$D526",
+        "n": 2,
+        "before": [
+          "0x98",
+          "0x99"
+        ],
+        "after": [
+          "0x40",
+          "0x98"
+        ]
+      },
+      {
+        "var": "wPlayerLastStopDirection",
+        "from": "$D528",
+        "to": "$D528",
+        "n": 1,
+        "before": [
+          "0x02"
+        ],
+        "after": [
+          "0x04"
+        ]
+      },
+      {
+        "var": "wPlayerDirection",
+        "from": "$D529",
+        "to": "$D529",
+        "n": 1,
+        "before": [
+          "0x02"
+        ],
+        "after": [
+          "0x04"
+        ]
+      },
+      {
+        "var": "wTilesetBlocksPtr",
+        "from": "$D52B",
+        "to": "$D52C",
+        "n": 2,
+        "before": [
+          "0x52",
+          "0x90"
+        ],
+        "after": [
+          "0x00",
+          "0x46"
+        ]
+      },
+      {
+        "var": "wTilesetGfxPtr",
+        "from": "$D52E",
+        "to": "$D52E",
+        "n": 1,
+        "before": [
+          "0x4E"
+        ],
+        "after": [
+          "0x40"
+        ]
+      },
+      {
+        "var": "wTilesetCollisionPtr",
+        "from": "$D52F",
+        "to": "$D52F",
+        "n": 1,
+        "before": [
+          "0xD6"
+        ],
+        "after": [
+          "0xC2"
+        ]
+      },
+      {
+        "var": "wGrassTile",
+        "from": "$D534",
+        "to": "$D534",
+        "n": 1,
+        "before": [
+          "0xFF"
+        ],
+        "after": [
+          "0x52"
+        ]
+      },
+      {
+        "var": "wSavedSpriteImageIndex",
+        "from": "$D5CC",
+        "to": "$D5CC",
+        "n": 1,
+        "before": [
+          "0x18"
+        ],
+        "after": [
+          "0x30"
+        ]
+      },
+      {
+        "var": "wToggleableObjectList",
+        "from": "$D5CD",
+        "to": "$D5CF",
+        "n": 2,
+        "before": [
+          "0x00",
+          "0xFF"
+        ],
+        "after": [
+          "0x01",
+          "0xFF"
+        ]
+      },
+      {
+        "var": "wTownVisitedFlag",
+        "from": "$D70A",
+        "to": "$D70A",
+        "n": 1,
+        "before": [
+          "0x00"
+        ],
+        "after": [
+          "0x01"
+        ]
+      },
+      {
+        "var": "wMovementFlags",
+        "from": "$D735",
+        "to": "$D735",
+        "n": 1,
+        "before": [
+          "0x04"
+        ],
+        "after": [
+          "0x00"
+        ]
+      },
+      {
+        "var": "wWarpedFromWhichWarp",
+        "from": "$D73A",
+        "to": "$D73A",
+        "n": 1,
+        "before": [
+          "0x00"
+        ],
+        "after": [
+          "0x01"
+        ]
+      },
+      {
+        "var": "wWarpedFromWhichMap",
+        "from": "$D73B",
+        "to": "$D73B",
+        "n": 1,
+        "before": [
+          "0x26"
+        ],
+        "after": [
+          "0x25"
+        ]
+      }
+    ],
+    "key": {
+      "wPartyCount": "0xFF",
+      "wNumBagItems": "0xFF",
+      "dex_seen": 152,
+      "dex_owned": 152,
+      "wCurMap": "0x00",
+      "wLastMap": "0x00",
+      "wCurMapTileset": "0x00",
+      "wXCoord": 5,
+      "wYCoord": 6,
+      "wNumberOfWarps": 3,
+      "wWarpEntries[0:12]": "05 05 00 25 05 0d 00 27 0b 0c 01 28",
+      "wDestinationWarpID": "0x00",
+      "wPalPacket+1": "0x01",
+      "wDefaultPaletteCommand": "0x09",
+      "wOnSGB": 1
+    },
+    "SetPal_Overworld_calls": 1,
+    "screen": [
+      "····················",
+      "····················",
+      "····················",
+      "····················",
+      "····················",
+      "····················",
+      "····················",
+      "····················",
+      "····················",
+      "····················",
+      "····················",
+      "····················",
+      "····················",
+      "····················",
+      "····················",
+      "····················",
+      "····················",
+      "····················"
+    ],
+    "extra": {
+      "map_changed_after_frames": 4,
+      "hooks": {
+        "WarpFound2": {
+          "wLastMap": "0x00",
+          "hWarpDestinationMap": "0xFF",
+          "wDestinationWarpID": "0x00",
+          "wWarpedFromWhichWarp": 0,
+          "wWarpedFromWhichMap": "0x26",
+          "wXCoord": 3,
+          "wYCoord": 7,
+          "wCurMap": "0x25",
+          "frame": 6404
+        },
+        "WarpFound2.goBackOutside": {
+          "wLastMap": "0x00",
+          "hWarpDestinationMap": "0xFF",
+          "wDestinationWarpID": "0x00",
+          "wWarpedFromWhichWarp": 1,
+          "wWarpedFromWhichMap": "0x25",
+          "wXCoord": 3,
+          "wYCoord": 7,
+          "wCurMap": "0x25",
+          "frame": 6404
+        }
+      },
+      "final_wCurMap": "0x00",
+      "is_hall_of_fame": false,
+      "key": {
+        "wPartyCount": "0xFF",
+        "wNumBagItems": "0xFF",
+        "dex_seen": 152,
+        "dex_owned": 152,
+        "wCurMap": "0x00",
+        "wLastMap": "0x00",
+        "wCurMapTileset": "0x00",
+        "wXCoord": 5,
+        "wYCoord": 6,
+        "wNumberOfWarps": 3,
+        "wWarpEntries[0:12]": "05 05 00 25 05 0d 00 27 0b 0c 01 28",
+        "wDestinationWarpID": "0x00",
+        "wPalPacket+1": "0x01",
+        "wDefaultPaletteCommand": "0x09",
+        "wOnSGB": 1
+      },
+      "screen": [
+        "····················",
+        "····················",
+        "····················",
+        "····················",
+        "····················",
+        "····················",
+        "····················",
+        "····················",
+        "····················",
+        "····················",
+        "····················",
+        "····················",
+        "····················",
+        "····················",
+        "····················",
+        "····················",
+        "····················",
+        "····················"
+      ],
+      "screenshot": "results/e3_6b_alt_after_door.png",
+      "screenshot_top_colours": [
+        [
+          "#F8F8F8",
+          17177
+        ],
+        [
+          "#B888F8",
+          3284
+        ],
+        [
+          "#58B8F8",
+          1371
+        ],
+        [
+          "#181818",
+          1208
+        ]
+      ]
+    },
+    "game_diff": [
+      {
+        "addr": "$D35A",
+        "name": "wMapMusicSoundID",
+        "before": "0x00",
+        "after": "0xBA",
+        "var": "wMapMusicSoundID"
+      },
+      {
+        "addr": "$D35D",
+        "name": "wCurMap",
+        "before": "0x25",
+        "after": "0x00",
+        "var": "wCurMap"
+      },
+      {
+        "addr": "$D35E",
+        "name": "wCurrentTileBlockMapViewPointer",
+        "before": "0x12",
+        "after": "0x2B",
+        "var": "wCurrentTileBlockMapViewPointer"
+      },
+      {
+        "addr": "$D360",
+        "name": "wYCoord",
+        "before": "0x07",
+        "after": "0x06",
+        "var": "wYCoord"
+      },
+      {
+        "addr": "$D361",
+        "name": "wXCoord",
+        "before": "0x03",
+        "after": "0x05",
+        "var": "wXCoord"
+      },
+      {
+        "addr": "$D362",
+        "name": "wYBlockCoord",
+        "before": "0x01",
+        "after": "0x00",
+        "var": "wYBlockCoord"
+      },
+      {
+        "addr": "$D366",
+        "name": "wCurMapHeader",
+        "before": "0x01",
+        "after": "0x00",
+        "var": "wCurMapHeader"
+      },
+      {
+        "addr": "$D367",
+        "name": "wCurMapHeight",
+        "before": "0x04",
+        "after": "0x09",
+        "var": "wCurMapHeight"
+      },
+      {
+        "addr": "$D368",
+        "name": "wCurMapWidth",
+        "before": "0x04",
+        "after": "0x0A",
+        "var": "wCurMapWidth"
+      },
+      {
+        "addr": "$D369",
+        "name": "wCurMapDataPtr",
+        "before": "0x47",
+        "after": "0xFD",
+        "var": "wCurMapDataPtr"
+      },
+      {
+        "addr": "$D36A",
+        "name": "wCurMapDataPtr+0x01",
+        "before": "0x41",
+        "after": "0x42",
+        "var": "wCurMapDataPtr+0x01"
+      },
+      {
+        "addr": "$D36B",
+        "name": "wCurMapTextPtr",
+        "before": "0x06",
+        "after": "0xAA",
+        "var": "wCurMapTextPtr"
+      },
+      {
+        "addr": "$D36C",
+        "name": "wCurMapTextPtr+0x01",
+        "before": "0x41",
+        "after": "0x4F",
+        "var": "wCurMapTextPtr+0x01"
+      },
+      {
+        "addr": "$D36D",
+        "name": "wCurMapScriptPtr",
+        "before": "0x02",
+        "after": "0xFA",
+        "var": "wCurMapScriptPtr"
+      },
+      {
+        "addr": "$D36E",
+        "name": "wCurMapScriptPtr+0x01",
+        "before": "0x41",
+        "after": "0x4D",
+        "var": "wCurMapScriptPtr+0x01"
+      },
+      {
+        "addr": "$D36F",
+        "name": "wCurMapConnections",
+        "before": "0x00",
+        "after": "0x0C",
+        "var": "wCurMapConnections"
+      },
+      {
+        "addr": "$D370",
+        "name": "wCurMapHeaderEnd",
+        "before": "0xFF",
+        "after": "0x0C",
+        "var": "wNorthConnectedMap"
+      },
+      {
+        "addr": "$D371",
+        "name": "wNorthConnectionStripSrc",
+        "before": "0x00",
+        "after": "0x92",
+        "var": "wNorthConnectionStripSrc"
+      },
+      {
+        "addr": "$D372",
+        "name": "wNorthConnectionStripSrc+0x01",
+        "before": "0x00",
+        "after": "0x41",
+        "var": "wNorthConnectionStripSrc+0x01"
+      },
+      {
+        "addr": "$D373",
+        "name": "wNorthConnectionStripDest",
+        "before": "0x00",
+        "after": "0xEB",
+        "var": "wNorthConnectionStripDest"
+      },
+      {
+        "addr": "$D374",
+        "name": "wNorthConnectionStripDest+0x01",
+        "before": "0x00",
+        "after": "0xC6",
+        "var": "wNorthConnectionStripDest+0x01"
+      },
+      {
+        "addr": "$D375",
+        "name": "wNorthConnectionStripLength",
+        "before": "0x00",
+        "after": "0x0A",
+        "var": "wNorthConnectionStripLength"
+      },
+      {
+        "addr": "$D376",
+        "name": "wNorthConnectedMapWidth",
+        "before": "0x00",
+        "after": "0x0A",
+        "var": "wNorthConnectedMapWidth"
+      },
+      {
+        "addr": "$D377",
+        "name": "wNorthConnectedMapYAlignment",
+        "before": "0x00",
+        "after": "0x23",
+        "var": "wNorthConnectedMapYAlignment"
+      },
+      {
+        "addr": "$D379",
+        "name": "wNorthConnectedMapViewPointer",
+        "before": "0x00",
+        "after": "0x09",
+        "var": "wNorthConnectedMapViewPointer"
+      },
+      {
+        "addr": "$D37A",
+        "name": "wNorthConnectedMapViewPointer+0x01",
+        "before": "0x00",
+        "after": "0xC8",
+        "var": "wNorthConnectedMapViewPointer+0x01"
+      },
+      {
+        "addr": "$D37B",
+        "name": "wSouthConnectedMap",
+        "before": "0xFF",
+        "after": "0x20",
+        "var": "wSouthConnectedMap"
+      },
+      {
+        "addr": "$D37C",
+        "name": "wSouthConnectionStripSrc",
+        "before": "0x00",
+        "after": "0x7D",
+        "var": "wSouthConnectionStripSrc"
+      },
+      {
+        "addr": "$D37D",
+        "name": "wSouthConnectionStripSrc+0x01",
+        "before": "0x00",
+        "after": "0x50",
+        "var": "wSouthConnectionStripSrc+0x01"
+      },
+      {
+        "addr": "$D37E",
+        "name": "wSouthConnectionStripDest",
+        "before": "0x00",
+        "after": "0xAB",
+        "var": "wSouthConnectionStripDest"
+      },
+      {
+        "addr": "$D37F",
+        "name": "wSouthConnectionStripDest+0x01",
+        "before": "0x00",
+        "after": "0xC7",
+        "var": "wSouthConnectionStripDest+0x01"
+      },
+      {
+        "addr": "$D380",
+        "name": "wSouthConnectionStripLength",
+        "before": "0x00",
+        "after": "0x0A",
+        "var": "wSouthConnectionStripLength"
+      },
+      {
+        "addr": "$D381",
+        "name": "wSouthConnectedMapWidth",
+        "before": "0x00",
+        "after": "0x0A",
+        "var": "wSouthConnectedMapWidth"
+      },
+      {
+        "addr": "$D384",
+        "name": "wSouthConnectedMapViewPointer",
+        "before": "0x00",
+        "after": "0xF9",
+        "var": "wSouthConnectedMapViewPointer"
+      },
+      {
+        "addr": "$D385",
+        "name": "wSouthConnectedMapViewPointer+0x01",
+        "before": "0x00",
+        "after": "0xC6",
+        "var": "wSouthConnectedMapViewPointer+0x01"
+      },
+      {
+        "addr": "$D39D",
+        "name": "wSpriteSet+0x01",
+        "before": "0x33",
+        "after": "0x02",
+        "var": "wSpriteSet+0x01"
+      },
+      {
+        "addr": "$D39E",
+        "name": "wSpriteSet+0x02",
+        "before": "0x00",
+        "after": "0x04",
+        "var": "wSpriteSet+0x02"
+      },
+      {
+        "addr": "$D39F",
+        "name": "wSpriteSet+0x03",
+        "before": "0x00",
+        "after": "0x0D",
+        "var": "wSpriteSet+0x03"
+      },
+      {
+        "addr": "$D3A0",
+        "name": "wSpriteSet+0x04",
+        "before": "0x00",
+        "after": "0x2F",
+        "var": "wSpriteSet+0x04"
+      },
+      {
+        "addr": "$D3A1",
+        "name": "wSpriteSet+0x05",
+        "before": "0x00",
+        "after": "0x07",
+        "var": "wSpriteSet+0x05"
+      },
+      {
+        "addr": "$D3A2",
+        "name": "wSpriteSet+0x06",
+        "before": "0x00",
+        "after": "0x0B",
+        "var": "wSpriteSet+0x06"
+      },
+      {
+        "addr": "$D3A3",
+        "name": "wSpriteSet+0x07",
+        "before": "0x00",
+        "after": "0x03",
+        "var": "wSpriteSet+0x07"
+      },
+      {
+        "addr": "$D3A4",
+        "name": "wSpriteSet+0x08",
+        "before": "0x00",
+        "after": "0x22",
+        "var": "wSpriteSet+0x08"
+      },
+      {
+        "addr": "$D3A5",
+        "name": "wSpriteSet+0x09",
+        "before": "0x00",
+        "after": "0x47",
+        "var": "wSpriteSet+0x09"
+      },
+      {
+        "addr": "$D3A6",
+        "name": "wSpriteSet+0x0A",
+        "before": "0x00",
+        "after": "0x52",
+        "var": "wSpriteSet+0x0A"
+      },
+      {
+        "addr": "$D3A7",
+        "name": "wSpriteSetID",
+        "before": "0x00",
+        "after": "0x01",
+        "var": "wSpriteSetID"
+      },
+      {
+        "addr": "$D3A8",
+        "name": "wObjectDataPointerTemp",
+        "before": "0x22",
+        "after": "0xC3",
+        "var": "wObjectDataPointerTemp"
+      },
+      {
+        "addr": "$D3A9",
+        "name": "wObjectDataPointerTemp+0x01",
+        "before": "0x41",
+        "after": "0x42",
+        "var": "wObjectDataPointerTemp+0x01"
+      },
+      {
+        "addr": "$D3AC",
+        "name": "wMapBackgroundTile",
+        "before": "0x0A",
+        "after": "0x0B",
+        "var": "wMapBackgroundTile"
+      },
+      {
+        "addr": "$D3AE",
+        "name": "wWarpEntries",
+        "before": "0x07",
+        "after": "0x05",
+        "var": "wWarpEntries"
+      },
+      {
+        "addr": "$D3AF",
+        "name": "wWarpEntries+0x01",
+        "before": "0xDE",
+        "after": "0x05",
+        "var": "wWarpEntries+0x01"
+      },
+      {
+        "addr": "$D3B0",
+        "name": "wWarpEntries+0x02",
+        "before": "0x76",
+        "after": "0x00",
+        "var": "wWarpEntries+0x02"
+      },
+      {
+        "addr": "$D3B1",
+        "name": "wWarpEntries+0x03",
+        "before": "0xFF",
+        "after": "0x25",
+        "var": "wWarpEntries+0x03"
+      },
+      {
+        "addr": "$D3B2",
+        "name": "wWarpEntries+0x04",
+        "before": "0x07",
+        "after": "0x05",
+        "var": "wWarpEntries+0x04"
+      },
+      {
+        "addr": "$D3B3",
+        "name": "wWarpEntries+0x05",
+        "before": "0x03",
+        "after": "0x0D",
+        "var": "wWarpEntries+0x05"
+      },
+      {
+        "addr": "$D3B5",
+        "name": "wWarpEntries+0x07",
+        "before": "0xFF",
+        "after": "0x27",
+        "var": "wWarpEntries+0x07"
+      },
+      {
+        "addr": "$D3B6",
+        "name": "wWarpEntries+0x08",
+        "before": "0x01",
+        "after": "0x0B",
+        "var": "wWarpEntries+0x08"
+      },
+      {
+        "addr": "$D3B7",
+        "name": "wWarpEntries+0x09",
+        "before": "0x07",
+        "after": "0x0C",
+        "var": "wWarpEntries+0x09"
+      },
+      {
+        "addr": "$D3B8",
+        "name": "wWarpEntries+0x0A",
+        "before": "0x00",
+        "after": "0x01",
+        "var": "wWarpEntries+0x0A"
+      },
+      {
+        "addr": "$D3B9",
+        "name": "wWarpEntries+0x0B",
+        "before": "0x26",
+        "after": "0x28",
+        "var": "wWarpEntries+0x0B"
+      },
+      {
+        "addr": "$D42E",
+        "name": "wDestinationWarpID",
+        "before": "0x02",
+        "after": "0x00",
+        "var": "wDestinationWarpID"
+      },
+      {
+        "addr": "$D430",
+        "name": "wPikachuSpawnState",
+        "before": "0x00",
+        "after": "0x03",
+        "var": "wPikachuSpawnState"
+      },
+      {
+        "addr": "$D4AF",
+        "name": "wNumSigns",
+        "before": "0x01",
+        "after": "0x04",
+        "var": "wNumSigns"
+      },
+      {
+        "addr": "$D4B0",
+        "name": "wSignCoords",
+        "before": "0x01",
+        "after": "0x0D",
+        "var": "wSignCoords"
+      },
+      {
+        "addr": "$D4B1",
+        "name": "wSignCoords+0x01",
+        "before": "0x03",
+        "after": "0x0D",
+        "var": "wSignCoords+0x01"
+      },
+      {
+        "addr": "$D4B2",
+        "name": "wSignCoords+0x02",
+        "before": "0x00",
+        "after": "0x09",
+        "var": "wSignCoords+0x02"
+      },
+      {
+        "addr": "$D4B3",
+        "name": "wSignCoords+0x03",
+        "before": "0x00",
+        "after": "0x07",
+        "var": "wSignCoords+0x03"
+      },
+      {
+        "addr": "$D4B4",
+        "name": "wSignCoords+0x04",
+        "before": "0x00",
+        "after": "0x05",
+        "var": "wSignCoords+0x04"
+      },
+      {
+        "addr": "$D4B5",
+        "name": "wSignCoords+0x05",
+        "before": "0x00",
+        "after": "0x03",
+        "var": "wSignCoords+0x05"
+      },
+      {
+        "addr": "$D4B6",
+        "name": "wSignCoords+0x06",
+        "before": "0x00",
+        "after": "0x05",
+        "var": "wSignCoords+0x06"
+      },
+      {
+        "addr": "$D4B7",
+        "name": "wSignCoords+0x07",
+        "before": "0x00",
+        "after": "0x0B",
+        "var": "wSignCoords+0x07"
+      },
+      {
+        "addr": "$D4D0",
+        "name": "wSignTextIDs",
+        "before": "0x02",
+        "after": "0x04",
+        "var": "wSignTextIDs"
+      },
+      {
+        "addr": "$D4D1",
+        "name": "wSignTextIDs+0x01",
+        "before": "0x00",
+        "after": "0x05",
+        "var": "wSignTextIDs+0x01"
+      },
+      {
+        "addr": "$D4D2",
+        "name": "wSignTextIDs+0x02",
+        "before": "0x00",
+        "after": "0x06",
+        "var": "wSignTextIDs+0x02"
+      },
+      {
+        "addr": "$D4D3",
+        "name": "wSignTextIDs+0x03",
+        "before": "0x00",
+        "after": "0x07",
+        "var": "wSignTextIDs+0x03"
+      },
+      {
+        "addr": "$D4E0",
+        "name": "wNumSprites",
+        "before": "0x01",
+        "after": "0x03",
+        "var": "wNumSprites"
+      },
+      {
+        "addr": "$D4E1",
+        "name": "wYOffsetSinceLastSpecialWarp",
+        "before": "0x00",
+        "after": "0x01",
+        "var": "wYOffsetSinceLastSpecialWarp"
+      },
+      {
+        "addr": "$D4E3",
+        "name": "wMapSpriteData",
+        "before": "0xD2",
+        "after": "0xFF",
+        "var": "wMapSpriteData"
+      },
+      {
+        "addr": "$D4E6",
+        "name": "wMapSpriteData+0x03",
+        "before": "0x00",
+        "after": "0x02",
+        "var": "wMapSpriteData+0x03"
+      },
+      {
+        "addr": "$D4E8",
+        "name": "wMapSpriteData+0x05",
+        "before": "0x00",
+        "after": "0x03",
+        "var": "wMapSpriteData+0x05"
+      },
+      {
+        "addr": "$D523",
+        "name": "wCurrentMapHeight2",
+        "before": "0x08",
+        "after": "0x12",
+        "var": "wCurrentMapHeight2"
+      },
+      {
+        "addr": "$D524",
+        "name": "wCurrentMapWidth2",
+        "before": "0x08",
+        "after": "0x14",
+        "var": "wCurrentMapWidth2"
+      },
+      {
+        "addr": "$D525",
+        "name": "wMapViewVRAMPointer",
+        "before": "0x98",
+        "after": "0x40",
+        "var": "wMapViewVRAMPointer"
+      },
+      {
+        "addr": "$D526",
+        "name": "wMapViewVRAMPointer+0x01",
+        "before": "0x99",
+        "after": "0x98",
+        "var": "wMapViewVRAMPointer+0x01"
+      },
+      {
+        "addr": "$D528",
+        "name": "wPlayerLastStopDirection",
+        "before": "0x02",
+        "after": "0x04",
+        "var": "wPlayerLastStopDirection"
+      },
+      {
+        "addr": "$D529",
+        "name": "wPlayerDirection",
+        "before": "0x02",
+        "after": "0x04",
+        "var": "wPlayerDirection"
+      },
+      {
+        "addr": "$D52B",
+        "name": "wTilesetBlocksPtr",
+        "before": "0x90",
+        "after": "0x00",
+        "var": "wTilesetBlocksPtr"
+      },
+      {
+        "addr": "$D52C",
+        "name": "wTilesetBlocksPtr+0x01",
+        "before": "0x52",
+        "after": "0x46",
+        "var": "wTilesetBlocksPtr+0x01"
+      },
+      {
+        "addr": "$D52E",
+        "name": "wTilesetGfxPtr+0x01",
+        "before": "0x4E",
+        "after": "0x40",
+        "var": "wTilesetGfxPtr+0x01"
+      },
+      {
+        "addr": "$D52F",
+        "name": "wTilesetCollisionPtr",
+        "before": "0xD6",
+        "after": "0xC2",
+        "var": "wTilesetCollisionPtr"
+      },
+      {
+        "addr": "$D534",
+        "name": "wGrassTile",
+        "before": "0xFF",
+        "after": "0x52",
+        "var": "wGrassTile"
+      },
+      {
+        "addr": "$D5CC",
+        "name": "wSavedSpriteImageIndex",
+        "before": "0x18",
+        "after": "0x30",
+        "var": "wSavedSpriteImageIndex"
+      },
+      {
+        "addr": "$D5CD",
+        "name": "wToggleableObjectList",
+        "before": "0xFF",
+        "after": "0x01",
+        "var": "wToggleableObjectList"
+      },
+      {
+        "addr": "$D5CF",
+        "name": "wToggleableObjectList+0x02",
+        "before": "0x00",
+        "after": "0xFF",
+        "var": "wToggleableObjectList+0x02"
+      },
+      {
+        "addr": "$D70A",
+        "name": "wTownVisitedFlag",
+        "before": "0x00",
+        "after": "0x01",
+        "var": "wTownVisitedFlag"
+      },
+      {
+        "addr": "$D735",
+        "name": "wMovementFlags",
+        "before": "0x04",
+        "after": "0x00",
+        "var": "wMovementFlags"
+      },
+      {
+        "addr": "$D73A",
+        "name": "wWarpedFromWhichWarp",
+        "before": "0x00",
+        "after": "0x01",
+        "var": "wWarpedFromWhichWarp"
+      },
+      {
+        "addr": "$D73B",
+        "name": "wWarpedFromWhichMap",
+        "before": "0x26",
+        "after": "0x25",
+        "var": "wWarpedFromWhichMap"
+      }
+    ],
+    "excluded_summary": {
+      "audio": {
+        "bytes": 21,
+        "vars": {
+          "wSoundID": 1,
+          "wChannelCommandPointers": 7,
+          "wChannelDutyCycles": 1,
+          "wChannelVibratoDelayCounters": 1,
+          "wChannelVibratoRates": 1,
+          "wChannelFrequencyLowBytes": 3,
+          "wChannelNoteDelayCounters": 3,
+          "wChannelOctaves": 1,
+          "wChannelVolumes": 1,
+          "wSfxHeaderPointer": 2
+        }
+      },
+      "sprite state": {
+        "bytes": 70,
+        "vars": {
+          "wSpritePlayerStateData1ImageIndex": 1,
+          "wSpritePlayerStateData1IntraAnimFrameCounter": 1,
+          "wSpritePlayerStateData1AnimFrameCounter": 1,
+          "wSpritePlayerStateData1FacingDirection": 1,
+          "wSprite01StateData1": 1,
+          "wSprite01StateData1MovementStatus": 1,
+          "wSprite01StateData1ImageIndex": 1,
+          "wSprite01StateData1YPixels": 1,
+          "wSprite01StateData1XPixels": 1,
+          "wSprite01StateData1FacingDirection": 1,
+          "wSprite01StateData1YAdjusted": 1,
+          "wSprite01StateData1XAdjusted": 1,
+          "wSprite02StateData1": 1,
+          "wSprite02StateData1MovementStatus": 1,
+          "wSprite02StateData1ImageIndex": 1,
+          "wSprite02StateData1YPixels": 1,
+          "wSprite02StateData1XPixels": 1,
+          "wSprite02StateData1YAdjusted": 1,
+          "wSprite02StateData1XAdjusted": 1,
+          "wSprite03StateData1": 1,
+          "wSprite03StateData1MovementStatus": 1,
+          "wSprite03StateData1YPixels": 1,
+          "wSprite03StateData1XPixels": 1,
+          "wSprite03StateData1YAdjusted": 1,
+          "wSprite03StateData1XAdjusted": 1,
+          "wSprite04StateData1YPixels": 1,
+          "wSprite04StateData1XPixels": 1,
+          "wSprite05StateData1YPixels": 1,
+          "wSprite05StateData1XPixels": 1,
+          "wSprite06StateData1YPixels": 1,
+          "wSprite06StateData1XPixels": 1,
+          "wSprite07StateData1YPixels": 1,
+          "wSprite07StateData1XPixels": 1,
+          "wSprite08StateData1YPixels": 1,
+          "wSprite08StateData1XPixels": 1,
+          "wSprite09StateData1YPixels": 1,
+          "wSprite09StateData1XPixels": 1,
+          "wSprite10StateData1YPixels": 1,
+          "wSprite10StateData1XPixels": 1,
+          "wSprite11StateData1YPixels": 1,
+          "wSprite11StateData1XPixels": 1,
+          "wSprite12StateData1YPixels": 1,
+          "wSprite12StateData1XPixels": 1,
+          "wSprite13StateData1YPixels": 1,
+          "wSprite13StateData1XPixels": 1,
+          "wSprite14StateData1YPixels": 1,
+          "wSprite14StateData1XPixels": 1,
+          "wSpritePikachuStateData1YPixels": 1,
+          "wSpritePikachuStateData1XPixels": 1,
+          "wSpritePikachuStateData1FacingDirection": 1,
+          "wSpritePikachuStateData1YAdjusted": 1,
+          "wSpritePikachuStateData1XAdjusted": 1,
+          "wSprite01StateData2MapX": 1,
+          "wSprite01StateData2MovementDelay": 1,
+          "wSprite01StateData2OrigFacingDirection": 1,
+          "wSprite01StateData2ImageBaseOffset": 1,
+          "wSprite02StateData2YDisplacement": 1,
+          "wSprite02StateData2XDisplacement": 1,
+          "wSprite02StateData2MapY": 1,
+          "wSprite02StateData2MapX": 1,
+          "wSprite02StateData2MovementByte1": 1,
+          "wSprite02StateData2MovementDelay": 1,
+          "wSprite02StateData2ImageBaseOffset": 1,
+          "wSprite03StateData2YDisplacement": 1,
+          "wSprite03StateData2XDisplacement": 1,
+          "wSprite03StateData2MapY": 1,
+          "wSprite03StateData2MapX": 1,
+          "wSprite03StateData2MovementByte1": 1,
+          "wSprite03StateData2ImageBaseOffset": 1,
+          "wSpritePikachuStateData2OrigFacingDirection": 1
+        }
+      },
+      "OAM": {
+        "bytes": 16,
+        "vars": {
+          "wShadowOAMSprite00TileID": 1,
+          "wShadowOAMSprite01TileID": 1,
+          "wShadowOAMSprite02TileID": 1,
+          "wShadowOAMSprite03TileID": 1,
+          "wShadowOAMSprite04": 1,
+          "wShadowOAMSprite04XCoord": 1,
+          "wShadowOAMSprite04TileID": 1,
+          "wShadowOAMSprite05": 1,
+          "wShadowOAMSprite05XCoord": 1,
+          "wShadowOAMSprite05TileID": 1,
+          "wShadowOAMSprite06": 1,
+          "wShadowOAMSprite06XCoord": 1,
+          "wShadowOAMSprite06TileID": 1,
+          "wShadowOAMSprite07": 1,
+          "wShadowOAMSprite07XCoord": 1,
+          "wShadowOAMSprite07TileID": 1
+        }
+      },
+      "tilemap": {
+        "bytes": 360,
+        "vars": {
+          "wTileMap": 360
+        }
+      },
+      "union scratch": {
+        "bytes": 1766,
+        "vars": {
+          "wAnimatedObjectStartTileOffsets": 1,
+          "wShadowOAMBackupSprite00XCoord": 1,
+          "wShadowOAMBackupSprite00TileID": 1,
+          "wShadowOAMBackupSprite00Attributes": 1,
+          "wShadowOAMBackupSprite01": 1,
+          "wShadowOAMBackupSprite01XCoord": 1,
+          "wShadowOAMBackupSprite01TileID": 1,
+          "wShadowOAMBackupSprite01Attributes": 1,
+          "wShadowOAMBackupSprite02": 1,
+          "wShadowOAMBackupSprite02XCoord": 1,
+          "wShadowOAMBackupSprite02TileID": 1,
+          "wShadowOAMBackupSprite02Attributes": 1,
+          "wShadowOAMBackupSprite03": 1,
+          "wShadowOAMBackupSprite03XCoord": 1,
+          "wShadowOAMBackupSprite03TileID": 1,
+          "wShadowOAMBackupSprite03Attributes": 1,
+          "wShadowOAMBackupSprite04": 1,
+          "wShadowOAMBackupSprite04XCoord": 1,
+          "wShadowOAMBackupSprite04TileID": 1,
+          "wShadowOAMBackupSprite04Attributes": 1,
+          "wAnimatedObject0": 1,
+          "wAnimatedObject0FramesetID": 1,
+          "wAnimatedObject0AnimSeqID": 1,
+          "wAnimatedObject0TileID": 1,
+          "wAnimatedObject0XCoord": 1,
+          "wAnimatedObject0YCoord": 1,
+          "wAnimatedObject0XOffset": 1,
+          "wAnimatedObject0YOffset": 1,
+          "wAnimatedObject0Duration": 1,
+          "wAnimatedObject0DurationOffset": 1,
+          "wAnimatedObject0FrameIndex": 1,
+          "wAnimatedObject0FieldB": 1,
+          "wAnimatedObject0FieldC": 1,
+          "wAnimatedObject0FieldD": 1,
+          "wAnimatedObject0FieldE": 1,
+          "wAnimatedObject0FieldF": 1,
+          "wAnimatedObject1": 1,
+          "wAnimatedObject1FramesetID": 1,
+          "wAnimatedObject1AnimSeqID": 1,
+          "wAnimatedObject1TileID": 1,
+          "wAnimatedObject1XCoord": 1,
+          "wAnimatedObject1YCoord": 1,
+          "wAnimatedObject1XOffset": 1,
+          "wAnimatedObject1YOffset": 1,
+          "wAnimatedObject1Duration": 1,
+          "wAnimatedObject1DurationOffset": 1,
+          "wAnimatedObject1FrameIndex": 1,
+          "wAnimatedObject1FieldB": 1,
+          "wAnimatedObject1FieldC": 1,
+          "wAnimatedObject1FieldD": 1,
+          "wAnimatedObject1FieldE": 1,
+          "wAnimatedObject1FieldF": 1,
+          "wAnimatedObject2": 1,
+          "wAnimatedObject2FramesetID": 1,
+          "wAnimatedObject2AnimSeqID": 1,
+          "wAnimatedObject2TileID": 1,
+          "wAnimatedObject2XCoord": 1,
+          "wAnimatedObject2YCoord": 1,
+          "wAnimatedObject2XOffset": 1,
+          "wAnimatedObject2YOffset": 1,
+          "wAnimatedObject2Duration": 1,
+          "wAnimatedObject2DurationOffset": 1,
+          "wAnimatedObject2FrameIndex": 1,
+          "wAnimatedObject2FieldB": 1,
+          "wAnimatedObject2FieldC": 1,
+          "wAnimatedObject2FieldD": 1,
+          "wAnimatedObject2FieldE": 1,
+          "wAnimatedObject2FieldF": 1,
+          "wAnimatedObject3": 1,
+          "wAnimatedObject3FramesetID": 1,
+          "wAnimatedObject3AnimSeqID": 1,
+          "wAnimatedObject3TileID": 1,
+          "wAnimatedObject3XCoord": 1,
+          "wAnimatedObject3YCoord": 1,
+          "wAnimatedObject3XOffset": 1,
+          "wAnimatedObject3YOffset": 1,
+          "wAnimatedObject3Duration": 1,
+          "wAnimatedObject3DurationOffset": 1,
+          "wAnimatedObject3FrameIndex": 1,
+          "wAnimatedObject3FieldB": 1,
+          "wAnimatedObject3FieldC": 1,
+          "wAnimatedObject3FieldD": 1,
+          "wAnimatedObject3FieldE": 1,
+          "wAnimatedObject3FieldF": 1,
+          "wAnimatedObject4": 1,
+          "wAnimatedObject4FramesetID": 1,
+          "wAnimatedObject4AnimSeqID": 1,
+          "wAnimatedObject4TileID": 1,
+          "wAnimatedObject4XCoord": 1,
+          "wAnimatedObject4YCoord": 1,
+          "wAnimatedObject4XOffset": 1,
+          "wAnimatedObject4YOffset": 1,
+          "wAnimatedObject4Duration": 1,
+          "wAnimatedObject4DurationOffset": 1,
+          "wAnimatedObject4FrameIndex": 1,
+          "wAnimatedObject4FieldB": 1,
+          "wAnimatedObject4FieldC": 1,
+          "wAnimatedObject4FieldD": 1,
+          "wAnimatedObject4FieldE": 1,
+          "wAnimatedObject4FieldF": 1,
+          "wAnimatedObject5": 1,
+          "wAnimatedObject5FramesetID": 1,
+          "wAnimatedObject5AnimSeqID": 1,
+          "wAnimatedObject5TileID": 1,
+          "wAnimatedObject5XCoord": 1,
+          "wAnimatedObject5YCoord": 1,
+          "wAnimatedObject5XOffset": 1,
+          "wAnimatedObject5YOffset": 1,
+          "wAnimatedObject5Duration": 1,
+          "wAnimatedObject5DurationOffset": 1,
+          "wAnimatedObject5FrameIndex": 1,
+          "wAnimatedObject5FieldB": 1,
+          "wAnimatedObject5FieldC": 1,
+          "wAnimatedObject5FieldD": 1,
+          "wAnimatedObject5FieldE": 1,
+          "wAnimatedObject5FieldF": 1,
+          "wAnimatedObject6": 1,
+          "wAnimatedObject6FramesetID": 1,
+          "wAnimatedObject6AnimSeqID": 1,
+          "wAnimatedObject6TileID": 1,
+          "wAnimatedObject6XCoord": 1,
+          "wAnimatedObject6YCoord": 1,
+          "wAnimatedObject6XOffset": 1,
+          "wAnimatedObject6YOffset": 1,
+          "wAnimatedObject6Duration": 1,
+          "wAnimatedObject6DurationOffset": 1,
+          "wAnimatedObject6FrameIndex": 1,
+          "wAnimatedObject6FieldB": 1,
+          "wAnimatedObject6FieldC": 1,
+          "wAnimatedObject6FieldD": 1,
+          "wAnimatedObject6FieldE": 1,
+          "wAnimatedObject6FieldF": 1,
+          "wAnimatedObject7": 1,
+          "wAnimatedObject7FramesetID": 1,
+          "wAnimatedObject7AnimSeqID": 1,
+          "wAnimatedObject7TileID": 1,
+          "wAnimatedObject7XCoord": 1,
+          "wAnimatedObject7YCoord": 1,
+          "wAnimatedObject7XOffset": 1,
+          "wAnimatedObject7YOffset": 1,
+          "wAnimatedObject7Duration": 1,
+          "wAnimatedObject7DurationOffset": 1,
+          "wAnimatedObject7FrameIndex": 1,
+          "wAnimatedObject7FieldB": 1,
+          "wAnimatedObject7FieldC": 1,
+          "wAnimatedObject7FieldD": 1,
+          "wAnimatedObject7FieldE": 1,
+          "wAnimatedObject7FieldF": 1,
+          "wAnimatedObject8": 1,
+          "wAnimatedObject8FramesetID": 1,
+          "wAnimatedObject8AnimSeqID": 1,
+          "wAnimatedObject8TileID": 1,
+          "wAnimatedObject8XCoord": 1,
+          "wAnimatedObject8YCoord": 1,
+          "wAnimatedObject8XOffset": 1,
+          "wAnimatedObject8YOffset": 1,
+          "wAnimatedObject8Duration": 1,
+          "wAnimatedObject8DurationOffset": 1,
+          "wAnimatedObject8FrameIndex": 1,
+          "wAnimatedObject8FieldB": 1,
+          "wAnimatedObject8FieldC": 1,
+          "wAnimatedObject8FieldD": 1,
+          "wAnimatedObject8FieldE": 1,
+          "wAnimatedObject8FieldF": 1,
+          "wAnimatedObject9": 1,
+          "wAnimatedObject9FramesetID": 1,
+          "wAnimatedObject9AnimSeqID": 1,
+          "wAnimatedObject9TileID": 1,
+          "wAnimatedObject9XCoord": 1,
+          "wAnimatedObject9YCoord": 1,
+          "wAnimatedObject9XOffset": 1,
+          "wAnimatedObject9YOffset": 1,
+          "wAnimatedObject9Duration": 1,
+          "wAnimatedObject9DurationOffset": 1,
+          "wAnimatedObject9FrameIndex": 1,
+          "wAnimatedObject9FieldB": 1,
+          "wAnimatedObject9FieldC": 1,
+          "wAnimatedObject9FieldD": 1,
+          "wAnimatedObject9FieldE": 1,
+          "wAnimatedObject9FieldF": 1,
+          "wNumLoadedAnimatedObjects": 1,
+          "wCurrentAnimatedObjectOAMBufferOffset": 3,
+          "wAnimatedObjectSpawnStateDataPointer": 2,
+          "wAnimatedObjectFramesDataPointer": 2,
+          "wAnimatedObjectJumptablePointer": 2,
+          "wAnimatedObjectOAMDataPointer": 2,
+          "wCurAnimatedObjectOAMAttributes": 1,
+          "wCurrentAnimatedObjectVTileOffset": 1,
+          "wCurrentAnimatedObjectXCoord": 1,
+          "wCurrentAnimatedObjectYCoord": 1,
+          "wCurrentAnimatedObjectXOffset": 1,
+          "wCurrentAnimatedObjectYOffset": 1,
+          "wAnimatedObjectGlobalYOffset": 1,
+          "wAnimatedObjectGlobalXOffset": 1,
+          "wSerialEnemyMonsPatchList": 1,
+          "wSurfingMinigameRoutineNumber": 1,
+          "wSurfingMinigamePikachuState": 1,
+          "wSurfingMinigameWaveFunctionNumber": 2,
+          "wSurfingMinigameWaveRandomValue": 1,
+          "wSurfingMinigamePikachuHP": 3,
+          "wSurfingMinigameRadnessMeter": 1,
+          "wSurfingMinigameRadnessScore": 2,
+          "wSurfingMinigameTotalScore": 2,
+          "wSurfingMinigameBoardAngleOffset": 1,
+          "wSurfingMinigameBoardAngleDecreasing": 1,
+          "wSurfingMinigameBoardAngleTimer": 1,
+          "wSurfingMinigameCrashTimer": 1,
+          "wSurfingMinigameUnusedToggle": 1,
+          "wSurfingMinigamePikachuSpeed": 2,
+          "wSurfingMinigameDistance": 3,
+          "wSurfingMinigameWaveHeightBuffer": 2,
+          "wSurfingMinigamePikachuObjectHeight": 1,
+          "wSurfingMinigameWaterSprayCounter": 1,
+          "wSurfingMinigameJumpArcMagnitude": 1,
+          "wSurfingMinigameJumpDescending": 1,
+          "wSurfingMinigameJumpArcFraction": 1,
+          "wSurfingMinigameBGMapReadBuffer": 40,
+          "wSurfingMinigameSCX": 1,
+          "wSurfingMinigameSCX2": 1,
+          "wSurfingMinigameSCXHi": 1,
+          "wSurfingMinigameWaveHeight": 20,
+          "wSurfingMinigameXOffset": 1,
+          "wSurfingMinigameTrickFlags": 1,
+          "wSurfingMinigameGameOver": 1,
+          "wSurfingMinigameGameOverDelay": 1,
+          "wSurfingMinigameRoutineDelay": 1,
+          "wSurfingMinigameIntroAnimationFinished": 1,
+          "wSurfingMinigameMusicTempoEnabled": 1,
+          "wSurfingMinigameCloudScrollFraction": 1,
+          "wYellowIntroAnimatedObjectStructPointer": 1,
+          "wSurfingMinigameDataEnd": 177,
+          "wOverworldMap": 1,
+          "wPrinterRowIndex": 1,
+          "wPrinterDataHeader": 3,
+          "wPrinterChecksum": 2,
+          "wPrinterSendDataSource1": 1,
+          "wPrinterStatusReceived": 14,
+          "wLYOverrides": 244,
+          "wLYOverridesBuffer": 48,
+          "wPrinterSendDataSource2": 208,
+          "wLYOverridesBufferEnd": 112,
+          "wPrinterHandshake": 1,
+          "wPrinterStatusFlags": 1,
+          "wHandshakeFrameDelay": 1,
+          "wPrinterSerialFrameDelay": 1,
+          "wPrinterSendByteOffset": 2,
+          "wPrinterDataSize": 2,
+          "wPrinterTileBuffer": 360,
+          "wPrinterStatusIndicator": 2,
+          "wPrinterMargins": 1,
+          "wPrinterSettingsTempCopy": 17,
+          "wPrinterQueueLength": 1,
+          "wPrinterPokedexEntryTextPointer": 4,
+          "wPrinterPokedexMonIsOwned": 227,
+          "wPrinterObjectBuffer": 32
+        }
+      },
+      "menu/text/battle work RAM": {
+        "bytes": 56,
+        "vars": {
+          "wRedrawRowOrColumnSrcTiles": 40,
+          "wPredefHL": 1,
+          "wPredefDE": 2,
+          "wPredefBC": 1,
+          "wBadgeNumberTile": 1,
+          "wFieldMovesLeftmostXCoord": 1,
+          "wBankswitchHomeSavedROMBank": 1,
+          "wTilePlayerStandingOn": 1,
+          "wCurSpriteMovement2": 1,
+          "wTileInFrontOfPlayer": 1,
+          "wMovingBGTilesCounter2": 1,
+          "wUnusedCurMapTilesetCopy": 1,
+          "wVBlankSavedROMBank": 1,
+          "wFarCopyDataSavedROMBank": 1,
+          "wIgnoreInputCounter": 1,
+          "wStepCounter": 1
+        }
+      },
+      "play time": {
+        "bytes": 3,
+        "vars": {
+          "wPlayTimeMinutes": 1,
+          "wPlayTimeSeconds": 1,
+          "wPlayTimeFrames": 1
+        }
+      },
+      "CGB palette state": {
+        "bytes": 32,
+        "vars": {
+          "wCGBPal": 2,
+          "wBGPPalsBuffer": 30
+        }
+      }
+    }
+  },
+  {
+    "variant": "alt",
+    "failed_step": null,
+    "final_wCurMap": "0x00",
+    "is_hall_of_fame": false
+  }
+]

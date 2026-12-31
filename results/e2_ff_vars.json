@@ -1,0 +1,1052 @@
+[
+  {
+    "name": "wStereoPanning",
+    "var": "wStereoPanning",
+    "addr": "$C004",
+    "len": 1
+  },
+  {
+    "name": "wSprite02StateData1ImageIndex",
+    "var": "wSprite02StateData1ImageIndex",
+    "addr": "$C122",
+    "len": 1
+  },
+  {
+    "name": "wSprite03StateData1ImageIndex",
+    "var": "wSprite03StateData1ImageIndex",
+    "addr": "$C132",
+    "len": 1
+  },
+  {
+    "name": "wSprite04StateData1ImageIndex",
+    "var": "wSprite04StateData1ImageIndex",
+    "addr": "$C142",
+    "len": 1
+  },
+  {
+    "name": "wSprite05StateData1ImageIndex",
+    "var": "wSprite05StateData1ImageIndex",
+    "addr": "$C152",
+    "len": 1
+  },
+  {
+    "name": "wSprite06StateData1ImageIndex",
+    "var": "wSprite06StateData1ImageIndex",
+    "addr": "$C162",
+    "len": 1
+  },
+  {
+    "name": "wSprite07StateData1ImageIndex",
+    "var": "wSprite07StateData1ImageIndex",
+    "addr": "$C172",
+    "len": 1
+  },
+  {
+    "name": "wSprite08StateData1ImageIndex",
+    "var": "wSprite08StateData1ImageIndex",
+    "addr": "$C182",
+    "len": 1
+  },
+  {
+    "name": "wSprite09StateData1ImageIndex",
+    "var": "wSprite09StateData1ImageIndex",
+    "addr": "$C192",
+    "len": 1
+  },
+  {
+    "name": "wSprite10StateData1ImageIndex",
+    "var": "wSprite10StateData1ImageIndex",
+    "addr": "$C1A2",
+    "len": 1
+  },
+  {
+    "name": "wSprite11StateData1ImageIndex",
+    "var": "wSprite11StateData1ImageIndex",
+    "addr": "$C1B2",
+    "len": 1
+  },
+  {
+    "name": "wSprite12StateData1ImageIndex",
+    "var": "wSprite12StateData1ImageIndex",
+    "addr": "$C1C2",
+    "len": 1
+  },
+  {
+    "name": "wSprite13StateData1ImageIndex",
+    "var": "wSprite13StateData1ImageIndex",
+    "addr": "$C1D2",
+    "len": 1
+  },
+  {
+    "name": "wSprite14StateData1ImageIndex",
+    "var": "wSprite14StateData1ImageIndex",
+    "addr": "$C1E2",
+    "len": 1
+  },
+  {
+    "name": "wSpritePikachuStateData1ImageIndex",
+    "var": "wSpritePikachuStateData1ImageIndex",
+    "addr": "$C1F2",
+    "len": 1
+  },
+  {
+    "name": "wSprite01StateData2MovementByte1",
+    "var": "wSprite01StateData2MovementByte1",
+    "addr": "$C216",
+    "len": 1
+  },
+  {
+    "name": "wPartyCount",
+    "var": "wPartyCount",
+    "addr": "$D162",
+    "len": 1
+  },
+  {
+    "name": "wPartySpecies",
+    "var": "wPartySpecies",
+    "addr": "$D163",
+    "len": 7
+  },
+  {
+    "name": "wPartyMon1",
+    "var": "wPartyMon1",
+    "addr": "$D16A",
+    "len": 1
+  },
+  {
+    "name": "wPartyMon1HP",
+    "var": "wPartyMon1HP",
+    "addr": "$D16B",
+    "len": 2
+  },
+  {
+    "name": "wPartyMon1BoxLevel",
+    "var": "wPartyMon1BoxLevel",
+    "addr": "$D16D",
+    "len": 1
+  },
+  {
+    "name": "wPartyMon1Status",
+    "var": "wPartyMon1Status",
+    "addr": "$D16E",
+    "len": 1
+  },
+  {
+    "name": "wPartyMon1Type",
+    "var": "wPartyMon1Type",
+    "addr": "$D16F",
+    "len": 1
+  },
+  {
+    "name": "wPartyMon1Type2",
+    "var": "wPartyMon1Type2",
+    "addr": "$D170",
+    "len": 1
+  },
+  {
+    "name": "wPartyMon1CatchRate",
+    "var": "wPartyMon1CatchRate",
+    "addr": "$D171",
+    "len": 1
+  },
+  {
+    "name": "wPartyMon1Moves",
+    "var": "wPartyMon1Moves",
+    "addr": "$D172",
+    "len": 4
+  },
+  {
+    "name": "wPartyMon1OTID",
+    "var": "wPartyMon1OTID",
+    "addr": "$D176",
+    "len": 2
+  },
+  {
+    "name": "wPartyMon1Exp",
+    "var": "wPartyMon1Exp",
+    "addr": "$D178",
+    "len": 3
+  },
+  {
+    "name": "wPartyMon1HPExp",
+    "var": "wPartyMon1HPExp",
+    "addr": "$D17B",
+    "len": 2
+  },
+  {
+    "name": "wPartyMon1AttackExp",
+    "var": "wPartyMon1AttackExp",
+    "addr": "$D17D",
+    "len": 2
+  },
+  {
+    "name": "wPartyMon1DefenseExp",
+    "var": "wPartyMon1DefenseExp",
+    "addr": "$D17F",
+    "len": 2
+  },
+  {
+    "name": "wPartyMon1SpeedExp",
+    "var": "wPartyMon1SpeedExp",
+    "addr": "$D181",
+    "len": 2
+  },
+  {
+    "name": "wPartyMon1SpecialExp",
+    "var": "wPartyMon1SpecialExp",
+    "addr": "$D183",
+    "len": 2
+  },
+  {
+    "name": "wPartyMon1DVs",
+    "var": "wPartyMon1DVs",
+    "addr": "$D185",
+    "len": 2
+  },
+  {
+    "name": "wPartyMon1PP",
+    "var": "wPartyMon1PP",
+    "addr": "$D187",
+    "len": 4
+  },
+  {
+    "name": "wPartyMon1Level",
+    "var": "wPartyMon1Level",
+    "addr": "$D18B",
+    "len": 1
+  },
+  {
+    "name": "wPartyMon1MaxHP",
+    "var": "wPartyMon1MaxHP",
+    "addr": "$D18C",
+    "len": 2
+  },
+  {
+    "name": "wPartyMon1Attack",
+    "var": "wPartyMon1Attack",
+    "addr": "$D18E",
+    "len": 2
+  },
+  {
+    "name": "wPartyMon1Defense",
+    "var": "wPartyMon1Defense",
+    "addr": "$D190",
+    "len": 2
+  },
+  {
+    "name": "wPartyMon1Speed",
+    "var": "wPartyMon1Speed",
+    "addr": "$D192",
+    "len": 2
+  },
+  {
+    "name": "wPartyMon1Special",
+    "var": "wPartyMon1Special",
+    "addr": "$D194",
+    "len": 2
+  },
+  {
+    "name": "wPartyMon2",
+    "var": "wPartyMon2",
+    "addr": "$D196",
+    "len": 1
+  },
+  {
+    "name": "wPartyMon2HP",
+    "var": "wPartyMon2HP",
+    "addr": "$D197",
+    "len": 2
+  },
+  {
+    "name": "wPartyMon2BoxLevel",
+    "var": "wPartyMon2BoxLevel",
+    "addr": "$D199",
+    "len": 1
+  },
+  {
+    "name": "wPartyMon2Status",
+    "var": "wPartyMon2Status",
+    "addr": "$D19A",
+    "len": 1
+  },
+  {
+    "name": "wPartyMon2Type",
+    "var": "wPartyMon2Type",
+    "addr": "$D19B",
+    "len": 1
+  },
+  {
+    "name": "wPartyMon2Type2",
+    "var": "wPartyMon2Type2",
+    "addr": "$D19C",
+    "len": 1
+  },
+  {
+    "name": "wPartyMon2CatchRate",
+    "var": "wPartyMon2CatchRate",
+    "addr": "$D19D",
+    "len": 1
+  },
+  {
+    "name": "wPartyMon2Moves",
+    "var": "wPartyMon2Moves",
+    "addr": "$D19E",
+    "len": 4
+  },
+  {
+    "name": "wPartyMon2OTID",
+    "var": "wPartyMon2OTID",
+    "addr": "$D1A2",
+    "len": 2
+  },
+  {
+    "name": "wPartyMon2Exp",
+    "var": "wPartyMon2Exp",
+    "addr": "$D1A4",
+    "len": 3
+  },
+  {
+    "name": "wPartyMon2HPExp",
+    "var": "wPartyMon2HPExp",
+    "addr": "$D1A7",
+    "len": 2
+  },
+  {
+    "name": "wPartyMon2AttackExp",
+    "var": "wPartyMon2AttackExp",
+    "addr": "$D1A9",
+    "len": 2
+  },
+  {
+    "name": "wPartyMon2DefenseExp",
+    "var": "wPartyMon2DefenseExp",
+    "addr": "$D1AB",
+    "len": 2
+  },
+  {
+    "name": "wPartyMon2SpeedExp",
+    "var": "wPartyMon2SpeedExp",
+    "addr": "$D1AD",
+    "len": 2
+  },
+  {
+    "name": "wPartyMon2SpecialExp",
+    "var": "wPartyMon2SpecialExp",
+    "addr": "$D1AF",
+    "len": 2
+  },
+  {
+    "name": "wPartyMon2DVs",
+    "var": "wPartyMon2DVs",
+    "addr": "$D1B1",
+    "len": 2
+  },
+  {
+    "name": "wPartyMon2PP",
+    "var": "wPartyMon2PP",
+    "addr": "$D1B3",
+    "len": 4
+  },
+  {
+    "name": "wPartyMon2Level",
+    "var": "wPartyMon2Level",
+    "addr": "$D1B7",
+    "len": 1
+  },
+  {
+    "name": "wPartyMon2MaxHP",
+    "var": "wPartyMon2MaxHP",
+    "addr": "$D1B8",
+    "len": 2
+  },
+  {
+    "name": "wPartyMon2Attack",
+    "var": "wPartyMon2Attack",
+    "addr": "$D1BA",
+    "len": 2
+  },
+  {
+    "name": "wPartyMon2Defense",
+    "var": "wPartyMon2Defense",
+    "addr": "$D1BC",
+    "len": 2
+  },
+  {
+    "name": "wPartyMon2Speed",
+    "var": "wPartyMon2Speed",
+    "addr": "$D1BE",
+    "len": 2
+  },
+  {
+    "name": "wPartyMon2Special",
+    "var": "wPartyMon2Special",
+    "addr": "$D1C0",
+    "len": 2
+  },
+  {
+    "name": "wPartyMon3",
+    "var": "wPartyMon3",
+    "addr": "$D1C2",
+    "len": 1
+  },
+  {
+    "name": "wPartyMon3HP",
+    "var": "wPartyMon3HP",
+    "addr": "$D1C3",
+    "len": 2
+  },
+  {
+    "name": "wPartyMon3BoxLevel",
+    "var": "wPartyMon3BoxLevel",
+    "addr": "$D1C5",
+    "len": 1
+  },
+  {
+    "name": "wPartyMon3Status",
+    "var": "wPartyMon3Status",
+    "addr": "$D1C6",
+    "len": 1
+  },
+  {
+    "name": "wPartyMon3Type",
+    "var": "wPartyMon3Type",
+    "addr": "$D1C7",
+    "len": 1
+  },
+  {
+    "name": "wPartyMon3Type2",
+    "var": "wPartyMon3Type2",
+    "addr": "$D1C8",
+    "len": 1
+  },
+  {
+    "name": "wPartyMon3CatchRate",
+    "var": "wPartyMon3CatchRate",
+    "addr": "$D1C9",
+    "len": 1
+  },
+  {
+    "name": "wPartyMon3Moves",
+    "var": "wPartyMon3Moves",
+    "addr": "$D1CA",
+    "len": 4
+  },
+  {
+    "name": "wPartyMon3OTID",
+    "var": "wPartyMon3OTID",
+    "addr": "$D1CE",
+    "len": 2
+  },
+  {
+    "name": "wPartyMon3Exp",
+    "var": "wPartyMon3Exp",
+    "addr": "$D1D0",
+    "len": 3
+  },
+  {
+    "name": "wPartyMon3HPExp",
+    "var": "wPartyMon3HPExp",
+    "addr": "$D1D3",
+    "len": 2
+  },
+  {
+    "name": "wPartyMon3AttackExp",
+    "var": "wPartyMon3AttackExp",
+    "addr": "$D1D5",
+    "len": 2
+  },
+  {
+    "name": "wPartyMon3DefenseExp",
+    "var": "wPartyMon3DefenseExp",
+    "addr": "$D1D7",
+    "len": 2
+  },
+  {
+    "name": "wPartyMon3SpeedExp",
+    "var": "wPartyMon3SpeedExp",
+    "addr": "$D1D9",
+    "len": 2
+  },
+  {
+    "name": "wPartyMon3SpecialExp",
+    "var": "wPartyMon3SpecialExp",
+    "addr": "$D1DB",
+    "len": 2
+  },
+  {
+    "name": "wPartyMon3DVs",
+    "var": "wPartyMon3DVs",
+    "addr": "$D1DD",
+    "len": 2
+  },
+  {
+    "name": "wPartyMon3PP",
+    "var": "wPartyMon3PP",
+    "addr": "$D1DF",
+    "len": 4
+  },
+  {
+    "name": "wPartyMon3Level",
+    "var": "wPartyMon3Level",
+    "addr": "$D1E3",
+    "len": 1
+  },
+  {
+    "name": "wPartyMon3MaxHP",
+    "var": "wPartyMon3MaxHP",
+    "addr": "$D1E4",
+    "len": 2
+  },
+  {
+    "name": "wPartyMon3Attack",
+    "var": "wPartyMon3Attack",
+    "addr": "$D1E6",
+    "len": 2
+  },
+  {
+    "name": "wPartyMon3Defense",
+    "var": "wPartyMon3Defense",
+    "addr": "$D1E8",
+    "len": 2
+  },
+  {
+    "name": "wPartyMon3Speed",
+    "var": "wPartyMon3Speed",
+    "addr": "$D1EA",
+    "len": 2
+  },
+  {
+    "name": "wPartyMon3Special",
+    "var": "wPartyMon3Special",
+    "addr": "$D1EC",
+    "len": 2
+  },
+  {
+    "name": "wPartyMon4",
+    "var": "wPartyMon4",
+    "addr": "$D1EE",
+    "len": 1
+  },
+  {
+    "name": "wPartyMon4HP",
+    "var": "wPartyMon4HP",
+    "addr": "$D1EF",
+    "len": 2
+  },
+  {
+    "name": "wPartyMon4BoxLevel",
+    "var": "wPartyMon4BoxLevel",
+    "addr": "$D1F1",
+    "len": 1
+  },
+  {
+    "name": "wPartyMon4Status",
+    "var": "wPartyMon4Status",
+    "addr": "$D1F2",
+    "len": 1
+  },
+  {
+    "name": "wPartyMon4Type",
+    "var": "wPartyMon4Type",
+    "addr": "$D1F3",
+    "len": 1
+  },
+  {
+    "name": "wPartyMon4Type2",
+    "var": "wPartyMon4Type2",
+    "addr": "$D1F4",
+    "len": 1
+  },
+  {
+    "name": "wPartyMon4CatchRate",
+    "var": "wPartyMon4CatchRate",
+    "addr": "$D1F5",
+    "len": 1
+  },
+  {
+    "name": "wPartyMon4Moves",
+    "var": "wPartyMon4Moves",
+    "addr": "$D1F6",
+    "len": 4
+  },
+  {
+    "name": "wPartyMon4OTID",
+    "var": "wPartyMon4OTID",
+    "addr": "$D1FA",
+    "len": 2
+  },
+  {
+    "name": "wPartyMon4Exp",
+    "var": "wPartyMon4Exp",
+    "addr": "$D1FC",
+    "len": 3
+  },
+  {
+    "name": "wPartyMon4HPExp",
+    "var": "wPartyMon4HPExp",
+    "addr": "$D1FF",
+    "len": 2
+  },
+  {
+    "name": "wPartyMon4AttackExp",
+    "var": "wPartyMon4AttackExp",
+    "addr": "$D201",
+    "len": 2
+  },
+  {
+    "name": "wPartyMon4DefenseExp",
+    "var": "wPartyMon4DefenseExp",
+    "addr": "$D203",
+    "len": 2
+  },
+  {
+    "name": "wPartyMon4SpeedExp",
+    "var": "wPartyMon4SpeedExp",
+    "addr": "$D205",
+    "len": 2
+  },
+  {
+    "name": "wPartyMon4SpecialExp",
+    "var": "wPartyMon4SpecialExp",
+    "addr": "$D207",
+    "len": 2
+  },
+  {
+    "name": "wPartyMon4DVs",
+    "var": "wPartyMon4DVs",
+    "addr": "$D209",
+    "len": 2
+  },
+  {
+    "name": "wPartyMon4PP",
+    "var": "wPartyMon4PP",
+    "addr": "$D20B",
+    "len": 4
+  },
+  {
+    "name": "wPartyMon4Level",
+    "var": "wPartyMon4Level",
+    "addr": "$D20F",
+    "len": 1
+  },
+  {
+    "name": "wPartyMon4MaxHP",
+    "var": "wPartyMon4MaxHP",
+    "addr": "$D210",
+    "len": 2
+  },
+  {
+    "name": "wPartyMon4Attack",
+    "var": "wPartyMon4Attack",
+    "addr": "$D212",
+    "len": 2
+  },
+  {
+    "name": "wPartyMon4Defense",
+    "var": "wPartyMon4Defense",
+    "addr": "$D214",
+    "len": 2
+  },
+  {
+    "name": "wPartyMon4Speed",
+    "var": "wPartyMon4Speed",
+    "addr": "$D216",
+    "len": 2
+  },
+  {
+    "name": "wPartyMon4Special",
+    "var": "wPartyMon4Special",
+    "addr": "$D218",
+    "len": 2
+  },
+  {
+    "name": "wPartyMon5",
+    "var": "wPartyMon5",
+    "addr": "$D21A",
+    "len": 1
+  },
+  {
+    "name": "wPartyMon5HP",
+    "var": "wPartyMon5HP",
+    "addr": "$D21B",
+    "len": 2
+  },
+  {
+    "name": "wPartyMon5BoxLevel",
+    "var": "wPartyMon5BoxLevel",
+    "addr": "$D21D",
+    "len": 1
+  },
+  {
+    "name": "wPartyMon5Status",
+    "var": "wPartyMon5Status",
+    "addr": "$D21E",
+    "len": 1
+  },
+  {
+    "name": "wPartyMon5Type",
+    "var": "wPartyMon5Type",
+    "addr": "$D21F",
+    "len": 1
+  },
+  {
+    "name": "wPartyMon5Type2",
+    "var": "wPartyMon5Type2",
+    "addr": "$D220",
+    "len": 1
+  },
+  {
+    "name": "wPartyMon5CatchRate",
+    "var": "wPartyMon5CatchRate",
+    "addr": "$D221",
+    "len": 1
+  },
+  {
+    "name": "wPartyMon5Moves",
+    "var": "wPartyMon5Moves",
+    "addr": "$D222",
+    "len": 4
+  },
+  {
+    "name": "wPartyMon5OTID",
+    "var": "wPartyMon5OTID",
+    "addr": "$D226",
+    "len": 2
+  },
+  {
+    "name": "wPartyMon5Exp",
+    "var": "wPartyMon5Exp",
+    "addr": "$D228",
+    "len": 3
+  },
+  {
+    "name": "wPartyMon5HPExp",
+    "var": "wPartyMon5HPExp",
+    "addr": "$D22B",
+    "len": 2
+  },
+  {
+    "name": "wPartyMon5AttackExp",
+    "var": "wPartyMon5AttackExp",
+    "addr": "$D22D",
+    "len": 2
+  },
+  {
+    "name": "wPartyMon5DefenseExp",
+    "var": "wPartyMon5DefenseExp",
+    "addr": "$D22F",
+    "len": 2
+  },
+  {
+    "name": "wPartyMon5SpeedExp",
+    "var": "wPartyMon5SpeedExp",
+    "addr": "$D231",
+    "len": 2
+  },
+  {
+    "name": "wPartyMon5SpecialExp",
+    "var": "wPartyMon5SpecialExp",
+    "addr": "$D233",
+    "len": 2
+  },
+  {
+    "name": "wPartyMon5DVs",
+    "var": "wPartyMon5DVs",
+    "addr": "$D235",
+    "len": 2
+  },
+  {
+    "name": "wPartyMon5PP",
+    "var": "wPartyMon5PP",
+    "addr": "$D237",
+    "len": 4
+  },
+  {
+    "name": "wPartyMon5Level",
+    "var": "wPartyMon5Level",
+    "addr": "$D23B",
+    "len": 1
+  },
+  {
+    "name": "wPartyMon5MaxHP",
+    "var": "wPartyMon5MaxHP",
+    "addr": "$D23C",
+    "len": 2
+  },
+  {
+    "name": "wPartyMon5Attack",
+    "var": "wPartyMon5Attack",
+    "addr": "$D23E",
+    "len": 2
+  },
+  {
+    "name": "wPartyMon5Defense",
+    "var": "wPartyMon5Defense",
+    "addr": "$D240",
+    "len": 2
+  },
+  {
+    "name": "wPartyMon5Speed",
+    "var": "wPartyMon5Speed",
+    "addr": "$D242",
+    "len": 2
+  },
+  {
+    "name": "wPartyMon5Special",
+    "var": "wPartyMon5Special",
+    "addr": "$D244",
+    "len": 2
+  },
+  {
+    "name": "wPartyMon6",
+    "var": "wPartyMon6",
+    "addr": "$D246",
+    "len": 1
+  },
+  {
+    "name": "wPartyMon6HP",
+    "var": "wPartyMon6HP",
+    "addr": "$D247",
+    "len": 2
+  },
+  {
+    "name": "wPartyMon6BoxLevel",
+    "var": "wPartyMon6BoxLevel",
+    "addr": "$D249",
+    "len": 1
+  },
+  {
+    "name": "wPartyMon6Status",
+    "var": "wPartyMon6Status",
+    "addr": "$D24A",
+    "len": 1
+  },
+  {
+    "name": "wPartyMon6Type",
+    "var": "wPartyMon6Type",
+    "addr": "$D24B",
+    "len": 1
+  },
+  {
+    "name": "wPartyMon6Type2",
+    "var": "wPartyMon6Type2",
+    "addr": "$D24C",
+    "len": 1
+  },
+  {
+    "name": "wPartyMon6CatchRate",
+    "var": "wPartyMon6CatchRate",
+    "addr": "$D24D",
+    "len": 1
+  },
+  {
+    "name": "wPartyMon6Moves",
+    "var": "wPartyMon6Moves",
+    "addr": "$D24E",
+    "len": 4
+  },
+  {
+    "name": "wPartyMon6OTID",
+    "var": "wPartyMon6OTID",
+    "addr": "$D252",
+    "len": 2
+  },
+  {
+    "name": "wPartyMon6Exp",
+    "var": "wPartyMon6Exp",
+    "addr": "$D254",
+    "len": 3
+  },
+  {
+    "name": "wPartyMon6HPExp",
+    "var": "wPartyMon6HPExp",
+    "addr": "$D257",
+    "len": 2
+  },
+  {
+    "name": "wPartyMon6AttackExp",
+    "var": "wPartyMon6AttackExp",
+    "addr": "$D259",
+    "len": 2
+  },
+  {
+    "name": "wPartyMon6DefenseExp",
+    "var": "wPartyMon6DefenseExp",
+    "addr": "$D25B",
+    "len": 2
+  },
+  {
+    "name": "wPartyMon6SpeedExp",
+    "var": "wPartyMon6SpeedExp",
+    "addr": "$D25D",
+    "len": 2
+  },
+  {
+    "name": "wPartyMon6SpecialExp",
+    "var": "wPartyMon6SpecialExp",
+    "addr": "$D25F",
+    "len": 2
+  },
+  {
+    "name": "wPartyMon6DVs",
+    "var": "wPartyMon6DVs",
+    "addr": "$D261",
+    "len": 2
+  },
+  {
+    "name": "wPartyMon6PP",
+    "var": "wPartyMon6PP",
+    "addr": "$D263",
+    "len": 4
+  },
+  {
+    "name": "wPartyMon6Level",
+    "var": "wPartyMon6Level",
+    "addr": "$D267",
+    "len": 1
+  },
+  {
+    "name": "wPartyMon6MaxHP",
+    "var": "wPartyMon6MaxHP",
+    "addr": "$D268",
+    "len": 2
+  },
+  {
+    "name": "wPartyMon6Attack",
+    "var": "wPartyMon6Attack",
+    "addr": "$D26A",
+    "len": 2
+  },
+  {
+    "name": "wPartyMon6Defense",
+    "var": "wPartyMon6Defense",
+    "addr": "$D26C",
+    "len": 2
+  },
+  {
+    "name": "wPartyMon6Speed",
+    "var": "wPartyMon6Speed",
+    "addr": "$D26E",
+    "len": 2
+  },
+  {
+    "name": "wPartyMon6Special",
+    "var": "wPartyMon6Special",
+    "addr": "$D270",
+    "len": 2
+  },
+  {
+    "name": "wPartyMon1OT",
+    "var": "wPartyMon1OT",
+    "addr": "$D272",
+    "len": 11
+  },
+  {
+    "name": "wPartyMon2OT",
+    "var": "wPartyMon2OT",
+    "addr": "$D27D",
+    "len": 11
+  },
+  {
+    "name": "wPartyMon3OT",
+    "var": "wPartyMon3OT",
+    "addr": "$D288",
+    "len": 11
+  },
+  {
+    "name": "wPartyMon4OT",
+    "var": "wPartyMon4OT",
+    "addr": "$D293",
+    "len": 11
+  },
+  {
+    "name": "wPartyMon5OT",
+    "var": "wPartyMon5OT",
+    "addr": "$D29E",
+    "len": 11
+  },
+  {
+    "name": "wPartyMon6OT",
+    "var": "wPartyMon6OT",
+    "addr": "$D2A9",
+    "len": 11
+  },
+  {
+    "name": "wPartyMon1Nick",
+    "var": "wPartyMon1Nick",
+    "addr": "$D2B4",
+    "len": 11
+  },
+  {
+    "name": "wPartyMon2Nick",
+    "var": "wPartyMon2Nick",
+    "addr": "$D2BF",
+    "len": 11
+  },
+  {
+    "name": "wPartyMon3Nick",
+    "var": "wPartyMon3Nick",
+    "addr": "$D2CA",
+    "len": 11
+  },
+  {
+    "name": "wPartyMon4Nick",
+    "var": "wPartyMon4Nick",
+    "addr": "$D2D5",
+    "len": 11
+  },
+  {
+    "name": "wPartyMon5Nick",
+    "var": "wPartyMon5Nick",
+    "addr": "$D2E0",
+    "len": 11
+  },
+  {
+    "name": "wPartyMon6Nick",
+    "var": "wPartyMon6Nick",
+    "addr": "$D2EB",
+    "len": 11
+  },
+  {
+    "name": "wCurMapHeaderEnd",
+    "var": "wNorthConnectedMap",
+    "addr": "$D370",
+    "len": 1
+  },
+  {
+    "name": "wSouthConnectedMap",
+    "var": "wSouthConnectedMap",
+    "addr": "$D37B",
+    "len": 1
+  },
+  {
+    "name": "wWestConnectedMap",
+    "var": "wWestConnectedMap",
+    "addr": "$D386",
+    "len": 1
+  },
+  {
+    "name": "wEastConnectedMap",
+    "var": "wEastConnectedMap",
+    "addr": "$D391",
+    "len": 1
+  },
+  {
+    "name": "wPikachuFollowCommandBufferSize",
+    "var": "wPikachuFollowCommandBufferSize",
+    "addr": "$D436",
+    "len": 1
+  },
+  {
+    "name": "wTilesetTalkingOverTiles",
+    "var": "wTilesetTalkingOverTiles",
+    "addr": "$D531",
+    "len": 3
+  },
+  {
+    "name": "wUnusedPlayerDataByte",
+    "var": "wUnusedPlayerDataByte",
+    "addr": "$D71A",
+    "len": 1
+  }
+]

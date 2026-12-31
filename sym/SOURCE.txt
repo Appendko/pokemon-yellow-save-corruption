@@ -1,0 +1,3 @@
+pokeyellow commit: b452f2ab07185075140061c5084ab866d5e4a794
+rgbds: rgbasm v1.0.4
+built sha1: cc7d03262ebfaf2f06772c1a480c7d9d5f4a38e1

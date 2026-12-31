@@ -1,0 +1,16 @@
+# game data: never commit
+rom/
+*.gb
+*.gbc
+*.sav
+*.sram
+*.state
+*.bin
+sym/*.sym
+!tests/fixtures/*.sym
+
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+results/**/tmp/

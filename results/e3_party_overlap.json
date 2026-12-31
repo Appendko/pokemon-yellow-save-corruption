@@ -1,0 +1,282 @@
+{
+  "from_state": "state_5c",
+  "slots": [
+    {
+      "slot_1based": 7,
+      "index": 6,
+      "species": {
+        "range": "$D169-$D169",
+        "start": "wPartySpecies+0x06",
+        "end": "wPartySpecies+0x06",
+        "start_var": "wPartySpecies+0x06",
+        "end_var": "wPartySpecies+0x06",
+        "vars": [
+          "wPartySpecies"
+        ],
+        "bytes_state_5c": "ff",
+        "text_state_5c": "9"
+      },
+      "struct": {
+        "range": "$D272-$D29D",
+        "start": "wPartyMon1OT",
+        "end": "wPartyMon4OT+0x0A",
+        "start_var": "wPartyMon1OT",
+        "end_var": "wPartyMon4OT+0x0A",
+        "vars": [
+          "wPartyMon1OT",
+          "wPartyMon2OT",
+          "wPartyMon3OT",
+          "wPartyMon4OT"
+        ],
+        "bytes_state_5c": "ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff",
+        "text_state_5c": "99999999999999999999999999999999999999999999"
+      },
+      "ot": {
+        "range": "$D2B4-$D2BE",
+        "start": "wPartyMon1Nick",
+        "end": "wPartyMon1Nick+0x0A",
+        "start_var": "wPartyMon1Nick",
+        "end_var": "wPartyMon1Nick+0x0A",
+        "vars": [
+          "wPartyMon1Nick"
+        ],
+        "bytes_state_5c": "ff ff ff ff ff ff ff ff ff ff ff",
+        "text_state_5c": "99999999999"
+      },
+      "nick": {
+        "range": "$D2F6-$D300",
+        "start": "wMainDataStart",
+        "end": "wMainDataStart+0x0A",
+        "start_var": "wPokedexOwned",
+        "end_var": "wPokedexOwned+0x0A",
+        "vars": [
+          "wPokedexOwned"
+        ],
+        "bytes_state_5c": "00 00 00 00 00 00 00 00 00 00 00",
+        "text_state_5c": "<00><00><00><00><00><00><00><00><00><00><00>"
+      }
+    },
+    {
+      "slot_1based": 8,
+      "index": 7,
+      "species": {
+        "range": "$D16A-$D16A",
+        "start": "wPartyMon1",
+        "end": "wPartyMon1",
+        "start_var": "wPartyMon1",
+        "end_var": "wPartyMon1",
+        "vars": [
+          "wPartyMon1"
+        ],
+        "bytes_state_5c": "ff",
+        "text_state_5c": "9"
+      },
+      "struct": {
+        "range": "$D29E-$D2C9",
+        "start": "wPartyMon5OT",
+        "end": "wPartyMon2Nick+0x0A",
+        "start_var": "wPartyMon5OT",
+        "end_var": "wPartyMon2Nick+0x0A",
+        "vars": [
+          "wPartyMon5OT",
+          "wPartyMon6OT",
+          "wPartyMon1Nick",
+          "wPartyMon2Nick"
+        ],
+        "bytes_state_5c": "ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff",
+        "text_state_5c": "99999999999999999999999999999999999999999999"
+      },
+      "ot": {
+        "range": "$D2BF-$D2C9",
+        "start": "wPartyMon2Nick",
+        "end": "wPartyMon2Nick+0x0A",
+        "start_var": "wPartyMon2Nick",
+        "end_var": "wPartyMon2Nick+0x0A",
+        "vars": [
+          "wPartyMon2Nick"
+        ],
+        "bytes_state_5c": "ff ff ff ff ff ff ff ff ff ff ff",
+        "text_state_5c": "99999999999"
+      },
+      "nick": {
+        "range": "$D301-$D30B",
+        "start": "wMainDataStart+0x0B",
+        "end": "wPokedexOwnedEnd+0x02",
+        "start_var": "wPokedexOwned+0x0B",
+        "end_var": "wPokedexSeen+0x02",
+        "vars": [
+          "wPokedexOwned",
+          "wPokedexSeen"
+        ],
+        "bytes_state_5c": "00 00 00 00 00 00 00 00 00 00 00",
+        "text_state_5c": "<00><00><00><00><00><00><00><00><00><00><00>"
+      }
+    },
+    {
+      "slot_1based": 9,
+      "index": 8,
+      "species": {
+        "range": "$D16B-$D16B",
+        "start": "wPartyMon1HP",
+        "end": "wPartyMon1HP",
+        "start_var": "wPartyMon1HP",
+        "end_var": "wPartyMon1HP",
+        "vars": [
+          "wPartyMon1HP"
+        ],
+        "bytes_state_5c": "ff",
+        "text_state_5c": "9"
+      },
+      "struct": {
+        "range": "$D2CA-$D2F5",
+        "start": "wPartyMon3Nick",
+        "end": "wPartyMon6Nick+0x0A",
+        "start_var": "wPartyMon3Nick",
+        "end_var": "wPartyMon6Nick+0x0A",
+        "vars": [
+          "wPartyMon3Nick",
+          "wPartyMon4Nick",
+          "wPartyMon5Nick",
+          "wPartyMon6Nick"
+        ],
+        "bytes_state_5c": "ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff",
+        "text_state_5c": "99999999999999999999999999999999999999999999"
+      },
+      "ot": {
+        "range": "$D2CA-$D2D4",
+        "start": "wPartyMon3Nick",
+        "end": "wPartyMon3Nick+0x0A",
+        "start_var": "wPartyMon3Nick",
+        "end_var": "wPartyMon3Nick+0x0A",
+        "vars": [
+          "wPartyMon3Nick"
+        ],
+        "bytes_state_5c": "ff ff ff ff ff ff ff ff ff ff ff",
+        "text_state_5c": "99999999999"
+      },
+      "nick": {
+        "range": "$D30C-$D316",
+        "start": "wPokedexOwnedEnd+0x03",
+        "end": "wPokedexOwnedEnd+0x0D",
+        "start_var": "wPokedexSeen+0x03",
+        "end_var": "wPokedexSeen+0x0D",
+        "vars": [
+          "wPokedexSeen"
+        ],
+        "bytes_state_5c": "00 00 00 00 00 00 00 00 00 00 00",
+        "text_state_5c": "<00><00><00><00><00><00><00><00><00><00><00>"
+      }
+    },
+    {
+      "slot_1based": 10,
+      "index": 9,
+      "species": {
+        "range": "$D16C-$D16C",
+        "start": "wPartyMon1HP+0x01",
+        "end": "wPartyMon1HP+0x01",
+        "start_var": "wPartyMon1HP+0x01",
+        "end_var": "wPartyMon1HP+0x01",
+        "vars": [
+          "wPartyMon1HP"
+        ],
+        "bytes_state_5c": "ff",
+        "text_state_5c": "9"
+      },
+      "struct": {
+        "range": "$D2F6-$D321",
+        "start": "wMainDataStart",
+        "end": "wBagItems+0x04",
+        "start_var": "wPokedexOwned",
+        "end_var": "wBagItems+0x04",
+        "vars": [
+          "wPokedexOwned",
+          "wPokedexSeen",
+          "wNumBagItems",
+          "wBagItems"
+        ],
+        "bytes_state_5c": "00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 ff 00 00 00 00",
+        "text_state_5c": "<00><00><00><00><00><00><00><00><00><00><00><00><00><00><00><00><00><00><00><00><00><00><00><00><00><00><00><00><00><00><00><00><00><00><00><00><00><00><00>9<00><00><00><00>"
+      },
+      "ot": {
+        "range": "$D2D5-$D2DF",
+        "start": "wPartyMon4Nick",
+        "end": "wPartyMon4Nick+0x0A",
+        "start_var": "wPartyMon4Nick",
+        "end_var": "wPartyMon4Nick+0x0A",
+        "vars": [
+          "wPartyMon4Nick"
+        ],
+        "bytes_state_5c": "ff ff ff ff ff ff ff ff ff ff ff",
+        "text_state_5c": "99999999999"
+      },
+      "nick": {
+        "range": "$D317-$D321",
+        "start": "wPokedexOwnedEnd+0x0E",
+        "end": "wBagItems+0x04",
+        "start_var": "wPokedexSeen+0x0E",
+        "end_var": "wBagItems+0x04",
+        "vars": [
+          "wPokedexSeen",
+          "wNumBagItems",
+          "wBagItems"
+        ],
+        "bytes_state_5c": "00 00 00 00 00 00 ff 00 00 00 00",
+        "text_state_5c": "<00><00><00><00><00><00>9<00><00><00><00>"
+      }
+    },
+    {
+      "slot_1based": 11,
+      "index": 10,
+      "species": {
+        "range": "$D16D-$D16D",
+        "start": "wPartyMon1BoxLevel",
+        "end": "wPartyMon1BoxLevel",
+        "start_var": "wPartyMon1BoxLevel",
+        "end_var": "wPartyMon1BoxLevel",
+        "vars": [
+          "wPartyMon1BoxLevel"
+        ],
+        "bytes_state_5c": "ff",
+        "text_state_5c": "9"
+      },
+      "struct": {
+        "range": "$D322-$D34D",
+        "start": "wBagItems+0x05",
+        "end": "wRivalName+0x04",
+        "start_var": "wBagItems+0x05",
+        "end_var": "wRivalName+0x04",
+        "vars": [
+          "wBagItems",
+          "wPlayerMoney",
+          "wRivalName"
+        ],
+        "bytes_state_5c": "00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 30 00 81 8b 94 84 50",
+        "text_state_5c": "<00><00><00><00><00><00><00><00><00><00><00><00><00><00><00><00><00><00><00><00><00><00><00><00><00><00><00><00><00><00><00><00><00><00><00><00><00><30><00>BLUE"
+      },
+      "ot": {
+        "range": "$D2E0-$D2EA",
+        "start": "wPartyMon5Nick",
+        "end": "wPartyMon5Nick+0x0A",
+        "start_var": "wPartyMon5Nick",
+        "end_var": "wPartyMon5Nick+0x0A",
+        "vars": [
+          "wPartyMon5Nick"
+        ],
+        "bytes_state_5c": "ff ff ff ff ff ff ff ff ff ff ff",
+        "text_state_5c": "99999999999"
+      },
+      "nick": {
+        "range": "$D322-$D32C",
+        "start": "wBagItems+0x05",
+        "end": "wBagItems+0x0F",
+        "start_var": "wBagItems+0x05",
+        "end_var": "wBagItems+0x0F",
+        "vars": [
+          "wBagItems"
+        ],
+        "bytes_state_5c": "00 00 00 00 00 00 00 00 00 00 00",
+        "text_state_5c": "<00><00><00><00><00><00><00><00><00><00><00>"
+      }
+    }
+  ]
+}

@@ -1,0 +1,2084 @@
+{
+  "summary": [
+    {
+      "route": "6a",
+      "variant": "baseline",
+      "seen": 152,
+      "owned": 152,
+      "wPartyCount": 255,
+      "wPlayerMoney": "00 30 00",
+      "reached_stats": true,
+      "has_error_word": true,
+      "rating_threshold": 155,
+      "text_ptr": "$2A53",
+      "text_ptr_label": "00:RedisplayStartMenu_DoNotDrawStartMenu+0x6A",
+      "bytes_copied": 621,
+      "text_prompts": 0,
+      "hof_mon_pages": 0,
+      "money_row10": "     ¥3000",
+      "final_rows_12_17": [
+        "····················",
+        "·                  ·",
+        "···TM8···TM8··nROCKE",
+        "T8····8··V·8··i··z·¥",
+        "t···1·d·····1 error.",
+        "····················"
+      ]
+    },
+    {
+      "route": "6b",
+      "variant": "baseline",
+      "seen": 152,
+      "owned": 152,
+      "wPartyCount": 255,
+      "wPlayerMoney": "ff ff ff",
+      "reached_stats": true,
+      "has_error_word": true,
+      "rating_threshold": 155,
+      "text_ptr": "$2A53",
+      "text_ptr_label": "00:RedisplayStartMenu_DoNotDrawStartMenu+0x6A",
+      "bytes_copied": 621,
+      "text_prompts": 0,
+      "hof_mon_pages": 0,
+      "money_row10": "   ¥<05><05><05><05><05><05>",
+      "final_rows_12_17": [
+        "····················",
+        "·                  ·",
+        "···TM8···TM8··nROCKE",
+        "T8····8··V·8··i··z·¥",
+        "t···1·d·····1 error.",
+        "····················"
+      ]
+    },
+    {
+      "route": "6a",
+      "variant": "owned_151",
+      "seen": 152,
+      "owned": 151,
+      "wPartyCount": 255,
+      "wPlayerMoney": "00 30 00",
+      "reached_stats": true,
+      "has_error_word": false,
+      "rating_threshold": 152,
+      "text_ptr": "$424C",
+      "text_ptr_label": "11:DexRatingText_Own150To151",
+      "bytes_copied": 5,
+      "text_prompts": 1,
+      "hof_mon_pages": 0,
+      "money_row10": "     ¥3000",
+      "final_rows_12_17": [
+        "····················",
+        "·                  ·",
+        "·fully complete!   ·",
+        "·                  ·",
+        "·Congratulations!  ·",
+        "····················"
+      ]
+    },
+    {
+      "route": "6a",
+      "variant": "seen_151_only",
+      "seen": 151,
+      "owned": 152,
+      "wPartyCount": 255,
+      "wPlayerMoney": "00 30 00",
+      "reached_stats": true,
+      "has_error_word": true,
+      "rating_threshold": 155,
+      "text_ptr": "$2A53",
+      "text_ptr_label": "00:RedisplayStartMenu_DoNotDrawStartMenu+0x6A",
+      "bytes_copied": 621,
+      "text_prompts": 0,
+      "hof_mon_pages": 0,
+      "money_row10": "     ¥3000",
+      "final_rows_12_17": [
+        "····················",
+        "·                  ·",
+        "···TM8···TM8··nROCKE",
+        "T8····8··V·8··i··z·¥",
+        "t···1·d·····1 error.",
+        "····················"
+      ]
+    },
+    {
+      "route": "6a",
+      "variant": "party_valid",
+      "seen": 152,
+      "owned": 152,
+      "wPartyCount": 0,
+      "wPlayerMoney": "00 30 00",
+      "reached_stats": true,
+      "has_error_word": true,
+      "rating_threshold": 155,
+      "text_ptr": "$2A53",
+      "text_ptr_label": "00:RedisplayStartMenu_DoNotDrawStartMenu+0x6A",
+      "bytes_copied": 621,
+      "text_prompts": 0,
+      "hof_mon_pages": 0,
+      "money_row10": "     ¥3000",
+      "final_rows_12_17": [
+        "····················",
+        "·                  ·",
+        "···TM8···TM8··nROCKE",
+        "T8····8··V·8··i··z·¥",
+        "t···1·d·····1 error.",
+        "····················"
+      ]
+    },
+    {
+      "route": "6a",
+      "variant": "party_one_mon",
+      "seen": 152,
+      "owned": 152,
+      "wPartyCount": 1,
+      "wPlayerMoney": "00 30 00",
+      "reached_stats": true,
+      "has_error_word": true,
+      "rating_threshold": 155,
+      "text_ptr": "$2A53",
+      "text_ptr_label": "00:RedisplayStartMenu_DoNotDrawStartMenu+0x6A",
+      "bytes_copied": 621,
+      "text_prompts": 0,
+      "hof_mon_pages": 1,
+      "money_row10": "     ¥3000",
+      "final_rows_12_17": [
+        "····················",
+        "·                  ·",
+        "···TM8···TM8··nROCKE",
+        "T8····8··V·8··i··z·¥",
+        "t···1·d·····40 error",
+        ".···················"
+      ]
+    },
+    {
+      "route": "6a",
+      "variant": "dex_normal",
+      "seen": 0,
+      "owned": 0,
+      "wPartyCount": 255,
+      "wPlayerMoney": "00 30 00",
+      "reached_stats": true,
+      "has_error_word": false,
+      "rating_threshold": 10,
+      "text_ptr": "$4201",
+      "text_ptr_label": "11:DexRatingText_Own0To9",
+      "bytes_copied": 5,
+      "text_prompts": 2,
+      "hof_mon_pages": 0,
+      "money_row10": "     ¥3000",
+      "final_rows_12_17": [
+        "····················",
+        "·                  ·",
+        "·Look for POKéMON  ·",
+        "·                  ·",
+        "·in grassy areas!  ·",
+        "····················"
+      ]
+    },
+    {
+      "route": "6a",
+      "variant": "money_valid",
+      "seen": 152,
+      "owned": 152,
+      "wPartyCount": 255,
+      "wPlayerMoney": "00 30 00",
+      "reached_stats": true,
+      "has_error_word": true,
+      "rating_threshold": 155,
+      "text_ptr": "$2A53",
+      "text_ptr_label": "00:RedisplayStartMenu_DoNotDrawStartMenu+0x6A",
+      "bytes_copied": 621,
+      "text_prompts": 0,
+      "hof_mon_pages": 0,
+      "money_row10": "     ¥3000",
+      "final_rows_12_17": [
+        "····················",
+        "·                  ·",
+        "···TM8···TM8··nROCKE",
+        "T8····8··V·8··i··z·¥",
+        "t···1·d·····1 error.",
+        "····················"
+      ]
+    },
+    {
+      "route": "6a",
+      "variant": "all_fixed",
+      "seen": 0,
+      "owned": 0,
+      "wPartyCount": 0,
+      "wPlayerMoney": "00 30 00",
+      "reached_stats": true,
+      "has_error_word": false,
+      "rating_threshold": 10,
+      "text_ptr": "$4201",
+      "text_ptr_label": "11:DexRatingText_Own0To9",
+      "bytes_copied": 5,
+      "text_prompts": 2,
+      "hof_mon_pages": 0,
+      "money_row10": "     ¥3000",
+      "final_rows_12_17": [
+        "····················",
+        "·                  ·",
+        "·Look for POKéMON  ·",
+        "·                  ·",
+        "·in grassy areas!  ·",
+        "····················"
+      ]
+    },
+    {
+      "route": "6b",
+      "variant": "owned_151",
+      "seen": 152,
+      "owned": 151,
+      "wPartyCount": 255,
+      "wPlayerMoney": "ff ff ff",
+      "reached_stats": true,
+      "has_error_word": false,
+      "rating_threshold": 152,
+      "text_ptr": "$424C",
+      "text_ptr_label": "11:DexRatingText_Own150To151",
+      "bytes_copied": 5,
+      "text_prompts": 1,
+      "hof_mon_pages": 0,
+      "money_row10": "   ¥<05><05><05><05><05><05>",
+      "final_rows_12_17": [
+        "····················",
+        "·                  ·",
+        "·fully complete!   ·",
+        "·                  ·",
+        "·Congratulations!  ·",
+        "····················"
+      ]
+    },
+    {
+      "route": "6b",
+      "variant": "seen_151_only",
+      "seen": 151,
+      "owned": 152,
+      "wPartyCount": 255,
+      "wPlayerMoney": "ff ff ff",
+      "reached_stats": true,
+      "has_error_word": true,
+      "rating_threshold": 155,
+      "text_ptr": "$2A53",
+      "text_ptr_label": "00:RedisplayStartMenu_DoNotDrawStartMenu+0x6A",
+      "bytes_copied": 621,
+      "text_prompts": 0,
+      "hof_mon_pages": 0,
+      "money_row10": "   ¥<05><05><05><05><05><05>",
+      "final_rows_12_17": [
+        "····················",
+        "·                  ·",
+        "···TM8···TM8··nROCKE",
+        "T8····8··V·8··i··z·¥",
+        "t···1·d·····1 error.",
+        "····················"
+      ]
+    },
+    {
+      "route": "6b",
+      "variant": "party_valid",
+      "seen": 152,
+      "owned": 152,
+      "wPartyCount": 0,
+      "wPlayerMoney": "ff ff ff",
+      "reached_stats": true,
+      "has_error_word": true,
+      "rating_threshold": 155,
+      "text_ptr": "$2A53",
+      "text_ptr_label": "00:RedisplayStartMenu_DoNotDrawStartMenu+0x6A",
+      "bytes_copied": 621,
+      "text_prompts": 0,
+      "hof_mon_pages": 0,
+      "money_row10": "   ¥<05><05><05><05><05><05>",
+      "final_rows_12_17": [
+        "····················",
+        "·                  ·",
+        "···TM8···TM8··nROCKE",
+        "T8····8··V·8··i··z·¥",
+        "t···1·d·····1 error.",
+        "····················"
+      ]
+    },
+    {
+      "route": "6b",
+      "variant": "party_one_mon",
+      "seen": 152,
+      "owned": 152,
+      "wPartyCount": 1,
+      "wPlayerMoney": "ff ff ff",
+      "reached_stats": true,
+      "has_error_word": true,
+      "rating_threshold": 155,
+      "text_ptr": "$2A53",
+      "text_ptr_label": "00:RedisplayStartMenu_DoNotDrawStartMenu+0x6A",
+      "bytes_copied": 621,
+      "text_prompts": 0,
+      "hof_mon_pages": 1,
+      "money_row10": "   ¥<05><05><05><05><05><05>",
+      "final_rows_12_17": [
+        "····················",
+        "·                  ·",
+        "···TM8···TM8··nROCKE",
+        "T8····8··V·8··i··z·¥",
+        "t···1·d·····40 error",
+        ".···················"
+      ]
+    },
+    {
+      "route": "6b",
+      "variant": "dex_normal",
+      "seen": 0,
+      "owned": 0,
+      "wPartyCount": 255,
+      "wPlayerMoney": "ff ff ff",
+      "reached_stats": true,
+      "has_error_word": false,
+      "rating_threshold": 10,
+      "text_ptr": "$4201",
+      "text_ptr_label": "11:DexRatingText_Own0To9",
+      "bytes_copied": 5,
+      "text_prompts": 2,
+      "hof_mon_pages": 0,
+      "money_row10": "   ¥<05><05><05><05><05><05>",
+      "final_rows_12_17": [
+        "····················",
+        "·                  ·",
+        "·Look for POKéMON  ·",
+        "·                  ·",
+        "·in grassy areas!  ·",
+        "····················"
+      ]
+    },
+    {
+      "route": "6b",
+      "variant": "money_valid",
+      "seen": 152,
+      "owned": 152,
+      "wPartyCount": 255,
+      "wPlayerMoney": "00 30 00",
+      "reached_stats": true,
+      "has_error_word": true,
+      "rating_threshold": 155,
+      "text_ptr": "$2A53",
+      "text_ptr_label": "00:RedisplayStartMenu_DoNotDrawStartMenu+0x6A",
+      "bytes_copied": 621,
+      "text_prompts": 0,
+      "hof_mon_pages": 0,
+      "money_row10": "     ¥3000",
+      "final_rows_12_17": [
+        "····················",
+        "·                  ·",
+        "···TM8···TM8··nROCKE",
+        "T8····8··V·8··i··z·¥",
+        "t···1·d·····1 error.",
+        "····················"
+      ]
+    },
+    {
+      "route": "6b",
+      "variant": "all_fixed",
+      "seen": 0,
+      "owned": 0,
+      "wPartyCount": 0,
+      "wPlayerMoney": "00 30 00",
+      "reached_stats": true,
+      "has_error_word": false,
+      "rating_threshold": 10,
+      "text_ptr": "$4201",
+      "text_ptr_label": "11:DexRatingText_Own0To9",
+      "bytes_copied": 5,
+      "text_prompts": 2,
+      "hof_mon_pages": 0,
+      "money_row10": "     ¥3000",
+      "final_rows_12_17": [
+        "····················",
+        "·                  ·",
+        "·Look for POKéMON  ·",
+        "·                  ·",
+        "·in grassy areas!  ·",
+        "····················"
+      ]
+    }
+  ],
+  "runs": [
+    {
+      "route": "6a",
+      "variant": "owned_151",
+      "state": "states/before_door_6a.state",
+      "writes": [
+        {
+          "addr": "$D2F6",
+          "var": "wPokedexOwned",
+          "before": "ff",
+          "after": "fe"
+        }
+      ],
+      "vars_before": {
+        "seen": 152,
+        "owned": 151,
+        "wPartyCount": 255,
+        "wPartySpecies[0..6]": "ff ff ff ff ff ff ff",
+        "wPlayerMoney": "00 30 00",
+        "wLastMap": "0x76"
+      },
+      "door_frames": 4,
+      "warped_to": "0x76",
+      "reached_stats": true,
+      "finished": true,
+      "has_error_word": false,
+      "hof_mon_pages": 0,
+      "text_prompts_answered": [
+        {
+          "frame": 328,
+          "rows_12_17": [
+            "····················",
+            "·                  ·",
+            "·Your POKéDEX is   ·",
+            "·                  ·",
+            "·fully complete!  ▼·",
+            "····················"
+          ]
+        }
+      ],
+      "rating": {
+        "entry": {
+          "frame": 0,
+          "regs": {
+            "A": "$0011",
+            "BC": "$0007",
+            "DE": "$3ED2",
+            "HL": "$4169",
+            "SP": "$DFDB"
+          },
+          "rom_bank": 17
+        },
+        "found": {
+          "rom_bank": 17,
+          "entry_addr": "$41FE",
+          "entry_label": "11:DexRatingsTable+0x2D",
+          "threshold": 152,
+          "hDexRatingNumMonsSeen": 152,
+          "hDexRatingNumMonsOwned": 151,
+          "text_ptr": "$424C",
+          "text_ptr_label": "11:DexRatingText_Own150To151"
+        },
+        "copy_src": {
+          "HL": "$424C",
+          "label": "11:DexRatingText_Own150To151",
+          "rom_bank": 17
+        },
+        "copy_end": {
+          "DE": "$CC61",
+          "var": "wSlotMachineSavedROMBank+0x03",
+          "bytes_copied_incl_at": 5,
+          "wDexRatingText_first16": "17 7a 56 2a 00 00 00 00 00 00 00 00 00 00 00 00"
+        }
+      },
+      "print_bcd": [
+        {
+          "frame": 0,
+          "DE": "$D346",
+          "DE_var": "wPlayerMoney",
+          "C": "0xA3",
+          "value": "00 30 00"
+        }
+      ],
+      "money_row10_tiles_c1_10": "7f 7f 7f 7f 7f f0 f9 f6 f6 f6",
+      "money_row10_decoded": "     ¥3000",
+      "screens": {
+        "owned": null,
+        "rating": null,
+        "final": {
+          "frame": 474,
+          "screenshot": "results/e4_6a_owned_151_final.png",
+          "screen": [
+            "     ···········    ",
+            "     ·         ·    ",
+            "     · YELLOW  ·    ",
+            "     ···········    ",
+            "············        ",
+            "·          ········ ",
+            "·PLAY TIME ········ ",
+            "·      0:01········ ",
+            "·          ········ ",
+            "·MONEY     ········ ",
+            "·     ¥3000········ ",
+            "··················· ",
+            "····················",
+            "·                  ·",
+            "·fully complete!   ·",
+            "·                  ·",
+            "·Congratulations!  ·",
+            "····················"
+          ],
+          "money_tiles_row10": "7f 7f 7f 7f 7f f0 f9 f6 f6 f6",
+          "hTextID": 1
+        }
+      }
+    },
+    {
+      "route": "6a",
+      "variant": "seen_151_only",
+      "state": "states/before_door_6a.state",
+      "writes": [
+        {
+          "addr": "$D309",
+          "var": "wPokedexSeen",
+          "before": "ff",
+          "after": "fe"
+        }
+      ],
+      "vars_before": {
+        "seen": 151,
+        "owned": 152,
+        "wPartyCount": 255,
+        "wPartySpecies[0..6]": "ff ff ff ff ff ff ff",
+        "wPlayerMoney": "00 30 00",
+        "wLastMap": "0x76"
+      },
+      "door_frames": 4,
+      "warped_to": "0x76",
+      "reached_stats": true,
+      "finished": true,
+      "has_error_word": true,
+      "hof_mon_pages": 0,
+      "text_prompts_answered": [],
+      "rating": {
+        "entry": {
+          "frame": 0,
+          "regs": {
+            "A": "$0011",
+            "BC": "$0007",
+            "DE": "$3ED2",
+            "HL": "$4169",
+            "SP": "$DFDB"
+          },
+          "rom_bank": 17
+        },
+        "found": {
+          "rom_bank": 17,
+          "entry_addr": "$4207",
+          "entry_label": "11:DexRatingText_Own10To19+0x01",
+          "threshold": 155,
+          "hDexRatingNumMonsSeen": 151,
+          "hDexRatingNumMonsOwned": 152,
+          "text_ptr": "$2A53",
+          "text_ptr_label": "00:RedisplayStartMenu_DoNotDrawStartMenu+0x6A"
+        },
+        "copy_src": {
+          "HL": "$2A53",
+          "label": "00:RedisplayStartMenu_DoNotDrawStartMenu+0x6A",
+          "rom_bank": 17
+        },
+        "copy_end": {
+          "DE": "$CEC9",
+          "var": "wSerialOtherGameboyRandomNumberListBlock+0x148",
+          "bytes_copied_incl_at": 621,
+          "wDexRatingText_first16": "3c fe 00 ca 22 5c fe 01 ca 36 5c fe 02 ca ad 5e"
+        }
+      },
+      "print_bcd": [
+        {
+          "frame": 1,
+          "DE": "$D346",
+          "DE_var": "wPlayerMoney",
+          "C": "0xA3",
+          "value": "00 30 00"
+        }
+      ],
+      "money_row10_tiles_c1_10": "7f 7f 7f 7f 7f f0 f9 f6 f6 f6",
+      "money_row10_decoded": "     ¥3000",
+      "screens": {
+        "owned": null,
+        "rating": null,
+        "final": {
+          "frame": 490,
+          "screenshot": "results/e4_6a_seen_151_only_final.png",
+          "screen": [
+            "     ···········    ",
+            "     ·         ·    ",
+            "     · YELLOW  ·    ",
+            "     ···········    ",
+            "············        ",
+            "·          ········ ",
+            "·PLAY TIME ········ ",
+            "·      0:01········ ",
+            "·          ········ ",
+            "·MONEY     ········ ",
+            "·     ¥3000········ ",
+            "··················· ",
+            "····················",
+            "·                  ·",
+            "···TM8···TM8··nROCKE",
+            "T8····8··V·8··i··z·¥",
+            "t···1·d·····1 error.",
+            "····················"
+          ],
+          "money_tiles_row10": "7f 7f 7f 7f 7f f0 f9 f6 f6 f6",
+          "hTextID": 1
+        }
+      }
+    },
+    {
+      "route": "6a",
+      "variant": "party_valid",
+      "state": "states/before_door_6a.state",
+      "writes": [
+        {
+          "addr": "$D162",
+          "var": "wPartyCount",
+          "before": "ff",
+          "after": "00"
+        },
+        {
+          "addr": "$D163",
+          "var": "wPartySpecies",
+          "before": "ff",
+          "after": "ff"
+        }
+      ],
+      "vars_before": {
+        "seen": 152,
+        "owned": 152,
+        "wPartyCount": 0,
+        "wPartySpecies[0..6]": "ff ff ff ff ff ff ff",
+        "wPlayerMoney": "00 30 00",
+        "wLastMap": "0x76"
+      },
+      "door_frames": 4,
+      "warped_to": "0x76",
+      "reached_stats": true,
+      "finished": true,
+      "has_error_word": true,
+      "hof_mon_pages": 0,
+      "text_prompts_answered": [],
+      "rating": {
+        "entry": {
+          "frame": 0,
+          "regs": {
+            "A": "$0011",
+            "BC": "$0007",
+            "DE": "$3ED2",
+            "HL": "$4169",
+            "SP": "$DFDB"
+          },
+          "rom_bank": 17
+        },
+        "found": {
+          "rom_bank": 17,
+          "entry_addr": "$4207",
+          "entry_label": "11:DexRatingText_Own10To19+0x01",
+          "threshold": 155,
+          "hDexRatingNumMonsSeen": 152,
+          "hDexRatingNumMonsOwned": 152,
+          "text_ptr": "$2A53",
+          "text_ptr_label": "00:RedisplayStartMenu_DoNotDrawStartMenu+0x6A"
+        },
+        "copy_src": {
+          "HL": "$2A53",
+          "label": "00:RedisplayStartMenu_DoNotDrawStartMenu+0x6A",
+          "rom_bank": 17
+        },
+        "copy_end": {
+          "DE": "$CEC9",
+          "var": "wSerialOtherGameboyRandomNumberListBlock+0x148",
+          "bytes_copied_incl_at": 621,
+          "wDexRatingText_first16": "3c fe 00 ca 22 5c fe 01 ca 36 5c fe 02 ca ad 5e"
+        }
+      },
+      "print_bcd": [
+        {
+          "frame": 1,
+          "DE": "$D346",
+          "DE_var": "wPlayerMoney",
+          "C": "0xA3",
+          "value": "00 30 00"
+        }
+      ],
+      "money_row10_tiles_c1_10": "7f 7f 7f 7f 7f f0 f9 f6 f6 f6",
+      "money_row10_decoded": "     ¥3000",
+      "screens": {
+        "owned": null,
+        "rating": null,
+        "final": {
+          "frame": 490,
+          "screenshot": "results/e4_6a_party_valid_final.png",
+          "screen": [
+            "     ···········    ",
+            "     ·         ·    ",
+            "     · YELLOW  ·    ",
+            "     ···········    ",
+            "············        ",
+            "·          ········ ",
+            "·PLAY TIME ········ ",
+            "·      0:01········ ",
+            "·          ········ ",
+            "·MONEY     ········ ",
+            "·     ¥3000········ ",
+            "··················· ",
+            "····················",
+            "·                  ·",
+            "···TM8···TM8··nROCKE",
+            "T8····8··V·8··i··z·¥",
+            "t···1·d·····1 error.",
+            "····················"
+          ],
+          "money_tiles_row10": "7f 7f 7f 7f 7f f0 f9 f6 f6 f6",
+          "hTextID": 1
+        }
+      }
+    },
+    {
+      "route": "6a",
+      "variant": "party_one_mon",
+      "state": "states/before_door_6a.state",
+      "writes": [
+        {
+          "addr": "$D162",
+          "var": "wPartyCount",
+          "before": "ff",
+          "after": "01"
+        },
+        {
+          "addr": "$D163",
+          "var": "wPartySpecies",
+          "before": "ff ff",
+          "after": "54 ff"
+        },
+        {
+          "addr": "$D16A",
+          "var": "wPartyMon1",
+          "before": "ff",
+          "after": "54"
+        },
+        {
+          "addr": "$D18B",
+          "var": "wPartyMon1Level",
+          "before": "ff",
+          "after": "05"
+        },
+        {
+          "addr": "$D2B4",
+          "var": "wPartyMon1Nick",
+          "before": "ff ff ff ff ff ff ff ff",
+          "after": "8f 88 8a 80 82 87 94 50"
+        }
+      ],
+      "vars_before": {
+        "seen": 152,
+        "owned": 152,
+        "wPartyCount": 1,
+        "wPartySpecies[0..6]": "54 ff ff ff ff ff ff",
+        "wPlayerMoney": "00 30 00",
+        "wLastMap": "0x76"
+      },
+      "door_frames": 4,
+      "warped_to": "0x76",
+      "reached_stats": true,
+      "finished": true,
+      "has_error_word": true,
+      "hof_mon_pages": 1,
+      "text_prompts_answered": [],
+      "rating": {
+        "entry": {
+          "frame": 0,
+          "regs": {
+            "A": "$0011",
+            "BC": "$0007",
+            "DE": "$3ED2",
+            "HL": "$4169",
+            "SP": "$DFDB"
+          },
+          "rom_bank": 17
+        },
+        "found": {
+          "rom_bank": 17,
+          "entry_addr": "$4207",
+          "entry_label": "11:DexRatingText_Own10To19+0x01",
+          "threshold": 155,
+          "hDexRatingNumMonsSeen": 152,
+          "hDexRatingNumMonsOwned": 152,
+          "text_ptr": "$2A53",
+          "text_ptr_label": "00:RedisplayStartMenu_DoNotDrawStartMenu+0x6A"
+        },
+        "copy_src": {
+          "HL": "$2A53",
+          "label": "00:RedisplayStartMenu_DoNotDrawStartMenu+0x6A",
+          "rom_bank": 17
+        },
+        "copy_end": {
+          "DE": "$CEC9",
+          "var": "wSerialOtherGameboyRandomNumberListBlock+0x148",
+          "bytes_copied_incl_at": 621,
+          "wDexRatingText_first16": "3c fe 00 ca 22 5c fe 01 ca 36 5c fe 02 ca ad 5e"
+        }
+      },
+      "print_bcd": [
+        {
+          "frame": 1,
+          "DE": "$D346",
+          "DE_var": "wPlayerMoney",
+          "C": "0xA3",
+          "value": "00 30 00"
+        }
+      ],
+      "money_row10_tiles_c1_10": "7f 7f 7f 7f 7f f0 f9 f6 f6 f6",
+      "money_row10_decoded": "     ¥3000",
+      "screens": {
+        "owned": null,
+        "rating": null,
+        "final": {
+          "frame": 490,
+          "screenshot": "results/e4_6a_party_one_mon_final.png",
+          "screen": [
+            "     ···········    ",
+            "     ·         ·    ",
+            "     · YELLOW  ·    ",
+            "     ···········    ",
+            "············        ",
+            "·          ········ ",
+            "·PLAY TIME ········ ",
+            "·      0:01········ ",
+            "·          ········ ",
+            "·MONEY     ········ ",
+            "·     ¥3000········ ",
+            "··················· ",
+            "····················",
+            "·                  ·",
+            "···TM8···TM8··nROCKE",
+            "T8····8··V·8··i··z·¥",
+            "t···1·d·····40 error",
+            ".···················"
+          ],
+          "money_tiles_row10": "7f 7f 7f 7f 7f f0 f9 f6 f6 f6",
+          "hTextID": 40
+        }
+      }
+    },
+    {
+      "route": "6a",
+      "variant": "dex_normal",
+      "state": "states/before_door_6a.state",
+      "writes": [
+        {
+          "addr": "$D2F6",
+          "var": "wPokedexOwned",
+          "before": "ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff",
+          "after": "00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00"
+        },
+        {
+          "addr": "$D309",
+          "var": "wPokedexSeen",
+          "before": "ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff",
+          "after": "00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00"
+        }
+      ],
+      "vars_before": {
+        "seen": 0,
+        "owned": 0,
+        "wPartyCount": 255,
+        "wPartySpecies[0..6]": "ff ff ff ff ff ff ff",
+        "wPlayerMoney": "00 30 00",
+        "wLastMap": "0x76"
+      },
+      "door_frames": 4,
+      "warped_to": "0x76",
+      "reached_stats": true,
+      "finished": true,
+      "has_error_word": false,
+      "hof_mon_pages": 0,
+      "text_prompts_answered": [
+        {
+          "frame": 323,
+          "rows_12_17": [
+            "····················",
+            "·                  ·",
+            "·You still have    ·",
+            "·                  ·",
+            "·lots to do.      ▼·",
+            "····················"
+          ]
+        },
+        {
+          "frame": 353,
+          "rows_12_17": [
+            "····················",
+            "·                  ·",
+            "·lots to do.       ·",
+            "·                  ·",
+            "·Look for POKéMON ▼·",
+            "····················"
+          ]
+        }
+      ],
+      "rating": {
+        "entry": {
+          "frame": 0,
+          "regs": {
+            "A": "$0011",
+            "BC": "$0007",
+            "DE": "$3ED2",
+            "HL": "$4169",
+            "SP": "$DFDB"
+          },
+          "rom_bank": 17
+        },
+        "found": {
+          "rom_bank": 17,
+          "entry_addr": "$41D1",
+          "entry_label": "11:DexRatingsTable",
+          "threshold": 10,
+          "hDexRatingNumMonsSeen": 0,
+          "hDexRatingNumMonsOwned": 0,
+          "text_ptr": "$4201",
+          "text_ptr_label": "11:DexRatingText_Own0To9"
+        },
+        "copy_src": {
+          "HL": "$4201",
+          "label": "11:DexRatingText_Own0To9",
+          "rom_bank": 17
+        },
+        "copy_end": {
+          "DE": "$CC61",
+          "var": "wSlotMachineSavedROMBank+0x03",
+          "bytes_copied_incl_at": 5,
+          "wDexRatingText_first16": "17 60 53 2a 00 00 00 00 00 00 00 00 00 00 00 00"
+        }
+      },
+      "print_bcd": [
+        {
+          "frame": 0,
+          "DE": "$D346",
+          "DE_var": "wPlayerMoney",
+          "C": "0xA3",
+          "value": "00 30 00"
+        }
+      ],
+      "money_row10_tiles_c1_10": "7f 7f 7f 7f 7f f0 f9 f6 f6 f6",
+      "money_row10_decoded": "     ¥3000",
+      "screens": {
+        "owned": null,
+        "rating": null,
+        "final": {
+          "frame": 499,
+          "screenshot": "results/e4_6a_dex_normal_final.png",
+          "screen": [
+            "     ···········    ",
+            "     ·         ·    ",
+            "     · YELLOW  ·    ",
+            "     ···········    ",
+            "············        ",
+            "·          ········ ",
+            "·PLAY TIME ········ ",
+            "·      0:01········ ",
+            "·          ········ ",
+            "·MONEY     ········ ",
+            "·     ¥3000········ ",
+            "··················· ",
+            "····················",
+            "·                  ·",
+            "·Look for POKéMON  ·",
+            "·                  ·",
+            "·in grassy areas!  ·",
+            "····················"
+          ],
+          "money_tiles_row10": "7f 7f 7f 7f 7f f0 f9 f6 f6 f6",
+          "hTextID": 1
+        }
+      }
+    },
+    {
+      "route": "6a",
+      "variant": "money_valid",
+      "state": "states/before_door_6a.state",
+      "writes": [
+        {
+          "addr": "$D346",
+          "var": "wPlayerMoney",
+          "before": "00 30 00",
+          "after": "00 30 00"
+        }
+      ],
+      "vars_before": {
+        "seen": 152,
+        "owned": 152,
+        "wPartyCount": 255,
+        "wPartySpecies[0..6]": "ff ff ff ff ff ff ff",
+        "wPlayerMoney": "00 30 00",
+        "wLastMap": "0x76"
+      },
+      "door_frames": 4,
+      "warped_to": "0x76",
+      "reached_stats": true,
+      "finished": true,
+      "has_error_word": true,
+      "hof_mon_pages": 0,
+      "text_prompts_answered": [],
+      "rating": {
+        "entry": {
+          "frame": 0,
+          "regs": {
+            "A": "$0011",
+            "BC": "$0007",
+            "DE": "$3ED2",
+            "HL": "$4169",
+            "SP": "$DFDB"
+          },
+          "rom_bank": 17
+        },
+        "found": {
+          "rom_bank": 17,
+          "entry_addr": "$4207",
+          "entry_label": "11:DexRatingText_Own10To19+0x01",
+          "threshold": 155,
+          "hDexRatingNumMonsSeen": 152,
+          "hDexRatingNumMonsOwned": 152,
+          "text_ptr": "$2A53",
+          "text_ptr_label": "00:RedisplayStartMenu_DoNotDrawStartMenu+0x6A"
+        },
+        "copy_src": {
+          "HL": "$2A53",
+          "label": "00:RedisplayStartMenu_DoNotDrawStartMenu+0x6A",
+          "rom_bank": 17
+        },
+        "copy_end": {
+          "DE": "$CEC9",
+          "var": "wSerialOtherGameboyRandomNumberListBlock+0x148",
+          "bytes_copied_incl_at": 621,
+          "wDexRatingText_first16": "3c fe 00 ca 22 5c fe 01 ca 36 5c fe 02 ca ad 5e"
+        }
+      },
+      "print_bcd": [
+        {
+          "frame": 1,
+          "DE": "$D346",
+          "DE_var": "wPlayerMoney",
+          "C": "0xA3",
+          "value": "00 30 00"
+        }
+      ],
+      "money_row10_tiles_c1_10": "7f 7f 7f 7f 7f f0 f9 f6 f6 f6",
+      "money_row10_decoded": "     ¥3000",
+      "screens": {
+        "owned": null,
+        "rating": null,
+        "final": {
+          "frame": 490,
+          "screenshot": "results/e4_6a_money_valid_final.png",
+          "screen": [
+            "     ···········    ",
+            "     ·         ·    ",
+            "     · YELLOW  ·    ",
+            "     ···········    ",
+            "············        ",
+            "·          ········ ",
+            "·PLAY TIME ········ ",
+            "·      0:01········ ",
+            "·          ········ ",
+            "·MONEY     ········ ",
+            "·     ¥3000········ ",
+            "··················· ",
+            "····················",
+            "·                  ·",
+            "···TM8···TM8··nROCKE",
+            "T8····8··V·8··i··z·¥",
+            "t···1·d·····1 error.",
+            "····················"
+          ],
+          "money_tiles_row10": "7f 7f 7f 7f 7f f0 f9 f6 f6 f6",
+          "hTextID": 1
+        }
+      }
+    },
+    {
+      "route": "6a",
+      "variant": "all_fixed",
+      "state": "states/before_door_6a.state",
+      "writes": [
+        {
+          "addr": "$D162",
+          "var": "wPartyCount",
+          "before": "ff",
+          "after": "00"
+        },
+        {
+          "addr": "$D163",
+          "var": "wPartySpecies",
+          "before": "ff",
+          "after": "ff"
+        },
+        {
+          "addr": "$D2F6",
+          "var": "wPokedexOwned",
+          "before": "ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff",
+          "after": "00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00"
+        },
+        {
+          "addr": "$D309",
+          "var": "wPokedexSeen",
+          "before": "ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff",
+          "after": "00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00"
+        },
+        {
+          "addr": "$D346",
+          "var": "wPlayerMoney",
+          "before": "00 30 00",
+          "after": "00 30 00"
+        }
+      ],
+      "vars_before": {
+        "seen": 0,
+        "owned": 0,
+        "wPartyCount": 0,
+        "wPartySpecies[0..6]": "ff ff ff ff ff ff ff",
+        "wPlayerMoney": "00 30 00",
+        "wLastMap": "0x76"
+      },
+      "door_frames": 4,
+      "warped_to": "0x76",
+      "reached_stats": true,
+      "finished": true,
+      "has_error_word": false,
+      "hof_mon_pages": 0,
+      "text_prompts_answered": [
+        {
+          "frame": 323,
+          "rows_12_17": [
+            "····················",
+            "·                  ·",
+            "·You still have    ·",
+            "·                  ·",
+            "·lots to do.      ▼·",
+            "····················"
+          ]
+        },
+        {
+          "frame": 353,
+          "rows_12_17": [
+            "····················",
+            "·                  ·",
+            "·lots to do.       ·",
+            "·                  ·",
+            "·Look for POKéMON ▼·",
+            "····················"
+          ]
+        }
+      ],
+      "rating": {
+        "entry": {
+          "frame": 0,
+          "regs": {
+            "A": "$0011",
+            "BC": "$0007",
+            "DE": "$3ED2",
+            "HL": "$4169",
+            "SP": "$DFDB"
+          },
+          "rom_bank": 17
+        },
+        "found": {
+          "rom_bank": 17,
+          "entry_addr": "$41D1",
+          "entry_label": "11:DexRatingsTable",
+          "threshold": 10,
+          "hDexRatingNumMonsSeen": 0,
+          "hDexRatingNumMonsOwned": 0,
+          "text_ptr": "$4201",
+          "text_ptr_label": "11:DexRatingText_Own0To9"
+        },
+        "copy_src": {
+          "HL": "$4201",
+          "label": "11:DexRatingText_Own0To9",
+          "rom_bank": 17
+        },
+        "copy_end": {
+          "DE": "$CC61",
+          "var": "wSlotMachineSavedROMBank+0x03",
+          "bytes_copied_incl_at": 5,
+          "wDexRatingText_first16": "17 60 53 2a 00 00 00 00 00 00 00 00 00 00 00 00"
+        }
+      },
+      "print_bcd": [
+        {
+          "frame": 0,
+          "DE": "$D346",
+          "DE_var": "wPlayerMoney",
+          "C": "0xA3",
+          "value": "00 30 00"
+        }
+      ],
+      "money_row10_tiles_c1_10": "7f 7f 7f 7f 7f f0 f9 f6 f6 f6",
+      "money_row10_decoded": "     ¥3000",
+      "screens": {
+        "owned": null,
+        "rating": null,
+        "final": {
+          "frame": 499,
+          "screenshot": "results/e4_6a_all_fixed_final.png",
+          "screen": [
+            "     ···········    ",
+            "     ·         ·    ",
+            "     · YELLOW  ·    ",
+            "     ···········    ",
+            "············        ",
+            "·          ········ ",
+            "·PLAY TIME ········ ",
+            "·      0:01········ ",
+            "·          ········ ",
+            "·MONEY     ········ ",
+            "·     ¥3000········ ",
+            "··················· ",
+            "····················",
+            "·                  ·",
+            "·Look for POKéMON  ·",
+            "·                  ·",
+            "·in grassy areas!  ·",
+            "····················"
+          ],
+          "money_tiles_row10": "7f 7f 7f 7f 7f f0 f9 f6 f6 f6",
+          "hTextID": 1
+        }
+      }
+    },
+    {
+      "route": "6b",
+      "variant": "owned_151",
+      "state": "states/before_door_6b.state",
+      "writes": [
+        {
+          "addr": "$D2F6",
+          "var": "wPokedexOwned",
+          "before": "ff",
+          "after": "fe"
+        }
+      ],
+      "vars_before": {
+        "seen": 152,
+        "owned": 151,
+        "wPartyCount": 255,
+        "wPartySpecies[0..6]": "ff ff ff ff ff ff ff",
+        "wPlayerMoney": "ff ff ff",
+        "wLastMap": "0x76"
+      },
+      "door_frames": 4,
+      "warped_to": "0x76",
+      "reached_stats": true,
+      "finished": true,
+      "has_error_word": false,
+      "hof_mon_pages": 0,
+      "text_prompts_answered": [
+        {
+          "frame": 328,
+          "rows_12_17": [
+            "····················",
+            "·                  ·",
+            "·Your POKéDEX is   ·",
+            "·                  ·",
+            "·fully complete!  ▼·",
+            "····················"
+          ]
+        }
+      ],
+      "rating": {
+        "entry": {
+          "frame": 0,
+          "regs": {
+            "A": "$0011",
+            "BC": "$0007",
+            "DE": "$3ED2",
+            "HL": "$4169",
+            "SP": "$DFDB"
+          },
+          "rom_bank": 17
+        },
+        "found": {
+          "rom_bank": 17,
+          "entry_addr": "$41FE",
+          "entry_label": "11:DexRatingsTable+0x2D",
+          "threshold": 152,
+          "hDexRatingNumMonsSeen": 152,
+          "hDexRatingNumMonsOwned": 151,
+          "text_ptr": "$424C",
+          "text_ptr_label": "11:DexRatingText_Own150To151"
+        },
+        "copy_src": {
+          "HL": "$424C",
+          "label": "11:DexRatingText_Own150To151",
+          "rom_bank": 17
+        },
+        "copy_end": {
+          "DE": "$CC61",
+          "var": "wSlotMachineSavedROMBank+0x03",
+          "bytes_copied_incl_at": 5,
+          "wDexRatingText_first16": "17 7a 56 2a 00 00 00 00 00 00 00 00 00 00 00 00"
+        }
+      },
+      "print_bcd": [
+        {
+          "frame": 0,
+          "DE": "$D346",
+          "DE_var": "wPlayerMoney",
+          "C": "0xA3",
+          "value": "ff ff ff"
+        }
+      ],
+      "money_row10_tiles_c1_10": "7f 7f 7f f0 05 05 05 05 05 05",
+      "money_row10_decoded": "   ¥<05><05><05><05><05><05>",
+      "screens": {
+        "owned": null,
+        "rating": null,
+        "final": {
+          "frame": 474,
+          "screenshot": "results/e4_6b_owned_151_final.png",
+          "screen": [
+            "     ···········    ",
+            "     ·         ·    ",
+            "     · YELLOW  ·    ",
+            "     ···········    ",
+            "············        ",
+            "·          ········ ",
+            "·PLAY TIME ········ ",
+            "·      0:00········ ",
+            "·          ········ ",
+            "·MONEY     ········ ",
+            "·   ¥·············· ",
+            "··················· ",
+            "····················",
+            "·                  ·",
+            "·fully complete!   ·",
+            "·                  ·",
+            "·Congratulations!  ·",
+            "····················"
+          ],
+          "money_tiles_row10": "7f 7f 7f f0 05 05 05 05 05 05",
+          "hTextID": 1
+        }
+      }
+    },
+    {
+      "route": "6b",
+      "variant": "seen_151_only",
+      "state": "states/before_door_6b.state",
+      "writes": [
+        {
+          "addr": "$D309",
+          "var": "wPokedexSeen",
+          "before": "ff",
+          "after": "fe"
+        }
+      ],
+      "vars_before": {
+        "seen": 151,
+        "owned": 152,
+        "wPartyCount": 255,
+        "wPartySpecies[0..6]": "ff ff ff ff ff ff ff",
+        "wPlayerMoney": "ff ff ff",
+        "wLastMap": "0x76"
+      },
+      "door_frames": 4,
+      "warped_to": "0x76",
+      "reached_stats": true,
+      "finished": true,
+      "has_error_word": true,
+      "hof_mon_pages": 0,
+      "text_prompts_answered": [],
+      "rating": {
+        "entry": {
+          "frame": 0,
+          "regs": {
+            "A": "$0011",
+            "BC": "$0007",
+            "DE": "$3ED2",
+            "HL": "$4169",
+            "SP": "$DFDB"
+          },
+          "rom_bank": 17
+        },
+        "found": {
+          "rom_bank": 17,
+          "entry_addr": "$4207",
+          "entry_label": "11:DexRatingText_Own10To19+0x01",
+          "threshold": 155,
+          "hDexRatingNumMonsSeen": 151,
+          "hDexRatingNumMonsOwned": 152,
+          "text_ptr": "$2A53",
+          "text_ptr_label": "00:RedisplayStartMenu_DoNotDrawStartMenu+0x6A"
+        },
+        "copy_src": {
+          "HL": "$2A53",
+          "label": "00:RedisplayStartMenu_DoNotDrawStartMenu+0x6A",
+          "rom_bank": 17
+        },
+        "copy_end": {
+          "DE": "$CEC9",
+          "var": "wSerialOtherGameboyRandomNumberListBlock+0x148",
+          "bytes_copied_incl_at": 621,
+          "wDexRatingText_first16": "3c fe 00 ca 22 5c fe 01 ca 36 5c fe 02 ca ad 5e"
+        }
+      },
+      "print_bcd": [
+        {
+          "frame": 1,
+          "DE": "$D346",
+          "DE_var": "wPlayerMoney",
+          "C": "0xA3",
+          "value": "ff ff ff"
+        }
+      ],
+      "money_row10_tiles_c1_10": "7f 7f 7f f0 05 05 05 05 05 05",
+      "money_row10_decoded": "   ¥<05><05><05><05><05><05>",
+      "screens": {
+        "owned": null,
+        "rating": null,
+        "final": {
+          "frame": 490,
+          "screenshot": "results/e4_6b_seen_151_only_final.png",
+          "screen": [
+            "     ···········    ",
+            "     ·         ·    ",
+            "     · YELLOW  ·    ",
+            "     ···········    ",
+            "············        ",
+            "·          ········ ",
+            "·PLAY TIME ········ ",
+            "·      0:00········ ",
+            "·          ········ ",
+            "·MONEY     ········ ",
+            "·   ¥·············· ",
+            "··················· ",
+            "····················",
+            "·                  ·",
+            "···TM8···TM8··nROCKE",
+            "T8····8··V·8··i··z·¥",
+            "t···1·d·····1 error.",
+            "····················"
+          ],
+          "money_tiles_row10": "7f 7f 7f f0 05 05 05 05 05 05",
+          "hTextID": 1
+        }
+      }
+    },
+    {
+      "route": "6b",
+      "variant": "party_valid",
+      "state": "states/before_door_6b.state",
+      "writes": [
+        {
+          "addr": "$D162",
+          "var": "wPartyCount",
+          "before": "ff",
+          "after": "00"
+        },
+        {
+          "addr": "$D163",
+          "var": "wPartySpecies",
+          "before": "ff",
+          "after": "ff"
+        }
+      ],
+      "vars_before": {
+        "seen": 152,
+        "owned": 152,
+        "wPartyCount": 0,
+        "wPartySpecies[0..6]": "ff ff ff ff ff ff ff",
+        "wPlayerMoney": "ff ff ff",
+        "wLastMap": "0x76"
+      },
+      "door_frames": 4,
+      "warped_to": "0x76",
+      "reached_stats": true,
+      "finished": true,
+      "has_error_word": true,
+      "hof_mon_pages": 0,
+      "text_prompts_answered": [],
+      "rating": {
+        "entry": {
+          "frame": 0,
+          "regs": {
+            "A": "$0011",
+            "BC": "$0007",
+            "DE": "$3ED2",
+            "HL": "$4169",
+            "SP": "$DFDB"
+          },
+          "rom_bank": 17
+        },
+        "found": {
+          "rom_bank": 17,
+          "entry_addr": "$4207",
+          "entry_label": "11:DexRatingText_Own10To19+0x01",
+          "threshold": 155,
+          "hDexRatingNumMonsSeen": 152,
+          "hDexRatingNumMonsOwned": 152,
+          "text_ptr": "$2A53",
+          "text_ptr_label": "00:RedisplayStartMenu_DoNotDrawStartMenu+0x6A"
+        },
+        "copy_src": {
+          "HL": "$2A53",
+          "label": "00:RedisplayStartMenu_DoNotDrawStartMenu+0x6A",
+          "rom_bank": 17
+        },
+        "copy_end": {
+          "DE": "$CEC9",
+          "var": "wSerialOtherGameboyRandomNumberListBlock+0x148",
+          "bytes_copied_incl_at": 621,
+          "wDexRatingText_first16": "3c fe 00 ca 22 5c fe 01 ca 36 5c fe 02 ca ad 5e"
+        }
+      },
+      "print_bcd": [
+        {
+          "frame": 1,
+          "DE": "$D346",
+          "DE_var": "wPlayerMoney",
+          "C": "0xA3",
+          "value": "ff ff ff"
+        }
+      ],
+      "money_row10_tiles_c1_10": "7f 7f 7f f0 05 05 05 05 05 05",
+      "money_row10_decoded": "   ¥<05><05><05><05><05><05>",
+      "screens": {
+        "owned": null,
+        "rating": null,
+        "final": {
+          "frame": 490,
+          "screenshot": "results/e4_6b_party_valid_final.png",
+          "screen": [
+            "     ···········    ",
+            "     ·         ·    ",
+            "     · YELLOW  ·    ",
+            "     ···········    ",
+            "············        ",
+            "·          ········ ",
+            "·PLAY TIME ········ ",
+            "·      0:00········ ",
+            "·          ········ ",
+            "·MONEY     ········ ",
+            "·   ¥·············· ",
+            "··················· ",
+            "····················",
+            "·                  ·",
+            "···TM8···TM8··nROCKE",
+            "T8····8··V·8··i··z·¥",
+            "t···1·d·····1 error.",
+            "····················"
+          ],
+          "money_tiles_row10": "7f 7f 7f f0 05 05 05 05 05 05",
+          "hTextID": 1
+        }
+      }
+    },
+    {
+      "route": "6b",
+      "variant": "party_one_mon",
+      "state": "states/before_door_6b.state",
+      "writes": [
+        {
+          "addr": "$D162",
+          "var": "wPartyCount",
+          "before": "ff",
+          "after": "01"
+        },
+        {
+          "addr": "$D163",
+          "var": "wPartySpecies",
+          "before": "ff ff",
+          "after": "54 ff"
+        },
+        {
+          "addr": "$D16A",
+          "var": "wPartyMon1",
+          "before": "ff",
+          "after": "54"
+        },
+        {
+          "addr": "$D18B",
+          "var": "wPartyMon1Level",
+          "before": "ff",
+          "after": "05"
+        },
+        {
+          "addr": "$D2B4",
+          "var": "wPartyMon1Nick",
+          "before": "00 00 00 00 00 00 00 00",
+          "after": "8f 88 8a 80 82 87 94 50"
+        }
+      ],
+      "vars_before": {
+        "seen": 152,
+        "owned": 152,
+        "wPartyCount": 1,
+        "wPartySpecies[0..6]": "54 ff ff ff ff ff ff",
+        "wPlayerMoney": "ff ff ff",
+        "wLastMap": "0x76"
+      },
+      "door_frames": 4,
+      "warped_to": "0x76",
+      "reached_stats": true,
+      "finished": true,
+      "has_error_word": true,
+      "hof_mon_pages": 1,
+      "text_prompts_answered": [],
+      "rating": {
+        "entry": {
+          "frame": 0,
+          "regs": {
+            "A": "$0011",
+            "BC": "$0007",
+            "DE": "$3ED2",
+            "HL": "$4169",
+            "SP": "$DFDB"
+          },
+          "rom_bank": 17
+        },
+        "found": {
+          "rom_bank": 17,
+          "entry_addr": "$4207",
+          "entry_label": "11:DexRatingText_Own10To19+0x01",
+          "threshold": 155,
+          "hDexRatingNumMonsSeen": 152,
+          "hDexRatingNumMonsOwned": 152,
+          "text_ptr": "$2A53",
+          "text_ptr_label": "00:RedisplayStartMenu_DoNotDrawStartMenu+0x6A"
+        },
+        "copy_src": {
+          "HL": "$2A53",
+          "label": "00:RedisplayStartMenu_DoNotDrawStartMenu+0x6A",
+          "rom_bank": 17
+        },
+        "copy_end": {
+          "DE": "$CEC9",
+          "var": "wSerialOtherGameboyRandomNumberListBlock+0x148",
+          "bytes_copied_incl_at": 621,
+          "wDexRatingText_first16": "3c fe 00 ca 22 5c fe 01 ca 36 5c fe 02 ca ad 5e"
+        }
+      },
+      "print_bcd": [
+        {
+          "frame": 1,
+          "DE": "$D346",
+          "DE_var": "wPlayerMoney",
+          "C": "0xA3",
+          "value": "ff ff ff"
+        }
+      ],
+      "money_row10_tiles_c1_10": "7f 7f 7f f0 05 05 05 05 05 05",
+      "money_row10_decoded": "   ¥<05><05><05><05><05><05>",
+      "screens": {
+        "owned": null,
+        "rating": null,
+        "final": {
+          "frame": 490,
+          "screenshot": "results/e4_6b_party_one_mon_final.png",
+          "screen": [
+            "     ···········    ",
+            "     ·         ·    ",
+            "     · YELLOW  ·    ",
+            "     ···········    ",
+            "············        ",
+            "·          ········ ",
+            "·PLAY TIME ········ ",
+            "·      0:01········ ",
+            "·          ········ ",
+            "·MONEY     ········ ",
+            "·   ¥·············· ",
+            "··················· ",
+            "····················",
+            "·                  ·",
+            "···TM8···TM8··nROCKE",
+            "T8····8··V·8··i··z·¥",
+            "t···1·d·····40 error",
+            ".···················"
+          ],
+          "money_tiles_row10": "7f 7f 7f f0 05 05 05 05 05 05",
+          "hTextID": 40
+        }
+      }
+    },
+    {
+      "route": "6b",
+      "variant": "dex_normal",
+      "state": "states/before_door_6b.state",
+      "writes": [
+        {
+          "addr": "$D2F6",
+          "var": "wPokedexOwned",
+          "before": "ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff",
+          "after": "00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00"
+        },
+        {
+          "addr": "$D309",
+          "var": "wPokedexSeen",
+          "before": "ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff",
+          "after": "00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00"
+        }
+      ],
+      "vars_before": {
+        "seen": 0,
+        "owned": 0,
+        "wPartyCount": 255,
+        "wPartySpecies[0..6]": "ff ff ff ff ff ff ff",
+        "wPlayerMoney": "ff ff ff",
+        "wLastMap": "0x76"
+      },
+      "door_frames": 4,
+      "warped_to": "0x76",
+      "reached_stats": true,
+      "finished": true,
+      "has_error_word": false,
+      "hof_mon_pages": 0,
+      "text_prompts_answered": [
+        {
+          "frame": 323,
+          "rows_12_17": [
+            "····················",
+            "·                  ·",
+            "·You still have    ·",
+            "·                  ·",
+            "·lots to do.      ▼·",
+            "····················"
+          ]
+        },
+        {
+          "frame": 353,
+          "rows_12_17": [
+            "····················",
+            "·                  ·",
+            "·lots to do.       ·",
+            "·                  ·",
+            "·Look for POKéMON ▼·",
+            "····················"
+          ]
+        }
+      ],
+      "rating": {
+        "entry": {
+          "frame": 0,
+          "regs": {
+            "A": "$0011",
+            "BC": "$0007",
+            "DE": "$3ED2",
+            "HL": "$4169",
+            "SP": "$DFDB"
+          },
+          "rom_bank": 17
+        },
+        "found": {
+          "rom_bank": 17,
+          "entry_addr": "$41D1",
+          "entry_label": "11:DexRatingsTable",
+          "threshold": 10,
+          "hDexRatingNumMonsSeen": 0,
+          "hDexRatingNumMonsOwned": 0,
+          "text_ptr": "$4201",
+          "text_ptr_label": "11:DexRatingText_Own0To9"
+        },
+        "copy_src": {
+          "HL": "$4201",
+          "label": "11:DexRatingText_Own0To9",
+          "rom_bank": 17
+        },
+        "copy_end": {
+          "DE": "$CC61",
+          "var": "wSlotMachineSavedROMBank+0x03",
+          "bytes_copied_incl_at": 5,
+          "wDexRatingText_first16": "17 60 53 2a 00 00 00 00 00 00 00 00 00 00 00 00"
+        }
+      },
+      "print_bcd": [
+        {
+          "frame": 0,
+          "DE": "$D346",
+          "DE_var": "wPlayerMoney",
+          "C": "0xA3",
+          "value": "ff ff ff"
+        }
+      ],
+      "money_row10_tiles_c1_10": "7f 7f 7f f0 05 05 05 05 05 05",
+      "money_row10_decoded": "   ¥<05><05><05><05><05><05>",
+      "screens": {
+        "owned": null,
+        "rating": null,
+        "final": {
+          "frame": 499,
+          "screenshot": "results/e4_6b_dex_normal_final.png",
+          "screen": [
+            "     ···········    ",
+            "     ·         ·    ",
+            "     · YELLOW  ·    ",
+            "     ···········    ",
+            "············        ",
+            "·          ········ ",
+            "·PLAY TIME ········ ",
+            "·      0:00········ ",
+            "·          ········ ",
+            "·MONEY     ········ ",
+            "·   ¥·············· ",
+            "··················· ",
+            "····················",
+            "·                  ·",
+            "·Look for POKéMON  ·",
+            "·                  ·",
+            "·in grassy areas!  ·",
+            "····················"
+          ],
+          "money_tiles_row10": "7f 7f 7f f0 05 05 05 05 05 05",
+          "hTextID": 1
+        }
+      }
+    },
+    {
+      "route": "6b",
+      "variant": "money_valid",
+      "state": "states/before_door_6b.state",
+      "writes": [
+        {
+          "addr": "$D346",
+          "var": "wPlayerMoney",
+          "before": "ff ff ff",
+          "after": "00 30 00"
+        }
+      ],
+      "vars_before": {
+        "seen": 152,
+        "owned": 152,
+        "wPartyCount": 255,
+        "wPartySpecies[0..6]": "ff ff ff ff ff ff ff",
+        "wPlayerMoney": "00 30 00",
+        "wLastMap": "0x76"
+      },
+      "door_frames": 4,
+      "warped_to": "0x76",
+      "reached_stats": true,
+      "finished": true,
+      "has_error_word": true,
+      "hof_mon_pages": 0,
+      "text_prompts_answered": [],
+      "rating": {
+        "entry": {
+          "frame": 0,
+          "regs": {
+            "A": "$0011",
+            "BC": "$0007",
+            "DE": "$3ED2",
+            "HL": "$4169",
+            "SP": "$DFDB"
+          },
+          "rom_bank": 17
+        },
+        "found": {
+          "rom_bank": 17,
+          "entry_addr": "$4207",
+          "entry_label": "11:DexRatingText_Own10To19+0x01",
+          "threshold": 155,
+          "hDexRatingNumMonsSeen": 152,
+          "hDexRatingNumMonsOwned": 152,
+          "text_ptr": "$2A53",
+          "text_ptr_label": "00:RedisplayStartMenu_DoNotDrawStartMenu+0x6A"
+        },
+        "copy_src": {
+          "HL": "$2A53",
+          "label": "00:RedisplayStartMenu_DoNotDrawStartMenu+0x6A",
+          "rom_bank": 17
+        },
+        "copy_end": {
+          "DE": "$CEC9",
+          "var": "wSerialOtherGameboyRandomNumberListBlock+0x148",
+          "bytes_copied_incl_at": 621,
+          "wDexRatingText_first16": "3c fe 00 ca 22 5c fe 01 ca 36 5c fe 02 ca ad 5e"
+        }
+      },
+      "print_bcd": [
+        {
+          "frame": 1,
+          "DE": "$D346",
+          "DE_var": "wPlayerMoney",
+          "C": "0xA3",
+          "value": "00 30 00"
+        }
+      ],
+      "money_row10_tiles_c1_10": "7f 7f 7f 7f 7f f0 f9 f6 f6 f6",
+      "money_row10_decoded": "     ¥3000",
+      "screens": {
+        "owned": null,
+        "rating": null,
+        "final": {
+          "frame": 490,
+          "screenshot": "results/e4_6b_money_valid_final.png",
+          "screen": [
+            "     ···········    ",
+            "     ·         ·    ",
+            "     · YELLOW  ·    ",
+            "     ···········    ",
+            "············        ",
+            "·          ········ ",
+            "·PLAY TIME ········ ",
+            "·      0:00········ ",
+            "·          ········ ",
+            "·MONEY     ········ ",
+            "·     ¥3000········ ",
+            "··················· ",
+            "····················",
+            "·                  ·",
+            "···TM8···TM8··nROCKE",
+            "T8····8··V·8··i··z·¥",
+            "t···1·d·····1 error.",
+            "····················"
+          ],
+          "money_tiles_row10": "7f 7f 7f 7f 7f f0 f9 f6 f6 f6",
+          "hTextID": 1
+        }
+      }
+    },
+    {
+      "route": "6b",
+      "variant": "all_fixed",
+      "state": "states/before_door_6b.state",
+      "writes": [
+        {
+          "addr": "$D162",
+          "var": "wPartyCount",
+          "before": "ff",
+          "after": "00"
+        },
+        {
+          "addr": "$D163",
+          "var": "wPartySpecies",
+          "before": "ff",
+          "after": "ff"
+        },
+        {
+          "addr": "$D2F6",
+          "var": "wPokedexOwned",
+          "before": "ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff",
+          "after": "00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00"
+        },
+        {
+          "addr": "$D309",
+          "var": "wPokedexSeen",
+          "before": "ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff",
+          "after": "00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00"
+        },
+        {
+          "addr": "$D346",
+          "var": "wPlayerMoney",
+          "before": "ff ff ff",
+          "after": "00 30 00"
+        }
+      ],
+      "vars_before": {
+        "seen": 0,
+        "owned": 0,
+        "wPartyCount": 0,
+        "wPartySpecies[0..6]": "ff ff ff ff ff ff ff",
+        "wPlayerMoney": "00 30 00",
+        "wLastMap": "0x76"
+      },
+      "door_frames": 4,
+      "warped_to": "0x76",
+      "reached_stats": true,
+      "finished": true,
+      "has_error_word": false,
+      "hof_mon_pages": 0,
+      "text_prompts_answered": [
+        {
+          "frame": 323,
+          "rows_12_17": [
+            "····················",
+            "·                  ·",
+            "·You still have    ·",
+            "·                  ·",
+            "·lots to do.      ▼·",
+            "····················"
+          ]
+        },
+        {
+          "frame": 353,
+          "rows_12_17": [
+            "····················",
+            "·                  ·",
+            "·lots to do.       ·",
+            "·                  ·",
+            "·Look for POKéMON ▼·",
+            "····················"
+          ]
+        }
+      ],
+      "rating": {
+        "entry": {
+          "frame": 0,
+          "regs": {
+            "A": "$0011",
+            "BC": "$0007",
+            "DE": "$3ED2",
+            "HL": "$4169",
+            "SP": "$DFDB"
+          },
+          "rom_bank": 17
+        },
+        "found": {
+          "rom_bank": 17,
+          "entry_addr": "$41D1",
+          "entry_label": "11:DexRatingsTable",
+          "threshold": 10,
+          "hDexRatingNumMonsSeen": 0,
+          "hDexRatingNumMonsOwned": 0,
+          "text_ptr": "$4201",
+          "text_ptr_label": "11:DexRatingText_Own0To9"
+        },
+        "copy_src": {
+          "HL": "$4201",
+          "label": "11:DexRatingText_Own0To9",
+          "rom_bank": 17
+        },
+        "copy_end": {
+          "DE": "$CC61",
+          "var": "wSlotMachineSavedROMBank+0x03",
+          "bytes_copied_incl_at": 5,
+          "wDexRatingText_first16": "17 60 53 2a 00 00 00 00 00 00 00 00 00 00 00 00"
+        }
+      },
+      "print_bcd": [
+        {
+          "frame": 0,
+          "DE": "$D346",
+          "DE_var": "wPlayerMoney",
+          "C": "0xA3",
+          "value": "00 30 00"
+        }
+      ],
+      "money_row10_tiles_c1_10": "7f 7f 7f 7f 7f f0 f9 f6 f6 f6",
+      "money_row10_decoded": "     ¥3000",
+      "screens": {
+        "owned": null,
+        "rating": null,
+        "final": {
+          "frame": 499,
+          "screenshot": "results/e4_6b_all_fixed_final.png",
+          "screen": [
+            "     ···········    ",
+            "     ·         ·    ",
+            "     · YELLOW  ·    ",
+            "     ···········    ",
+            "············        ",
+            "·          ········ ",
+            "·PLAY TIME ········ ",
+            "·      0:00········ ",
+            "·          ········ ",
+            "·MONEY     ········ ",
+            "·     ¥3000········ ",
+            "··················· ",
+            "····················",
+            "·                  ·",
+            "·Look for POKéMON  ·",
+            "·                  ·",
+            "·in grassy areas!  ·",
+            "····················"
+          ],
+          "money_tiles_row10": "7f 7f 7f 7f 7f f0 f9 f6 f6 f6",
+          "hTextID": 1
+        }
+      }
+    }
+  ]
+}

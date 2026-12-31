@@ -1,0 +1,676 @@
+{
+  "model": "E5.predict_image (mem.layouts.simulate_switch + E5 CURSOR_RULE) and E6.bag_model (swap 22<->35, toss n at 35)",
+  "start": "states/state_5c.state + wRivalName = name + $50 + $00 fill",
+  "state_5c_wram_sha1": "772183f9ebd4aa5b6d9a88785f7c26af6c3b127e",
+  "one_visit": [
+    [
+      3,
+      6
+    ],
+    [
+      8,
+      9
+    ]
+  ],
+  "e6_order": {
+    "before_bag": [
+      9,
+      8
+    ],
+    "after_bag": [
+      3,
+      6
+    ]
+  },
+  "expected_diff_ranges": [
+    "$D2F6-$D30B",
+    "$CCA2-$CCC2"
+  ],
+  "critical": "E5.critical_addrs()",
+  "names": {
+    "q_sp": {
+      "name": "e6 7f",
+      "name_text": "? ",
+      "buffer": "e6 7f 50 00 00 00 00 00 00 00 00",
+      "toss_n": 9,
+      "one_visit": {
+        "after_party": {
+          "owned": 88,
+          "seen": 128,
+          "wNumBagItems": "0xFF",
+          "index22": "E6 7F",
+          "index35": "01 00",
+          "wLastMap": "0x00",
+          "wRivalName": "e6 7f 50 00 00 00 00 00 00 00 00"
+        },
+        "final": {
+          "owned": 88,
+          "seen": 128,
+          "wNumBagItems": "0xFF",
+          "index22": "01 00",
+          "index35": "E6 76",
+          "wLastMap": "0x76",
+          "wRivalName": "01 00 50 00 00 00 00 00 00 00 00"
+        },
+        "steps": [
+          {
+            "a": 3,
+            "b": 6,
+            "owned": 88,
+            "seen": 0,
+            "owned_bytes": "ff ff ff ff ff ff ff ff ff ff ff 00 00 00 00 00 00 00 00",
+            "critical_changed": [],
+            "echo_ram": false,
+            "cursor_addrs": {
+              "3": "$C42C",
+              "6": "$C4A4"
+            },
+            "cursor_in_overworld_map": false,
+            "saved_other_changed": 0,
+            "saved_other_vars": [],
+            "owned_from_rival_name": [],
+            "owned_sources": [
+              "wPartyMon4Nick",
+              "wPokedexOwned"
+            ]
+          },
+          {
+            "a": 8,
+            "b": 9,
+            "owned": 88,
+            "seen": 128,
+            "owned_bytes": "ff ff ff ff ff ff ff ff ff ff ff 00 00 00 00 00 00 00 00",
+            "critical_changed": [],
+            "echo_ram": false,
+            "cursor_addrs": {
+              "8": "$C4F4",
+              "9": "$C51C"
+            },
+            "cursor_in_overworld_map": false,
+            "saved_other_changed": 5,
+            "saved_other_vars": [
+              "wBagItems",
+              "wNumBagItems"
+            ],
+            "owned_from_rival_name": [],
+            "owned_sources": [
+              "wPartyMon3Nick",
+              "wPartyMon4Nick"
+            ]
+          }
+        ]
+      },
+      "e6_order": {
+        "after_first_party": {
+          "owned": 152,
+          "seen": 152,
+          "wNumBagItems": "0xFF",
+          "index22": "E6 7F",
+          "index35": "01 00",
+          "wLastMap": "0x00",
+          "wRivalName": "e6 7f 50 00 00 00 00 00 00 00 00"
+        },
+        "final": {
+          "owned": 64,
+          "seen": 152,
+          "wNumBagItems": "0xFF",
+          "index22": "01 00",
+          "index35": "E6 76",
+          "wLastMap": "0x76",
+          "wRivalName": "01 00 50 00 00 00 00 00 00 00 00"
+        },
+        "steps": [
+          {
+            "a": 9,
+            "b": 8,
+            "owned": 152,
+            "seen": 152,
+            "owned_bytes": "ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff",
+            "critical_changed": [],
+            "echo_ram": false,
+            "cursor_addrs": {
+              "9": "$C51C",
+              "8": "$C4F4"
+            },
+            "cursor_in_overworld_map": false,
+            "saved_other_changed": 5,
+            "saved_other_vars": [
+              "wBagItems",
+              "wNumBagItems"
+            ],
+            "owned_from_rival_name": [],
+            "owned_sources": [
+              "wPartyMon3Nick",
+              "wPartyMon4Nick"
+            ]
+          },
+          {
+            "a": 3,
+            "b": 6,
+            "owned": 64,
+            "seen": 152,
+            "owned_bytes": "00 00 00 00 00 00 00 00 00 00 00 ff ff ff ff ff ff ff ff",
+            "critical_changed": [],
+            "echo_ram": false,
+            "cursor_addrs": {
+              "3": "$C42C",
+              "6": "$C4A4"
+            },
+            "cursor_in_overworld_map": false,
+            "saved_other_changed": 0,
+            "saved_other_vars": [],
+            "owned_from_rival_name": [],
+            "owned_sources": [
+              "wPartyMon4Nick",
+              "wPokedexOwned"
+            ]
+          }
+        ]
+      },
+      "orders_differ_at": [
+        "$C51C",
+        "$CCA2-$CCBD",
+        "$CCBF-$CCC2",
+        "$D2F6-$D30B"
+      ],
+      "orders_differ_vars": [
+        "wAnimatedObject0",
+        "wNumStepsToTake",
+        "wPikaPicAnimObjectDataBufferEnd",
+        "wPokedexOwned",
+        "wPokedexSeen"
+      ],
+      "orders_differ_outside_expected": [
+        "$C51C"
+      ],
+      "orders_differ_critical": [],
+      "one_visit_changed_critical": [
+        "map state: wLastMap",
+        "map state: wXBlockCoord"
+      ]
+    },
+    "q_6sp": {
+      "name": "e6 7f 7f 7f 7f 7f 7f",
+      "name_text": "?      ",
+      "buffer": "e6 7f 7f 7f 7f 7f 7f 50 00 00 00",
+      "toss_n": 9,
+      "one_visit": {
+        "after_party": {
+          "owned": 88,
+          "seen": 128,
+          "wNumBagItems": "0xFF",
+          "index22": "E6 7F",
+          "index35": "01 00",
+          "wLastMap": "0x00",
+          "wRivalName": "e6 7f 7f 7f 7f 7f 7f 50 00 00 00"
+        },
+        "final": {
+          "owned": 88,
+          "seen": 128,
+          "wNumBagItems": "0xFF",
+          "index22": "01 00",
+          "index35": "E6 76",
+          "wLastMap": "0x76",
+          "wRivalName": "01 00 7f 7f 7f 7f 7f 50 00 00 00"
+        },
+        "steps": [
+          {
+            "a": 3,
+            "b": 6,
+            "owned": 88,
+            "seen": 0,
+            "owned_bytes": "ff ff ff ff ff ff ff ff ff ff ff 00 00 00 00 00 00 00 00",
+            "critical_changed": [],
+            "echo_ram": false,
+            "cursor_addrs": {
+              "3": "$C42C",
+              "6": "$C4A4"
+            },
+            "cursor_in_overworld_map": false,
+            "saved_other_changed": 0,
+            "saved_other_vars": [],
+            "owned_from_rival_name": [],
+            "owned_sources": [
+              "wPartyMon4Nick",
+              "wPokedexOwned"
+            ]
+          },
+          {
+            "a": 8,
+            "b": 9,
+            "owned": 88,
+            "seen": 128,
+            "owned_bytes": "ff ff ff ff ff ff ff ff ff ff ff 00 00 00 00 00 00 00 00",
+            "critical_changed": [],
+            "echo_ram": false,
+            "cursor_addrs": {
+              "8": "$C4F4",
+              "9": "$C51C"
+            },
+            "cursor_in_overworld_map": false,
+            "saved_other_changed": 5,
+            "saved_other_vars": [
+              "wBagItems",
+              "wNumBagItems"
+            ],
+            "owned_from_rival_name": [],
+            "owned_sources": [
+              "wPartyMon3Nick",
+              "wPartyMon4Nick"
+            ]
+          }
+        ]
+      },
+      "e6_order": {
+        "after_first_party": {
+          "owned": 152,
+          "seen": 152,
+          "wNumBagItems": "0xFF",
+          "index22": "E6 7F",
+          "index35": "01 00",
+          "wLastMap": "0x00",
+          "wRivalName": "e6 7f 7f 7f 7f 7f 7f 50 00 00 00"
+        },
+        "final": {
+          "owned": 64,
+          "seen": 152,
+          "wNumBagItems": "0xFF",
+          "index22": "01 00",
+          "index35": "E6 76",
+          "wLastMap": "0x76",
+          "wRivalName": "01 00 7f 7f 7f 7f 7f 50 00 00 00"
+        },
+        "steps": [
+          {
+            "a": 9,
+            "b": 8,
+            "owned": 152,
+            "seen": 152,
+            "owned_bytes": "ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff",
+            "critical_changed": [],
+            "echo_ram": false,
+            "cursor_addrs": {
+              "9": "$C51C",
+              "8": "$C4F4"
+            },
+            "cursor_in_overworld_map": false,
+            "saved_other_changed": 5,
+            "saved_other_vars": [
+              "wBagItems",
+              "wNumBagItems"
+            ],
+            "owned_from_rival_name": [],
+            "owned_sources": [
+              "wPartyMon3Nick",
+              "wPartyMon4Nick"
+            ]
+          },
+          {
+            "a": 3,
+            "b": 6,
+            "owned": 64,
+            "seen": 152,
+            "owned_bytes": "00 00 00 00 00 00 00 00 00 00 00 ff ff ff ff ff ff ff ff",
+            "critical_changed": [],
+            "echo_ram": false,
+            "cursor_addrs": {
+              "3": "$C42C",
+              "6": "$C4A4"
+            },
+            "cursor_in_overworld_map": false,
+            "saved_other_changed": 0,
+            "saved_other_vars": [],
+            "owned_from_rival_name": [],
+            "owned_sources": [
+              "wPartyMon4Nick",
+              "wPokedexOwned"
+            ]
+          }
+        ]
+      },
+      "orders_differ_at": [
+        "$C51C",
+        "$CCA2-$CCBD",
+        "$CCBF-$CCC2",
+        "$D2F6-$D30B"
+      ],
+      "orders_differ_vars": [
+        "wAnimatedObject0",
+        "wNumStepsToTake",
+        "wPikaPicAnimObjectDataBufferEnd",
+        "wPokedexOwned",
+        "wPokedexSeen"
+      ],
+      "orders_differ_outside_expected": [
+        "$C51C"
+      ],
+      "orders_differ_critical": [],
+      "one_visit_changed_critical": [
+        "map state: wLastMap",
+        "map state: wXBlockCoord"
+      ]
+    },
+    "pk_6sp": {
+      "name": "e1 7f 7f 7f 7f 7f 7f",
+      "name_text": "<PK>      ",
+      "buffer": "e1 7f 7f 7f 7f 7f 7f 50 00 00 00",
+      "toss_n": 9,
+      "one_visit": {
+        "after_party": {
+          "owned": 88,
+          "seen": 128,
+          "wNumBagItems": "0xFF",
+          "index22": "E1 7F",
+          "index35": "01 00",
+          "wLastMap": "0x00",
+          "wRivalName": "e1 7f 7f 7f 7f 7f 7f 50 00 00 00"
+        },
+        "final": {
+          "owned": 88,
+          "seen": 128,
+          "wNumBagItems": "0xFF",
+          "index22": "01 00",
+          "index35": "E1 76",
+          "wLastMap": "0x76",
+          "wRivalName": "01 00 7f 7f 7f 7f 7f 50 00 00 00"
+        },
+        "steps": [
+          {
+            "a": 3,
+            "b": 6,
+            "owned": 88,
+            "seen": 0,
+            "owned_bytes": "ff ff ff ff ff ff ff ff ff ff ff 00 00 00 00 00 00 00 00",
+            "critical_changed": [],
+            "echo_ram": false,
+            "cursor_addrs": {
+              "3": "$C42C",
+              "6": "$C4A4"
+            },
+            "cursor_in_overworld_map": false,
+            "saved_other_changed": 0,
+            "saved_other_vars": [],
+            "owned_from_rival_name": [],
+            "owned_sources": [
+              "wPartyMon4Nick",
+              "wPokedexOwned"
+            ]
+          },
+          {
+            "a": 8,
+            "b": 9,
+            "owned": 88,
+            "seen": 128,
+            "owned_bytes": "ff ff ff ff ff ff ff ff ff ff ff 00 00 00 00 00 00 00 00",
+            "critical_changed": [],
+            "echo_ram": false,
+            "cursor_addrs": {
+              "8": "$C4F4",
+              "9": "$C51C"
+            },
+            "cursor_in_overworld_map": false,
+            "saved_other_changed": 5,
+            "saved_other_vars": [
+              "wBagItems",
+              "wNumBagItems"
+            ],
+            "owned_from_rival_name": [],
+            "owned_sources": [
+              "wPartyMon3Nick",
+              "wPartyMon4Nick"
+            ]
+          }
+        ]
+      },
+      "e6_order": {
+        "after_first_party": {
+          "owned": 152,
+          "seen": 152,
+          "wNumBagItems": "0xFF",
+          "index22": "E1 7F",
+          "index35": "01 00",
+          "wLastMap": "0x00",
+          "wRivalName": "e1 7f 7f 7f 7f 7f 7f 50 00 00 00"
+        },
+        "final": {
+          "owned": 64,
+          "seen": 152,
+          "wNumBagItems": "0xFF",
+          "index22": "01 00",
+          "index35": "E1 76",
+          "wLastMap": "0x76",
+          "wRivalName": "01 00 7f 7f 7f 7f 7f 50 00 00 00"
+        },
+        "steps": [
+          {
+            "a": 9,
+            "b": 8,
+            "owned": 152,
+            "seen": 152,
+            "owned_bytes": "ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff",
+            "critical_changed": [],
+            "echo_ram": false,
+            "cursor_addrs": {
+              "9": "$C51C",
+              "8": "$C4F4"
+            },
+            "cursor_in_overworld_map": false,
+            "saved_other_changed": 5,
+            "saved_other_vars": [
+              "wBagItems",
+              "wNumBagItems"
+            ],
+            "owned_from_rival_name": [],
+            "owned_sources": [
+              "wPartyMon3Nick",
+              "wPartyMon4Nick"
+            ]
+          },
+          {
+            "a": 3,
+            "b": 6,
+            "owned": 64,
+            "seen": 152,
+            "owned_bytes": "00 00 00 00 00 00 00 00 00 00 00 ff ff ff ff ff ff ff ff",
+            "critical_changed": [],
+            "echo_ram": false,
+            "cursor_addrs": {
+              "3": "$C42C",
+              "6": "$C4A4"
+            },
+            "cursor_in_overworld_map": false,
+            "saved_other_changed": 0,
+            "saved_other_vars": [],
+            "owned_from_rival_name": [],
+            "owned_sources": [
+              "wPartyMon4Nick",
+              "wPokedexOwned"
+            ]
+          }
+        ]
+      },
+      "orders_differ_at": [
+        "$C51C",
+        "$CCA2-$CCBD",
+        "$CCBF-$CCC2",
+        "$D2F6-$D30B"
+      ],
+      "orders_differ_vars": [
+        "wAnimatedObject0",
+        "wNumStepsToTake",
+        "wPikaPicAnimObjectDataBufferEnd",
+        "wPokedexOwned",
+        "wPokedexSeen"
+      ],
+      "orders_differ_outside_expected": [
+        "$C51C"
+      ],
+      "orders_differ_critical": [],
+      "one_visit_changed_critical": [
+        "map state: wLastMap",
+        "map state: wXBlockCoord"
+      ]
+    },
+    "pk_sp": {
+      "name": "e1 7f",
+      "name_text": "<PK> ",
+      "buffer": "e1 7f 50 00 00 00 00 00 00 00 00",
+      "toss_n": 9,
+      "one_visit": {
+        "after_party": {
+          "owned": 88,
+          "seen": 128,
+          "wNumBagItems": "0xFF",
+          "index22": "E1 7F",
+          "index35": "01 00",
+          "wLastMap": "0x00",
+          "wRivalName": "e1 7f 50 00 00 00 00 00 00 00 00"
+        },
+        "final": {
+          "owned": 88,
+          "seen": 128,
+          "wNumBagItems": "0xFF",
+          "index22": "01 00",
+          "index35": "E1 76",
+          "wLastMap": "0x76",
+          "wRivalName": "01 00 50 00 00 00 00 00 00 00 00"
+        },
+        "steps": [
+          {
+            "a": 3,
+            "b": 6,
+            "owned": 88,
+            "seen": 0,
+            "owned_bytes": "ff ff ff ff ff ff ff ff ff ff ff 00 00 00 00 00 00 00 00",
+            "critical_changed": [],
+            "echo_ram": false,
+            "cursor_addrs": {
+              "3": "$C42C",
+              "6": "$C4A4"
+            },
+            "cursor_in_overworld_map": false,
+            "saved_other_changed": 0,
+            "saved_other_vars": [],
+            "owned_from_rival_name": [],
+            "owned_sources": [
+              "wPartyMon4Nick",
+              "wPokedexOwned"
+            ]
+          },
+          {
+            "a": 8,
+            "b": 9,
+            "owned": 88,
+            "seen": 128,
+            "owned_bytes": "ff ff ff ff ff ff ff ff ff ff ff 00 00 00 00 00 00 00 00",
+            "critical_changed": [],
+            "echo_ram": false,
+            "cursor_addrs": {
+              "8": "$C4F4",
+              "9": "$C51C"
+            },
+            "cursor_in_overworld_map": false,
+            "saved_other_changed": 5,
+            "saved_other_vars": [
+              "wBagItems",
+              "wNumBagItems"
+            ],
+            "owned_from_rival_name": [],
+            "owned_sources": [
+              "wPartyMon3Nick",
+              "wPartyMon4Nick"
+            ]
+          }
+        ]
+      },
+      "e6_order": {
+        "after_first_party": {
+          "owned": 152,
+          "seen": 152,
+          "wNumBagItems": "0xFF",
+          "index22": "E1 7F",
+          "index35": "01 00",
+          "wLastMap": "0x00",
+          "wRivalName": "e1 7f 50 00 00 00 00 00 00 00 00"
+        },
+        "final": {
+          "owned": 64,
+          "seen": 152,
+          "wNumBagItems": "0xFF",
+          "index22": "01 00",
+          "index35": "E1 76",
+          "wLastMap": "0x76",
+          "wRivalName": "01 00 50 00 00 00 00 00 00 00 00"
+        },
+        "steps": [
+          {
+            "a": 9,
+            "b": 8,
+            "owned": 152,
+            "seen": 152,
+            "owned_bytes": "ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff",
+            "critical_changed": [],
+            "echo_ram": false,
+            "cursor_addrs": {
+              "9": "$C51C",
+              "8": "$C4F4"
+            },
+            "cursor_in_overworld_map": false,
+            "saved_other_changed": 5,
+            "saved_other_vars": [
+              "wBagItems",
+              "wNumBagItems"
+            ],
+            "owned_from_rival_name": [],
+            "owned_sources": [
+              "wPartyMon3Nick",
+              "wPartyMon4Nick"
+            ]
+          },
+          {
+            "a": 3,
+            "b": 6,
+            "owned": 64,
+            "seen": 152,
+            "owned_bytes": "00 00 00 00 00 00 00 00 00 00 00 ff ff ff ff ff ff ff ff",
+            "critical_changed": [],
+            "echo_ram": false,
+            "cursor_addrs": {
+              "3": "$C42C",
+              "6": "$C4A4"
+            },
+            "cursor_in_overworld_map": false,
+            "saved_other_changed": 0,
+            "saved_other_vars": [],
+            "owned_from_rival_name": [],
+            "owned_sources": [
+              "wPartyMon4Nick",
+              "wPokedexOwned"
+            ]
+          }
+        ]
+      },
+      "orders_differ_at": [
+        "$C51C",
+        "$CCA2-$CCBD",
+        "$CCBF-$CCC2",
+        "$D2F6-$D30B"
+      ],
+      "orders_differ_vars": [
+        "wAnimatedObject0",
+        "wNumStepsToTake",
+        "wPikaPicAnimObjectDataBufferEnd",
+        "wPokedexOwned",
+        "wPokedexSeen"
+      ],
+      "orders_differ_outside_expected": [
+        "$C51C"
+      ],
+      "orders_differ_critical": [],
+      "one_visit_changed_critical": [
+        "map state: wLastMap",
+        "map state: wXBlockCoord"
+      ]
+    }
+  }
+}

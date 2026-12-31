@@ -1,0 +1,529 @@
+{
+ "frame0_definition": "offset 0 = first stepped frame with A held on YES",
+ "hit_offset_meaning": "entered during stepped frame k -> k+1 (visible on screen/SRAM at offset k+1)",
+ "symbols": {
+  "TwoOptionMenu_RestoreScreenTiles": "01:74ff",
+  "DelayFrames": "00:372f",
+  "SaveGameData": "1c:7b91",
+  "DisableSRAM": "1c:7eaa",
+  "PrintText": "00:3c36",
+  "PrintLetterDelay": "00:38c8"
+ },
+ "checkpoint_values": {
+  "wLetterPrintingDelayFlags": 1,
+  "wSaveFileStatus": 1,
+  "wOptions": 1
+ },
+ "at_yes": {
+  "wLetterPrintingDelayFlags": 1
+ },
+ "hits": [
+  {
+   "routine": "DelayFrames",
+   "offset": 0,
+   "C": 15
+  },
+  {
+   "routine": "DelayFrames",
+   "offset": 1,
+   "C": 14
+  },
+  {
+   "routine": "DelayFrames",
+   "offset": 2,
+   "C": 13
+  },
+  {
+   "routine": "DelayFrames",
+   "offset": 3,
+   "C": 12
+  },
+  {
+   "routine": "DelayFrames",
+   "offset": 4,
+   "C": 11
+  },
+  {
+   "routine": "DelayFrames",
+   "offset": 5,
+   "C": 10
+  },
+  {
+   "routine": "DelayFrames",
+   "offset": 6,
+   "C": 9
+  },
+  {
+   "routine": "DelayFrames",
+   "offset": 7,
+   "C": 8
+  },
+  {
+   "routine": "DelayFrames",
+   "offset": 8,
+   "C": 7
+  },
+  {
+   "routine": "DelayFrames",
+   "offset": 9,
+   "C": 6
+  },
+  {
+   "routine": "DelayFrames",
+   "offset": 10,
+   "C": 5
+  },
+  {
+   "routine": "DelayFrames",
+   "offset": 11,
+   "C": 4
+  },
+  {
+   "routine": "DelayFrames",
+   "offset": 12,
+   "C": 3
+  },
+  {
+   "routine": "DelayFrames",
+   "offset": 13,
+   "C": 2
+  },
+  {
+   "routine": "DelayFrames",
+   "offset": 14,
+   "C": 1
+  },
+  {
+   "routine": "TwoOptionMenu_RestoreScreenTiles",
+   "offset": 15
+  },
+  {
+   "routine": "DelayFrames",
+   "offset": 15,
+   "C": 10
+  },
+  {
+   "routine": "DelayFrames",
+   "offset": 16,
+   "C": 9
+  },
+  {
+   "routine": "DelayFrames",
+   "offset": 17,
+   "C": 8
+  },
+  {
+   "routine": "DelayFrames",
+   "offset": 18,
+   "C": 7
+  },
+  {
+   "routine": "DelayFrames",
+   "offset": 19,
+   "C": 6
+  },
+  {
+   "routine": "DelayFrames",
+   "offset": 20,
+   "C": 5
+  },
+  {
+   "routine": "DelayFrames",
+   "offset": 21,
+   "C": 4
+  },
+  {
+   "routine": "DelayFrames",
+   "offset": 22,
+   "C": 3
+  },
+  {
+   "routine": "DelayFrames",
+   "offset": 23,
+   "C": 2
+  },
+  {
+   "routine": "DelayFrames",
+   "offset": 24,
+   "C": 1
+  },
+  {
+   "routine": "SaveGameData",
+   "offset": 25
+  },
+  {
+   "routine": "DisableSRAM",
+   "offset": 30
+  },
+  {
+   "routine": "DisableSRAM",
+   "offset": 34
+  },
+  {
+   "routine": "DisableSRAM",
+   "offset": 37
+  },
+  {
+   "routine": "PrintText",
+   "offset": 37
+  },
+  {
+   "routine": "DelayFrames",
+   "offset": 37,
+   "C": 3
+  },
+  {
+   "routine": "DelayFrames",
+   "offset": 38,
+   "C": 2
+  },
+  {
+   "routine": "DelayFrames",
+   "offset": 39,
+   "C": 1
+  },
+  {
+   "routine": "PrintLetterDelay",
+   "offset": 40
+  },
+  {
+   "routine": "PrintLetterDelay",
+   "offset": 41
+  },
+  {
+   "routine": "PrintLetterDelay",
+   "offset": 42
+  },
+  {
+   "routine": "PrintLetterDelay",
+   "offset": 43
+  },
+  {
+   "routine": "PrintLetterDelay",
+   "offset": 44
+  },
+  {
+   "routine": "PrintLetterDelay",
+   "offset": 45
+  },
+  {
+   "routine": "PrintLetterDelay",
+   "offset": 46
+  },
+  {
+   "routine": "PrintLetterDelay",
+   "offset": 47
+  },
+  {
+   "routine": "PrintLetterDelay",
+   "offset": 48
+  },
+  {
+   "routine": "DelayFrames",
+   "offset": 49,
+   "C": 128
+  }
+ ],
+ "per_frame": [
+  {
+   "offset": 1,
+   "wLetterPrintingDelayFlags": 1,
+   "yes_no_on_screen": true,
+   "saving_on_screen": false
+  },
+  {
+   "offset": 2,
+   "wLetterPrintingDelayFlags": 1,
+   "yes_no_on_screen": true,
+   "saving_on_screen": false
+  },
+  {
+   "offset": 3,
+   "wLetterPrintingDelayFlags": 1,
+   "yes_no_on_screen": true,
+   "saving_on_screen": false
+  },
+  {
+   "offset": 4,
+   "wLetterPrintingDelayFlags": 1,
+   "yes_no_on_screen": true,
+   "saving_on_screen": false
+  },
+  {
+   "offset": 5,
+   "wLetterPrintingDelayFlags": 1,
+   "yes_no_on_screen": true,
+   "saving_on_screen": false
+  },
+  {
+   "offset": 6,
+   "wLetterPrintingDelayFlags": 1,
+   "yes_no_on_screen": true,
+   "saving_on_screen": false
+  },
+  {
+   "offset": 7,
+   "wLetterPrintingDelayFlags": 1,
+   "yes_no_on_screen": true,
+   "saving_on_screen": false
+  },
+  {
+   "offset": 8,
+   "wLetterPrintingDelayFlags": 1,
+   "yes_no_on_screen": true,
+   "saving_on_screen": false
+  },
+  {
+   "offset": 9,
+   "wLetterPrintingDelayFlags": 1,
+   "yes_no_on_screen": true,
+   "saving_on_screen": false
+  },
+  {
+   "offset": 10,
+   "wLetterPrintingDelayFlags": 1,
+   "yes_no_on_screen": true,
+   "saving_on_screen": false
+  },
+  {
+   "offset": 11,
+   "wLetterPrintingDelayFlags": 1,
+   "yes_no_on_screen": true,
+   "saving_on_screen": false
+  },
+  {
+   "offset": 12,
+   "wLetterPrintingDelayFlags": 1,
+   "yes_no_on_screen": true,
+   "saving_on_screen": false
+  },
+  {
+   "offset": 13,
+   "wLetterPrintingDelayFlags": 1,
+   "yes_no_on_screen": true,
+   "saving_on_screen": false
+  },
+  {
+   "offset": 14,
+   "wLetterPrintingDelayFlags": 1,
+   "yes_no_on_screen": true,
+   "saving_on_screen": false
+  },
+  {
+   "offset": 15,
+   "wLetterPrintingDelayFlags": 1,
+   "yes_no_on_screen": true,
+   "saving_on_screen": false
+  },
+  {
+   "offset": 16,
+   "wLetterPrintingDelayFlags": 1,
+   "yes_no_on_screen": false,
+   "saving_on_screen": false
+  },
+  {
+   "offset": 17,
+   "wLetterPrintingDelayFlags": 1,
+   "yes_no_on_screen": false,
+   "saving_on_screen": false
+  },
+  {
+   "offset": 18,
+   "wLetterPrintingDelayFlags": 1,
+   "yes_no_on_screen": false,
+   "saving_on_screen": false
+  },
+  {
+   "offset": 19,
+   "wLetterPrintingDelayFlags": 1,
+   "yes_no_on_screen": false,
+   "saving_on_screen": false
+  },
+  {
+   "offset": 20,
+   "wLetterPrintingDelayFlags": 1,
+   "yes_no_on_screen": false,
+   "saving_on_screen": false
+  },
+  {
+   "offset": 21,
+   "wLetterPrintingDelayFlags": 1,
+   "yes_no_on_screen": false,
+   "saving_on_screen": false
+  },
+  {
+   "offset": 22,
+   "wLetterPrintingDelayFlags": 1,
+   "yes_no_on_screen": false,
+   "saving_on_screen": false
+  },
+  {
+   "offset": 23,
+   "wLetterPrintingDelayFlags": 1,
+   "yes_no_on_screen": false,
+   "saving_on_screen": false
+  },
+  {
+   "offset": 24,
+   "wLetterPrintingDelayFlags": 1,
+   "yes_no_on_screen": false,
+   "saving_on_screen": false
+  },
+  {
+   "offset": 25,
+   "wLetterPrintingDelayFlags": 1,
+   "yes_no_on_screen": false,
+   "saving_on_screen": false
+  },
+  {
+   "offset": 26,
+   "wLetterPrintingDelayFlags": 1,
+   "yes_no_on_screen": false,
+   "saving_on_screen": false
+  },
+  {
+   "offset": 27,
+   "wLetterPrintingDelayFlags": 1,
+   "yes_no_on_screen": false,
+   "saving_on_screen": false
+  },
+  {
+   "offset": 28,
+   "wLetterPrintingDelayFlags": 1,
+   "yes_no_on_screen": false,
+   "saving_on_screen": false
+  },
+  {
+   "offset": 29,
+   "wLetterPrintingDelayFlags": 1,
+   "yes_no_on_screen": false,
+   "saving_on_screen": false
+  },
+  {
+   "offset": 30,
+   "wLetterPrintingDelayFlags": 1,
+   "yes_no_on_screen": false,
+   "saving_on_screen": false
+  },
+  {
+   "offset": 31,
+   "wLetterPrintingDelayFlags": 1,
+   "yes_no_on_screen": false,
+   "saving_on_screen": false
+  },
+  {
+   "offset": 32,
+   "wLetterPrintingDelayFlags": 1,
+   "yes_no_on_screen": false,
+   "saving_on_screen": false
+  },
+  {
+   "offset": 33,
+   "wLetterPrintingDelayFlags": 1,
+   "yes_no_on_screen": false,
+   "saving_on_screen": false
+  },
+  {
+   "offset": 34,
+   "wLetterPrintingDelayFlags": 1,
+   "yes_no_on_screen": false,
+   "saving_on_screen": false
+  },
+  {
+   "offset": 35,
+   "wLetterPrintingDelayFlags": 1,
+   "yes_no_on_screen": false,
+   "saving_on_screen": false
+  },
+  {
+   "offset": 36,
+   "wLetterPrintingDelayFlags": 1,
+   "yes_no_on_screen": false,
+   "saving_on_screen": false
+  },
+  {
+   "offset": 37,
+   "wLetterPrintingDelayFlags": 1,
+   "yes_no_on_screen": false,
+   "saving_on_screen": false
+  },
+  {
+   "offset": 38,
+   "wLetterPrintingDelayFlags": 1,
+   "yes_no_on_screen": false,
+   "saving_on_screen": false
+  },
+  {
+   "offset": 39,
+   "wLetterPrintingDelayFlags": 1,
+   "yes_no_on_screen": false,
+   "saving_on_screen": false
+  },
+  {
+   "offset": 40,
+   "wLetterPrintingDelayFlags": 1,
+   "yes_no_on_screen": false,
+   "saving_on_screen": false
+  },
+  {
+   "offset": 41,
+   "wLetterPrintingDelayFlags": 3,
+   "yes_no_on_screen": false,
+   "saving_on_screen": false
+  },
+  {
+   "offset": 42,
+   "wLetterPrintingDelayFlags": 3,
+   "yes_no_on_screen": false,
+   "saving_on_screen": false
+  },
+  {
+   "offset": 43,
+   "wLetterPrintingDelayFlags": 3,
+   "yes_no_on_screen": false,
+   "saving_on_screen": false
+  },
+  {
+   "offset": 44,
+   "wLetterPrintingDelayFlags": 3,
+   "yes_no_on_screen": false,
+   "saving_on_screen": false
+  },
+  {
+   "offset": 45,
+   "wLetterPrintingDelayFlags": 3,
+   "yes_no_on_screen": false,
+   "saving_on_screen": false
+  },
+  {
+   "offset": 46,
+   "wLetterPrintingDelayFlags": 3,
+   "yes_no_on_screen": false,
+   "saving_on_screen": true
+  },
+  {
+   "offset": 47,
+   "wLetterPrintingDelayFlags": 3,
+   "yes_no_on_screen": false,
+   "saving_on_screen": true
+  },
+  {
+   "offset": 48,
+   "wLetterPrintingDelayFlags": 3,
+   "yes_no_on_screen": false,
+   "saving_on_screen": true
+  },
+  {
+   "offset": 49,
+   "wLetterPrintingDelayFlags": 3,
+   "yes_no_on_screen": false,
+   "saving_on_screen": true
+  },
+  {
+   "offset": 50,
+   "wLetterPrintingDelayFlags": 1,
+   "yes_no_on_screen": false,
+   "saving_on_screen": true
+  }
+ ]
+}

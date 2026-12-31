@@ -1,0 +1,256 @@
+slot,id_addr,id_name,id_val,qty_addr,qty_name,qty_val,id_var,qty_var,id_val_after_swap_6a,item_after_swap_6a,qty_val_after_swap_6a,effective_slot,linear_id_addr,linear_id_var,linear_qty_var
+0,$D31D,wBagItems,0xFF,$D31E,wBagItems+0x01,0,wBagItems,wBagItems+0x01,0xFF,(end 0xFF),255,0,$D31D,wBagItems,wBagItems+0x01
+1,$D31F,wBagItems+0x02,0x00,$D320,wBagItems+0x03,0,wBagItems+0x02,wBagItems+0x03,0xFF,(end 0xFF),255,1,$D31F,wBagItems+0x02,wBagItems+0x03
+2,$D321,wBagItems+0x04,0x00,$D322,wBagItems+0x05,0,wBagItems+0x04,wBagItems+0x05,0xFF,(end 0xFF),0,2,$D321,wBagItems+0x04,wBagItems+0x05
+3,$D323,wBagItems+0x06,0x00,$D324,wBagItems+0x07,0,wBagItems+0x06,wBagItems+0x07,0x00,glitch,0,3,$D323,wBagItems+0x06,wBagItems+0x07
+4,$D325,wBagItems+0x08,0x00,$D326,wBagItems+0x09,0,wBagItems+0x08,wBagItems+0x09,0x00,glitch,0,4,$D325,wBagItems+0x08,wBagItems+0x09
+5,$D327,wBagItems+0x0A,0x00,$D328,wBagItems+0x0B,0,wBagItems+0x0A,wBagItems+0x0B,0x00,glitch,0,5,$D327,wBagItems+0x0A,wBagItems+0x0B
+6,$D329,wBagItems+0x0C,0x00,$D32A,wBagItems+0x0D,0,wBagItems+0x0C,wBagItems+0x0D,0x00,glitch,0,6,$D329,wBagItems+0x0C,wBagItems+0x0D
+7,$D32B,wBagItems+0x0E,0x00,$D32C,wBagItems+0x0F,0,wBagItems+0x0E,wBagItems+0x0F,0x00,glitch,0,7,$D32B,wBagItems+0x0E,wBagItems+0x0F
+8,$D32D,wBagItems+0x10,0x00,$D32E,wBagItems+0x11,0,wBagItems+0x10,wBagItems+0x11,0x00,glitch,0,8,$D32D,wBagItems+0x10,wBagItems+0x11
+9,$D32F,wBagItems+0x12,0x00,$D330,wBagItems+0x13,0,wBagItems+0x12,wBagItems+0x13,0x00,glitch,0,9,$D32F,wBagItems+0x12,wBagItems+0x13
+10,$D331,wBagItems+0x14,0x00,$D332,wBagItems+0x15,0,wBagItems+0x14,wBagItems+0x15,0x00,glitch,0,10,$D331,wBagItems+0x14,wBagItems+0x15
+11,$D333,wBagItems+0x16,0x00,$D334,wBagItems+0x17,0,wBagItems+0x16,wBagItems+0x17,0x00,glitch,0,11,$D333,wBagItems+0x16,wBagItems+0x17
+12,$D335,wBagItems+0x18,0x00,$D336,wBagItems+0x19,0,wBagItems+0x18,wBagItems+0x19,0x00,glitch,0,12,$D335,wBagItems+0x18,wBagItems+0x19
+13,$D337,wBagItems+0x1A,0x00,$D338,wBagItems+0x1B,0,wBagItems+0x1A,wBagItems+0x1B,0x00,glitch,0,13,$D337,wBagItems+0x1A,wBagItems+0x1B
+14,$D339,wBagItems+0x1C,0x00,$D33A,wBagItems+0x1D,0,wBagItems+0x1C,wBagItems+0x1D,0x00,glitch,0,14,$D339,wBagItems+0x1C,wBagItems+0x1D
+15,$D33B,wBagItems+0x1E,0x00,$D33C,wBagItems+0x1F,0,wBagItems+0x1E,wBagItems+0x1F,0x00,glitch,0,15,$D33B,wBagItems+0x1E,wBagItems+0x1F
+16,$D33D,wBagItems+0x20,0x00,$D33E,wBagItems+0x21,0,wBagItems+0x20,wBagItems+0x21,0x00,glitch,0,16,$D33D,wBagItems+0x20,wBagItems+0x21
+17,$D33F,wBagItems+0x22,0x00,$D340,wBagItems+0x23,0,wBagItems+0x22,wBagItems+0x23,0x00,glitch,0,17,$D33F,wBagItems+0x22,wBagItems+0x23
+18,$D341,wBagItems+0x24,0x00,$D342,wBagItems+0x25,0,wBagItems+0x24,wBagItems+0x25,0x00,glitch,0,18,$D341,wBagItems+0x24,wBagItems+0x25
+19,$D343,wBagItems+0x26,0x00,$D344,wBagItems+0x27,0,wBagItems+0x26,wBagItems+0x27,0x00,glitch,0,19,$D343,wBagItems+0x26,wBagItems+0x27
+20,$D345,wBagItems+0x28,0x00,$D346,wPlayerMoney,0,wBagItems+0x28,wPlayerMoney,0x00,glitch,0,20,$D345,wBagItems+0x28,wPlayerMoney
+21,$D347,wPlayerMoney+0x01,0x30,$D348,wPlayerMoney+0x02,0,wPlayerMoney+0x01,wPlayerMoney+0x02,0x30,CARD KEY,0,21,$D347,wPlayerMoney+0x01,wPlayerMoney+0x02
+22,$D349,wRivalName,0x81,$D34A,wRivalName+0x01,139,wRivalName,wRivalName+0x01,0x81,glitch,139,22,$D349,wRivalName,wRivalName+0x01
+23,$D34B,wRivalName+0x02,0x94,$D34C,wRivalName+0x03,132,wRivalName+0x02,wRivalName+0x03,0x94,glitch,132,23,$D34B,wRivalName+0x02,wRivalName+0x03
+24,$D34D,wRivalName+0x04,0x50,$D34E,wRivalName+0x05,134,wRivalName+0x04,wRivalName+0x05,0x50,ETHER,134,24,$D34D,wRivalName+0x04,wRivalName+0x05
+25,$D34F,wRivalName+0x06,0x80,$D350,wRivalName+0x07,145,wRivalName+0x06,wRivalName+0x07,0x80,glitch,145,25,$D34F,wRivalName+0x06,wRivalName+0x07
+26,$D351,wRivalName+0x08,0x98,$D352,wRivalName+0x09,80,wRivalName+0x08,wRivalName+0x09,0x98,glitch,80,26,$D351,wRivalName+0x08,wRivalName+0x09
+27,$D353,wRivalName+0x0A,0x89,$D354,wOptions,1,wRivalName+0x0A,wOptions,0x89,glitch,1,27,$D353,wRivalName+0x0A,wOptions
+28,$D355,wObtainedBadges,0x00,$D356,wUnusedObtainedBadges,0,wObtainedBadges,wUnusedObtainedBadges,0x00,glitch,0,28,$D355,wObtainedBadges,wUnusedObtainedBadges
+29,$D357,wLetterPrintingDelayFlags,0x01,$D358,wPlayerID,76,wLetterPrintingDelayFlags,wPlayerID,0x01,MASTER BALL,76,29,$D357,wLetterPrintingDelayFlags,wPlayerID
+30,$D359,wPlayerID+0x01,0xDE,$D35A,wMapMusicSoundID,186,wPlayerID+0x01,wMapMusicSoundID,0xDE,TM22,186,30,$D359,wPlayerID+0x01,wMapMusicSoundID
+31,$D35B,wMapMusicROMBank,0x02,$D35C,wMapPalOffset,0,wMapMusicROMBank,wMapPalOffset,0x02,ULTRA BALL,0,31,$D35B,wMapMusicROMBank,wMapPalOffset
+32,$D35D,wCurMap,0x25,$D35E,wCurrentTileBlockMapViewPointer,246,wCurMap,wCurrentTileBlockMapViewPointer,0x25,IRON,246,32,$D35D,wCurMap,wCurrentTileBlockMapViewPointer
+33,$D35F,wCurrentTileBlockMapViewPointer+0x01,0xC6,$D360,wYCoord,1,wCurrentTileBlockMapViewPointer+0x01,wYCoord,0xC6,HM03,1,33,$D35F,wCurrentTileBlockMapViewPointer+0x01,wYCoord
+34,$D361,wXCoord,0x07,$D362,wYBlockCoord,1,wXCoord,wYBlockCoord,0x07,?????,1,34,$D361,wXCoord,wYBlockCoord
+35,$D363,wXBlockCoord,0x01,$D364,wLastMap,0,wXBlockCoord,wLastMap,0x01,MASTER BALL,0,35,$D363,wXBlockCoord,wLastMap
+36,$D365,wUnusedLastMapWidth,0x00,$D366,wCurMapHeader,1,wUnusedLastMapWidth,wCurMapHeader,0x00,glitch,1,36,$D365,wUnusedLastMapWidth,wCurMapHeader
+37,$D367,wCurMapHeight,0x04,$D368,wCurMapWidth,4,wCurMapHeight,wCurMapWidth,0x04,POKé BALL,4,37,$D367,wCurMapHeight,wCurMapWidth
+38,$D369,wCurMapDataPtr,0x47,$D36A,wCurMapDataPtr+0x01,65,wCurMapDataPtr,wCurMapDataPtr+0x01,0x47,ITEMFINDER,65,38,$D369,wCurMapDataPtr,wCurMapDataPtr+0x01
+39,$D36B,wCurMapTextPtr,0x06,$D36C,wCurMapTextPtr+0x01,65,wCurMapTextPtr,wCurMapTextPtr+0x01,0x06,BICYCLE,65,39,$D36B,wCurMapTextPtr,wCurMapTextPtr+0x01
+40,$D36D,wCurMapScriptPtr,0x02,$D36E,wCurMapScriptPtr+0x01,65,wCurMapScriptPtr,wCurMapScriptPtr+0x01,0x02,ULTRA BALL,65,40,$D36D,wCurMapScriptPtr,wCurMapScriptPtr+0x01
+41,$D36F,wCurMapConnections,0x00,$D370,wCurMapHeaderEnd,255,wCurMapConnections,wNorthConnectedMap,0x00,glitch,255,41,$D36F,wCurMapConnections,wNorthConnectedMap
+42,$D371,wNorthConnectionStripSrc,0x00,$D372,wNorthConnectionStripSrc+0x01,0,wNorthConnectionStripSrc,wNorthConnectionStripSrc+0x01,0x00,glitch,0,42,$D371,wNorthConnectionStripSrc,wNorthConnectionStripSrc+0x01
+43,$D373,wNorthConnectionStripDest,0x00,$D374,wNorthConnectionStripDest+0x01,0,wNorthConnectionStripDest,wNorthConnectionStripDest+0x01,0x00,glitch,0,43,$D373,wNorthConnectionStripDest,wNorthConnectionStripDest+0x01
+44,$D375,wNorthConnectionStripLength,0x00,$D376,wNorthConnectedMapWidth,0,wNorthConnectionStripLength,wNorthConnectedMapWidth,0x00,glitch,0,44,$D375,wNorthConnectionStripLength,wNorthConnectedMapWidth
+45,$D377,wNorthConnectedMapYAlignment,0x00,$D378,wNorthConnectedMapXAlignment,0,wNorthConnectedMapYAlignment,wNorthConnectedMapXAlignment,0x00,glitch,0,45,$D377,wNorthConnectedMapYAlignment,wNorthConnectedMapXAlignment
+46,$D379,wNorthConnectedMapViewPointer,0x00,$D37A,wNorthConnectedMapViewPointer+0x01,0,wNorthConnectedMapViewPointer,wNorthConnectedMapViewPointer+0x01,0x00,glitch,0,46,$D379,wNorthConnectedMapViewPointer,wNorthConnectedMapViewPointer+0x01
+47,$D37B,wSouthConnectedMap,0xFF,$D37C,wSouthConnectionStripSrc,0,wSouthConnectedMap,wSouthConnectionStripSrc,0xFF,(end 0xFF),0,47,$D37B,wSouthConnectedMap,wSouthConnectionStripSrc
+48,$D37D,wSouthConnectionStripSrc+0x01,0x00,$D37E,wSouthConnectionStripDest,0,wSouthConnectionStripSrc+0x01,wSouthConnectionStripDest,0x00,glitch,0,48,$D37D,wSouthConnectionStripSrc+0x01,wSouthConnectionStripDest
+49,$D37F,wSouthConnectionStripDest+0x01,0x00,$D380,wSouthConnectionStripLength,0,wSouthConnectionStripDest+0x01,wSouthConnectionStripLength,0x00,glitch,0,49,$D37F,wSouthConnectionStripDest+0x01,wSouthConnectionStripLength
+50,$D381,wSouthConnectedMapWidth,0x00,$D382,wSouthConnectedMapYAlignment,0,wSouthConnectedMapWidth,wSouthConnectedMapYAlignment,0x00,glitch,0,50,$D381,wSouthConnectedMapWidth,wSouthConnectedMapYAlignment
+51,$D383,wSouthConnectedMapXAlignment,0x00,$D384,wSouthConnectedMapViewPointer,0,wSouthConnectedMapXAlignment,wSouthConnectedMapViewPointer,0x00,glitch,0,51,$D383,wSouthConnectedMapXAlignment,wSouthConnectedMapViewPointer
+52,$D385,wSouthConnectedMapViewPointer+0x01,0x00,$D386,wWestConnectedMap,255,wSouthConnectedMapViewPointer+0x01,wWestConnectedMap,0x00,glitch,255,52,$D385,wSouthConnectedMapViewPointer+0x01,wWestConnectedMap
+53,$D387,wWestConnectionStripSrc,0x00,$D388,wWestConnectionStripSrc+0x01,0,wWestConnectionStripSrc,wWestConnectionStripSrc+0x01,0x00,glitch,0,53,$D387,wWestConnectionStripSrc,wWestConnectionStripSrc+0x01
+54,$D389,wWestConnectionStripDest,0x00,$D38A,wWestConnectionStripDest+0x01,0,wWestConnectionStripDest,wWestConnectionStripDest+0x01,0x00,glitch,0,54,$D389,wWestConnectionStripDest,wWestConnectionStripDest+0x01
+55,$D38B,wWestConnectionStripLength,0x00,$D38C,wWestConnectedMapWidth,0,wWestConnectionStripLength,wWestConnectedMapWidth,0x00,glitch,0,55,$D38B,wWestConnectionStripLength,wWestConnectedMapWidth
+56,$D38D,wWestConnectedMapYAlignment,0x00,$D38E,wWestConnectedMapXAlignment,0,wWestConnectedMapYAlignment,wWestConnectedMapXAlignment,0x00,glitch,0,56,$D38D,wWestConnectedMapYAlignment,wWestConnectedMapXAlignment
+57,$D38F,wWestConnectedMapViewPointer,0x00,$D390,wWestConnectedMapViewPointer+0x01,0,wWestConnectedMapViewPointer,wWestConnectedMapViewPointer+0x01,0x00,glitch,0,57,$D38F,wWestConnectedMapViewPointer,wWestConnectedMapViewPointer+0x01
+58,$D391,wEastConnectedMap,0xFF,$D392,wEastConnectionStripSrc,0,wEastConnectedMap,wEastConnectionStripSrc,0xFF,(end 0xFF),0,58,$D391,wEastConnectedMap,wEastConnectionStripSrc
+59,$D393,wEastConnectionStripSrc+0x01,0x00,$D394,wEastConnectionStripDest,0,wEastConnectionStripSrc+0x01,wEastConnectionStripDest,0x00,glitch,0,59,$D393,wEastConnectionStripSrc+0x01,wEastConnectionStripDest
+60,$D395,wEastConnectionStripDest+0x01,0x00,$D396,wEastConnectionStripLength,0,wEastConnectionStripDest+0x01,wEastConnectionStripLength,0x00,glitch,0,60,$D395,wEastConnectionStripDest+0x01,wEastConnectionStripLength
+61,$D397,wEastConnectedMapWidth,0x00,$D398,wEastConnectedMapYAlignment,0,wEastConnectedMapWidth,wEastConnectedMapYAlignment,0x00,glitch,0,61,$D397,wEastConnectedMapWidth,wEastConnectedMapYAlignment
+62,$D399,wEastConnectedMapXAlignment,0x00,$D39A,wEastConnectedMapViewPointer,0,wEastConnectedMapXAlignment,wEastConnectedMapViewPointer,0x00,glitch,0,62,$D399,wEastConnectedMapXAlignment,wEastConnectedMapViewPointer
+63,$D39B,wEastConnectedMapViewPointer+0x01,0x00,$D39C,wSpriteSet,61,wEastConnectedMapViewPointer+0x01,wSpriteSet,0x00,glitch,61,63,$D39B,wEastConnectedMapViewPointer+0x01,wSpriteSet
+64,$D39D,wSpriteSet+0x01,0x33,$D39E,wSpriteSet+0x02,0,wSpriteSet+0x01,wSpriteSet+0x02,0x33,POKé DOLL,0,64,$D39D,wSpriteSet+0x01,wSpriteSet+0x02
+65,$D39F,wSpriteSet+0x03,0x00,$D3A0,wSpriteSet+0x04,0,wSpriteSet+0x03,wSpriteSet+0x04,0x00,glitch,0,65,$D39F,wSpriteSet+0x03,wSpriteSet+0x04
+66,$D3A1,wSpriteSet+0x05,0x00,$D3A2,wSpriteSet+0x06,0,wSpriteSet+0x05,wSpriteSet+0x06,0x00,glitch,0,66,$D3A1,wSpriteSet+0x05,wSpriteSet+0x06
+67,$D3A3,wSpriteSet+0x07,0x00,$D3A4,wSpriteSet+0x08,0,wSpriteSet+0x07,wSpriteSet+0x08,0x00,glitch,0,67,$D3A3,wSpriteSet+0x07,wSpriteSet+0x08
+68,$D3A5,wSpriteSet+0x09,0x00,$D3A6,wSpriteSet+0x0A,0,wSpriteSet+0x09,wSpriteSet+0x0A,0x00,glitch,0,68,$D3A5,wSpriteSet+0x09,wSpriteSet+0x0A
+69,$D3A7,wSpriteSetID,0x00,$D3A8,wObjectDataPointerTemp,34,wSpriteSetID,wObjectDataPointerTemp,0x00,glitch,34,69,$D3A7,wSpriteSetID,wObjectDataPointerTemp
+70,$D3A9,wObjectDataPointerTemp+0x01,0x41,$D3AA,wObjectDataPointerTemp+0x02,0,wObjectDataPointerTemp+0x01,wObjectDataPointerTemp+0x02,0x41,X ATTACK,0,70,$D3A9,wObjectDataPointerTemp+0x01,wObjectDataPointerTemp+0x02
+71,$D3AB,wObjectDataPointerTemp+0x03,0x00,$D3AC,wMapBackgroundTile,10,wObjectDataPointerTemp+0x03,wMapBackgroundTile,0x00,glitch,10,71,$D3AB,wObjectDataPointerTemp+0x03,wMapBackgroundTile
+72,$D3AD,wNumberOfWarps,0x03,$D3AE,wWarpEntries,7,wNumberOfWarps,wWarpEntries,0x03,GREAT BALL,7,72,$D3AD,wNumberOfWarps,wWarpEntries
+73,$D3AF,wWarpEntries+0x01,0x02,$D3B0,wWarpEntries+0x02,0,wWarpEntries+0x01,wWarpEntries+0x02,0x02,ULTRA BALL,0,73,$D3AF,wWarpEntries+0x01,wWarpEntries+0x02
+74,$D3B1,wWarpEntries+0x03,0xFF,$D3B2,wWarpEntries+0x04,7,wWarpEntries+0x03,wWarpEntries+0x04,0xFF,(end 0xFF),7,74,$D3B1,wWarpEntries+0x03,wWarpEntries+0x04
+75,$D3B3,wWarpEntries+0x05,0x03,$D3B4,wWarpEntries+0x06,0,wWarpEntries+0x05,wWarpEntries+0x06,0x03,GREAT BALL,0,75,$D3B3,wWarpEntries+0x05,wWarpEntries+0x06
+76,$D3B5,wWarpEntries+0x07,0xFF,$D3B6,wWarpEntries+0x08,1,wWarpEntries+0x07,wWarpEntries+0x08,0xFF,(end 0xFF),1,76,$D3B5,wWarpEntries+0x07,wWarpEntries+0x08
+77,$D3B7,wWarpEntries+0x09,0x07,$D3B8,wWarpEntries+0x0A,0,wWarpEntries+0x09,wWarpEntries+0x0A,0x07,?????,0,77,$D3B7,wWarpEntries+0x09,wWarpEntries+0x0A
+78,$D3B9,wWarpEntries+0x0B,0x26,$D3BA,wWarpEntries+0x0C,0,wWarpEntries+0x0B,wWarpEntries+0x0C,0x26,CARBOS,0,78,$D3B9,wWarpEntries+0x0B,wWarpEntries+0x0C
+79,$D3BB,wWarpEntries+0x0D,0x00,$D3BC,wWarpEntries+0x0E,0,wWarpEntries+0x0D,wWarpEntries+0x0E,0x00,glitch,0,79,$D3BB,wWarpEntries+0x0D,wWarpEntries+0x0E
+80,$D3BD,wWarpEntries+0x0F,0x00,$D3BE,wWarpEntries+0x10,0,wWarpEntries+0x0F,wWarpEntries+0x10,0x00,glitch,0,80,$D3BD,wWarpEntries+0x0F,wWarpEntries+0x10
+81,$D3BF,wWarpEntries+0x11,0x00,$D3C0,wWarpEntries+0x12,0,wWarpEntries+0x11,wWarpEntries+0x12,0x00,glitch,0,81,$D3BF,wWarpEntries+0x11,wWarpEntries+0x12
+82,$D3C1,wWarpEntries+0x13,0x00,$D3C2,wWarpEntries+0x14,0,wWarpEntries+0x13,wWarpEntries+0x14,0x00,glitch,0,82,$D3C1,wWarpEntries+0x13,wWarpEntries+0x14
+83,$D3C3,wWarpEntries+0x15,0x00,$D3C4,wWarpEntries+0x16,0,wWarpEntries+0x15,wWarpEntries+0x16,0x00,glitch,0,83,$D3C3,wWarpEntries+0x15,wWarpEntries+0x16
+84,$D3C5,wWarpEntries+0x17,0x00,$D3C6,wWarpEntries+0x18,0,wWarpEntries+0x17,wWarpEntries+0x18,0x00,glitch,0,84,$D3C5,wWarpEntries+0x17,wWarpEntries+0x18
+85,$D3C7,wWarpEntries+0x19,0x00,$D3C8,wWarpEntries+0x1A,0,wWarpEntries+0x19,wWarpEntries+0x1A,0x00,glitch,0,85,$D3C7,wWarpEntries+0x19,wWarpEntries+0x1A
+86,$D3C9,wWarpEntries+0x1B,0x00,$D3CA,wWarpEntries+0x1C,0,wWarpEntries+0x1B,wWarpEntries+0x1C,0x00,glitch,0,86,$D3C9,wWarpEntries+0x1B,wWarpEntries+0x1C
+87,$D3CB,wWarpEntries+0x1D,0x00,$D3CC,wWarpEntries+0x1E,0,wWarpEntries+0x1D,wWarpEntries+0x1E,0x00,glitch,0,87,$D3CB,wWarpEntries+0x1D,wWarpEntries+0x1E
+88,$D3CD,wWarpEntries+0x1F,0x00,$D3CE,wWarpEntries+0x20,0,wWarpEntries+0x1F,wWarpEntries+0x20,0x00,glitch,0,88,$D3CD,wWarpEntries+0x1F,wWarpEntries+0x20
+89,$D3CF,wWarpEntries+0x21,0x00,$D3D0,wWarpEntries+0x22,0,wWarpEntries+0x21,wWarpEntries+0x22,0x00,glitch,0,89,$D3CF,wWarpEntries+0x21,wWarpEntries+0x22
+90,$D3D1,wWarpEntries+0x23,0x00,$D3D2,wWarpEntries+0x24,0,wWarpEntries+0x23,wWarpEntries+0x24,0x00,glitch,0,90,$D3D1,wWarpEntries+0x23,wWarpEntries+0x24
+91,$D3D3,wWarpEntries+0x25,0x00,$D3D4,wWarpEntries+0x26,0,wWarpEntries+0x25,wWarpEntries+0x26,0x00,glitch,0,91,$D3D3,wWarpEntries+0x25,wWarpEntries+0x26
+92,$D3D5,wWarpEntries+0x27,0x00,$D3D6,wWarpEntries+0x28,0,wWarpEntries+0x27,wWarpEntries+0x28,0x00,glitch,0,92,$D3D5,wWarpEntries+0x27,wWarpEntries+0x28
+93,$D3D7,wWarpEntries+0x29,0x00,$D3D8,wWarpEntries+0x2A,0,wWarpEntries+0x29,wWarpEntries+0x2A,0x00,glitch,0,93,$D3D7,wWarpEntries+0x29,wWarpEntries+0x2A
+94,$D3D9,wWarpEntries+0x2B,0x00,$D3DA,wWarpEntries+0x2C,0,wWarpEntries+0x2B,wWarpEntries+0x2C,0x00,glitch,0,94,$D3D9,wWarpEntries+0x2B,wWarpEntries+0x2C
+95,$D3DB,wWarpEntries+0x2D,0x00,$D3DC,wWarpEntries+0x2E,0,wWarpEntries+0x2D,wWarpEntries+0x2E,0x00,glitch,0,95,$D3DB,wWarpEntries+0x2D,wWarpEntries+0x2E
+96,$D3DD,wWarpEntries+0x2F,0x00,$D3DE,wWarpEntries+0x30,0,wWarpEntries+0x2F,wWarpEntries+0x30,0x00,glitch,0,96,$D3DD,wWarpEntries+0x2F,wWarpEntries+0x30
+97,$D3DF,wWarpEntries+0x31,0x00,$D3E0,wWarpEntries+0x32,0,wWarpEntries+0x31,wWarpEntries+0x32,0x00,glitch,0,97,$D3DF,wWarpEntries+0x31,wWarpEntries+0x32
+98,$D3E1,wWarpEntries+0x33,0x00,$D3E2,wWarpEntries+0x34,0,wWarpEntries+0x33,wWarpEntries+0x34,0x00,glitch,0,98,$D3E1,wWarpEntries+0x33,wWarpEntries+0x34
+99,$D3E3,wWarpEntries+0x35,0x00,$D3E4,wWarpEntries+0x36,0,wWarpEntries+0x35,wWarpEntries+0x36,0x00,glitch,0,99,$D3E3,wWarpEntries+0x35,wWarpEntries+0x36
+100,$D3E5,wWarpEntries+0x37,0x00,$D3E6,wWarpEntries+0x38,0,wWarpEntries+0x37,wWarpEntries+0x38,0x00,glitch,0,100,$D3E5,wWarpEntries+0x37,wWarpEntries+0x38
+101,$D3E7,wWarpEntries+0x39,0x00,$D3E8,wWarpEntries+0x3A,0,wWarpEntries+0x39,wWarpEntries+0x3A,0x00,glitch,0,101,$D3E7,wWarpEntries+0x39,wWarpEntries+0x3A
+102,$D3E9,wWarpEntries+0x3B,0x00,$D3EA,wWarpEntries+0x3C,0,wWarpEntries+0x3B,wWarpEntries+0x3C,0x00,glitch,0,102,$D3E9,wWarpEntries+0x3B,wWarpEntries+0x3C
+103,$D3EB,wWarpEntries+0x3D,0x00,$D3EC,wWarpEntries+0x3E,0,wWarpEntries+0x3D,wWarpEntries+0x3E,0x00,glitch,0,103,$D3EB,wWarpEntries+0x3D,wWarpEntries+0x3E
+104,$D3ED,wWarpEntries+0x3F,0x00,$D3EE,wWarpEntries+0x40,0,wWarpEntries+0x3F,wWarpEntries+0x40,0x00,glitch,0,104,$D3ED,wWarpEntries+0x3F,wWarpEntries+0x40
+105,$D3EF,wWarpEntries+0x41,0x00,$D3F0,wWarpEntries+0x42,0,wWarpEntries+0x41,wWarpEntries+0x42,0x00,glitch,0,105,$D3EF,wWarpEntries+0x41,wWarpEntries+0x42
+106,$D3F1,wWarpEntries+0x43,0x00,$D3F2,wWarpEntries+0x44,0,wWarpEntries+0x43,wWarpEntries+0x44,0x00,glitch,0,106,$D3F1,wWarpEntries+0x43,wWarpEntries+0x44
+107,$D3F3,wWarpEntries+0x45,0x00,$D3F4,wWarpEntries+0x46,0,wWarpEntries+0x45,wWarpEntries+0x46,0x00,glitch,0,107,$D3F3,wWarpEntries+0x45,wWarpEntries+0x46
+108,$D3F5,wWarpEntries+0x47,0x00,$D3F6,wWarpEntries+0x48,0,wWarpEntries+0x47,wWarpEntries+0x48,0x00,glitch,0,108,$D3F5,wWarpEntries+0x47,wWarpEntries+0x48
+109,$D3F7,wWarpEntries+0x49,0x00,$D3F8,wWarpEntries+0x4A,0,wWarpEntries+0x49,wWarpEntries+0x4A,0x00,glitch,0,109,$D3F7,wWarpEntries+0x49,wWarpEntries+0x4A
+110,$D3F9,wWarpEntries+0x4B,0x00,$D3FA,wWarpEntries+0x4C,0,wWarpEntries+0x4B,wWarpEntries+0x4C,0x00,glitch,0,110,$D3F9,wWarpEntries+0x4B,wWarpEntries+0x4C
+111,$D3FB,wWarpEntries+0x4D,0x00,$D3FC,wWarpEntries+0x4E,0,wWarpEntries+0x4D,wWarpEntries+0x4E,0x00,glitch,0,111,$D3FB,wWarpEntries+0x4D,wWarpEntries+0x4E
+112,$D3FD,wWarpEntries+0x4F,0x00,$D3FE,wWarpEntries+0x50,0,wWarpEntries+0x4F,wWarpEntries+0x50,0x00,glitch,0,112,$D3FD,wWarpEntries+0x4F,wWarpEntries+0x50
+113,$D3FF,wWarpEntries+0x51,0x00,$D400,wWarpEntries+0x52,0,wWarpEntries+0x51,wWarpEntries+0x52,0x00,glitch,0,113,$D3FF,wWarpEntries+0x51,wWarpEntries+0x52
+114,$D401,wWarpEntries+0x53,0x00,$D402,wWarpEntries+0x54,0,wWarpEntries+0x53,wWarpEntries+0x54,0x00,glitch,0,114,$D401,wWarpEntries+0x53,wWarpEntries+0x54
+115,$D403,wWarpEntries+0x55,0x00,$D404,wWarpEntries+0x56,0,wWarpEntries+0x55,wWarpEntries+0x56,0x00,glitch,0,115,$D403,wWarpEntries+0x55,wWarpEntries+0x56
+116,$D405,wWarpEntries+0x57,0x00,$D406,wWarpEntries+0x58,0,wWarpEntries+0x57,wWarpEntries+0x58,0x00,glitch,0,116,$D405,wWarpEntries+0x57,wWarpEntries+0x58
+117,$D407,wWarpEntries+0x59,0x00,$D408,wWarpEntries+0x5A,0,wWarpEntries+0x59,wWarpEntries+0x5A,0x00,glitch,0,117,$D407,wWarpEntries+0x59,wWarpEntries+0x5A
+118,$D409,wWarpEntries+0x5B,0x00,$D40A,wWarpEntries+0x5C,0,wWarpEntries+0x5B,wWarpEntries+0x5C,0x00,glitch,0,118,$D409,wWarpEntries+0x5B,wWarpEntries+0x5C
+119,$D40B,wWarpEntries+0x5D,0x00,$D40C,wWarpEntries+0x5E,0,wWarpEntries+0x5D,wWarpEntries+0x5E,0x00,glitch,0,119,$D40B,wWarpEntries+0x5D,wWarpEntries+0x5E
+120,$D40D,wWarpEntries+0x5F,0x00,$D40E,wWarpEntries+0x60,0,wWarpEntries+0x5F,wWarpEntries+0x60,0x00,glitch,0,120,$D40D,wWarpEntries+0x5F,wWarpEntries+0x60
+121,$D40F,wWarpEntries+0x61,0x00,$D410,wWarpEntries+0x62,0,wWarpEntries+0x61,wWarpEntries+0x62,0x00,glitch,0,121,$D40F,wWarpEntries+0x61,wWarpEntries+0x62
+122,$D411,wWarpEntries+0x63,0x00,$D412,wWarpEntries+0x64,0,wWarpEntries+0x63,wWarpEntries+0x64,0x00,glitch,0,122,$D411,wWarpEntries+0x63,wWarpEntries+0x64
+123,$D413,wWarpEntries+0x65,0x00,$D414,wWarpEntries+0x66,0,wWarpEntries+0x65,wWarpEntries+0x66,0x00,glitch,0,123,$D413,wWarpEntries+0x65,wWarpEntries+0x66
+124,$D415,wWarpEntries+0x67,0x00,$D416,wWarpEntries+0x68,0,wWarpEntries+0x67,wWarpEntries+0x68,0x00,glitch,0,124,$D415,wWarpEntries+0x67,wWarpEntries+0x68
+125,$D417,wWarpEntries+0x69,0x00,$D418,wWarpEntries+0x6A,0,wWarpEntries+0x69,wWarpEntries+0x6A,0x00,glitch,0,125,$D417,wWarpEntries+0x69,wWarpEntries+0x6A
+126,$D419,wWarpEntries+0x6B,0x00,$D41A,wWarpEntries+0x6C,0,wWarpEntries+0x6B,wWarpEntries+0x6C,0x00,glitch,0,126,$D419,wWarpEntries+0x6B,wWarpEntries+0x6C
+127,$D41B,wWarpEntries+0x6D,0x00,$D41C,wWarpEntries+0x6E,0,wWarpEntries+0x6D,wWarpEntries+0x6E,0x00,glitch,0,127,$D41B,wWarpEntries+0x6D,wWarpEntries+0x6E
+128,$D31D,wBagItems,0xFF,$D31E,wBagItems+0x01,0,wBagItems,wBagItems+0x01,0xFF,(end 0xFF),255,0,$D41D,wWarpEntries+0x6F,wWarpEntries+0x70
+129,$D31F,wBagItems+0x02,0x00,$D320,wBagItems+0x03,0,wBagItems+0x02,wBagItems+0x03,0xFF,(end 0xFF),255,1,$D41F,wWarpEntries+0x71,wWarpEntries+0x72
+130,$D321,wBagItems+0x04,0x00,$D322,wBagItems+0x05,0,wBagItems+0x04,wBagItems+0x05,0xFF,(end 0xFF),0,2,$D421,wWarpEntries+0x73,wWarpEntries+0x74
+131,$D323,wBagItems+0x06,0x00,$D324,wBagItems+0x07,0,wBagItems+0x06,wBagItems+0x07,0x00,glitch,0,3,$D423,wWarpEntries+0x75,wWarpEntries+0x76
+132,$D325,wBagItems+0x08,0x00,$D326,wBagItems+0x09,0,wBagItems+0x08,wBagItems+0x09,0x00,glitch,0,4,$D425,wWarpEntries+0x77,wWarpEntries+0x78
+133,$D327,wBagItems+0x0A,0x00,$D328,wBagItems+0x0B,0,wBagItems+0x0A,wBagItems+0x0B,0x00,glitch,0,5,$D427,wWarpEntries+0x79,wWarpEntries+0x7A
+134,$D329,wBagItems+0x0C,0x00,$D32A,wBagItems+0x0D,0,wBagItems+0x0C,wBagItems+0x0D,0x00,glitch,0,6,$D429,wWarpEntries+0x7B,wWarpEntries+0x7C
+135,$D32B,wBagItems+0x0E,0x00,$D32C,wBagItems+0x0F,0,wBagItems+0x0E,wBagItems+0x0F,0x00,glitch,0,7,$D42B,wWarpEntries+0x7D,wWarpEntries+0x7E
+136,$D32D,wBagItems+0x10,0x00,$D32E,wBagItems+0x11,0,wBagItems+0x10,wBagItems+0x11,0x00,glitch,0,8,$D42D,wWarpEntries+0x7F,wDestinationWarpID
+137,$D32F,wBagItems+0x12,0x00,$D330,wBagItems+0x13,0,wBagItems+0x12,wBagItems+0x13,0x00,glitch,0,9,$D42F,wPikachuOverworldStateFlags,wPikachuSpawnState
+138,$D331,wBagItems+0x14,0x00,$D332,wBagItems+0x15,0,wBagItems+0x14,wBagItems+0x15,0x00,glitch,0,10,$D431,wPikachuSpriteStateYPixelOffset,wPikachuSpriteStateXPixelOffset
+139,$D333,wBagItems+0x16,0x00,$D334,wBagItems+0x17,0,wBagItems+0x16,wBagItems+0x17,0x00,glitch,0,11,$D433,wPikachuCollisionUnusedDelta,wPikachuCollisionCounter
+140,$D335,wBagItems+0x18,0x00,$D336,wBagItems+0x19,0,wBagItems+0x18,wBagItems+0x19,0x00,glitch,0,12,$D435,wPlayerIsTalkingToPikachu,wPikachuFollowCommandBufferSize
+141,$D337,wBagItems+0x1A,0x00,$D338,wBagItems+0x1B,0,wBagItems+0x1A,wBagItems+0x1B,0x00,glitch,0,13,$D437,wPikachuFollowCommandBuffer,wPikachuFollowCommandBuffer+0x01
+142,$D339,wBagItems+0x1C,0x00,$D33A,wBagItems+0x1D,0,wBagItems+0x1C,wBagItems+0x1D,0x00,glitch,0,14,$D439,wPikachuFollowCommandBuffer+0x02,wPikachuFollowCommandBuffer+0x03
+143,$D33B,wBagItems+0x1E,0x00,$D33C,wBagItems+0x1F,0,wBagItems+0x1E,wBagItems+0x1F,0x00,glitch,0,15,$D43B,wPikachuFollowCommandBuffer+0x04,wPikachuFollowCommandBuffer+0x05
+144,$D33D,wBagItems+0x20,0x00,$D33E,wBagItems+0x21,0,wBagItems+0x20,wBagItems+0x21,0x00,glitch,0,16,$D43D,wPikachuFollowCommandBuffer+0x06,wPikachuFollowCommandBuffer+0x07
+145,$D33F,wBagItems+0x22,0x00,$D340,wBagItems+0x23,0,wBagItems+0x22,wBagItems+0x23,0x00,glitch,0,17,$D43F,wPikachuFollowCommandBuffer+0x08,wPikachuFollowCommandBuffer+0x09
+146,$D341,wBagItems+0x24,0x00,$D342,wBagItems+0x25,0,wBagItems+0x24,wBagItems+0x25,0x00,glitch,0,18,$D441,wPikachuFollowCommandBuffer+0x0A,wPikachuFollowCommandBuffer+0x0B
+147,$D343,wBagItems+0x26,0x00,$D344,wBagItems+0x27,0,wBagItems+0x26,wBagItems+0x27,0x00,glitch,0,19,$D443,wPikachuFollowCommandBuffer+0x0C,wPikachuFollowCommandBuffer+0x0D
+148,$D345,wBagItems+0x28,0x00,$D346,wPlayerMoney,0,wBagItems+0x28,wPlayerMoney,0x00,glitch,0,20,$D445,wPikachuFollowCommandBuffer+0x0E,wPikachuFollowCommandBuffer+0x0F
+149,$D347,wPlayerMoney+0x01,0x30,$D348,wPlayerMoney+0x02,0,wPlayerMoney+0x01,wPlayerMoney+0x02,0x30,CARD KEY,0,21,$D447,wExpressionNumber,wPikaPicAnimNumber
+150,$D349,wRivalName,0x81,$D34A,wRivalName+0x01,139,wRivalName,wRivalName+0x01,0x81,glitch,139,22,$D449,wPikachuMovementScriptBank,wPikachuMovementScriptAddress
+151,$D34B,wRivalName+0x02,0x94,$D34C,wRivalName+0x03,132,wRivalName+0x02,wRivalName+0x03,0x94,glitch,132,23,$D44B,wPikachuMovementScriptAddress+0x01,wPikachuMovementFlags
+152,$D34D,wRivalName+0x04,0x50,$D34E,wRivalName+0x05,134,wRivalName+0x04,wRivalName+0x05,0x50,ETHER,134,24,$D44D,wCurPikaMovementData,wCurPikaMovementFunc1
+153,$D34F,wRivalName+0x06,0x80,$D350,wRivalName+0x07,145,wRivalName+0x06,wRivalName+0x07,0x80,glitch,145,25,$D44F,wCurPikaMovementParam2,wCurPikaMovementFunc2
+154,$D351,wRivalName+0x08,0x98,$D352,wRivalName+0x09,80,wRivalName+0x08,wRivalName+0x09,0x98,glitch,80,26,$D451,wCurPikaMovementUnusedByte,wCurPikaMovementSpriteImageIdx
+155,$D353,wRivalName+0x0A,0x89,$D354,wOptions,1,wRivalName+0x0A,wOptions,0x89,glitch,1,27,$D453,wPikaPicAnimDelay,wPikaPicPikaDrawStartX
+156,$D355,wObtainedBadges,0x00,$D356,wUnusedObtainedBadges,0,wObtainedBadges,wUnusedObtainedBadges,0x00,glitch,0,28,$D455,wPikaPicPikaDrawStartY,wCurPikaPicAnimObject
+157,$D357,wLetterPrintingDelayFlags,0x01,$D358,wPlayerID,76,wLetterPrintingDelayFlags,wPlayerID,0x01,MASTER BALL,76,29,$D457,wCurPikaPicAnimObjectXOffset,wCurPikaPicAnimObjectYOffset
+158,$D359,wPlayerID+0x01,0xDE,$D35A,wMapMusicSoundID,186,wPlayerID+0x01,wMapMusicSoundID,0xDE,TM22,186,30,$D459,wCurPikaPicAnimObjectScriptIdx,wCurPikaPicAnimObjectFrameIdx
+159,$D35B,wMapMusicROMBank,0x02,$D35C,wMapPalOffset,0,wMapMusicROMBank,wMapPalOffset,0x02,ULTRA BALL,0,31,$D45B,wCurPikaPicAnimObjectFrameTimer,wCurPikaPicAnimObjectFrameTimer+0x01
+160,$D35D,wCurMap,0x25,$D35E,wCurrentTileBlockMapViewPointer,246,wCurMap,wCurrentTileBlockMapViewPointer,0x25,IRON,246,32,$D45D,wCurPikaPicAnimObjectEnd,wCurPikaMovementDataEnd
+161,$D35F,wCurrentTileBlockMapViewPointer+0x01,0xC6,$D360,wYCoord,1,wCurrentTileBlockMapViewPointer+0x01,wYCoord,0xC6,HM03,1,33,$D45F,wCurPikaMovementDataEnd+0x01,wCurPikaMovementDataEnd+0x02
+162,$D361,wXCoord,0x07,$D362,wYBlockCoord,1,wXCoord,wYBlockCoord,0x07,?????,1,34,$D461,wCurPikaMovementDataEnd+0x03,wCurPikaMovementDataEnd+0x04
+163,$D363,wXBlockCoord,0x01,$D364,wLastMap,0,wXBlockCoord,wLastMap,0x01,MASTER BALL,0,35,$D463,wCurPikaMovementDataEnd+0x05,wCurPikaMovementDataEnd+0x06
+164,$D365,wUnusedLastMapWidth,0x00,$D366,wCurMapHeader,1,wUnusedLastMapWidth,wCurMapHeader,0x00,glitch,1,36,$D465,wCurPikaMovementDataEnd+0x07,wCurPikaMovementDataEnd+0x08
+165,$D367,wCurMapHeight,0x04,$D368,wCurMapWidth,4,wCurMapHeight,wCurMapWidth,0x04,POKé BALL,4,37,$D467,wCurPikaMovementDataEnd+0x09,wCurPikaMovementDataEnd+0x0A
+166,$D369,wCurMapDataPtr,0x47,$D36A,wCurMapDataPtr+0x01,65,wCurMapDataPtr,wCurMapDataPtr+0x01,0x47,ITEMFINDER,65,38,$D469,wCurPikaMovementDataEnd+0x0B,wCurPikaMovementDataEnd+0x0C
+167,$D36B,wCurMapTextPtr,0x06,$D36C,wCurMapTextPtr+0x01,65,wCurMapTextPtr,wCurMapTextPtr+0x01,0x06,BICYCLE,65,39,$D46B,wCurPikaMovementDataEnd+0x0D,wCurPikaMovementDataEnd+0x0E
+168,$D36D,wCurMapScriptPtr,0x02,$D36E,wCurMapScriptPtr+0x01,65,wCurMapScriptPtr,wCurMapScriptPtr+0x01,0x02,ULTRA BALL,65,40,$D46D,wCurPikaMovementDataEnd+0x0F,wCurPikaMovementDataEnd+0x10
+169,$D36F,wCurMapConnections,0x00,$D370,wCurMapHeaderEnd,255,wCurMapConnections,wNorthConnectedMap,0x00,glitch,255,41,$D46F,wPikachuHappiness,wPikachuMood
+170,$D371,wNorthConnectionStripSrc,0x00,$D372,wNorthConnectionStripSrc+0x01,0,wNorthConnectionStripSrc,wNorthConnectionStripSrc+0x01,0x00,glitch,0,42,$D471,wPikachuSpawnStateFlags,wPlayerState
+171,$D373,wNorthConnectionStripDest,0x00,$D374,wNorthConnectionStripDest+0x01,0,wNorthConnectionStripDest,wNorthConnectionStripDest+0x01,0x00,glitch,0,43,$D473,wPlayerState+0x01,wCinnabarGymQuizWrongAnswer
+172,$D375,wNorthConnectionStripLength,0x00,$D376,wNorthConnectedMapWidth,0,wNorthConnectionStripLength,wNorthConnectedMapWidth,0x00,glitch,0,44,$D475,wCinnabarGymQuizWrongAnswer+0x01,wCinnabarGymQuizWrongAnswer+0x02
+173,$D377,wNorthConnectedMapYAlignment,0x00,$D378,wNorthConnectedMapXAlignment,0,wNorthConnectedMapYAlignment,wNorthConnectedMapXAlignment,0x00,glitch,0,45,$D477,wCinnabarGymQuizWrongAnswer+0x03,wCinnabarGymQuizWrongAnswer+0x04
+174,$D379,wNorthConnectedMapViewPointer,0x00,$D37A,wNorthConnectedMapViewPointer+0x01,0,wNorthConnectedMapViewPointer,wNorthConnectedMapViewPointer+0x01,0x00,glitch,0,46,$D479,wReachedMaxInGameTime,wReachedMaxInGameTime+0x01
+175,$D37B,wSouthConnectedMap,0xFF,$D37C,wSouthConnectionStripSrc,0,wSouthConnectedMap,wSouthConnectionStripSrc,0xFF,(end 0xFF),0,47,$D47B,wReachedMaxInGameTime+0x02,wReachedMaxInGameTime+0x03
+176,$D37D,wSouthConnectionStripSrc+0x01,0x00,$D37E,wSouthConnectionStripDest,0,wSouthConnectionStripSrc+0x01,wSouthConnectionStripDest,0x00,glitch,0,48,$D47D,wReachedMaxInGameTime+0x04,wReachedMaxInGameTime+0x05
+177,$D37F,wSouthConnectionStripDest+0x01,0x00,$D380,wSouthConnectionStripLength,0,wSouthConnectionStripDest+0x01,wSouthConnectionStripLength,0x00,glitch,0,49,$D47F,wReachedMaxInGameTime+0x06,wReachedMaxInGameTime+0x07
+178,$D381,wSouthConnectedMapWidth,0x00,$D382,wSouthConnectedMapYAlignment,0,wSouthConnectedMapWidth,wSouthConnectedMapYAlignment,0x00,glitch,0,50,$D481,wReachedMaxInGameTime+0x08,wReachedMaxInGameTime+0x09
+179,$D383,wSouthConnectedMapXAlignment,0x00,$D384,wSouthConnectedMapViewPointer,0,wSouthConnectedMapXAlignment,wSouthConnectedMapViewPointer,0x00,glitch,0,51,$D483,wReachedMaxInGameTime+0x0A,wReachedMaxInGameTime+0x0B
+180,$D385,wSouthConnectedMapViewPointer+0x01,0x00,$D386,wWestConnectedMap,255,wSouthConnectedMapViewPointer+0x01,wWestConnectedMap,0x00,glitch,255,52,$D485,wReachedMaxInGameTime+0x0C,wReachedMaxInGameTime+0x0D
+181,$D387,wWestConnectionStripSrc,0x00,$D388,wWestConnectionStripSrc+0x01,0,wWestConnectionStripSrc,wWestConnectionStripSrc+0x01,0x00,glitch,0,53,$D487,wReachedMaxInGameTime+0x0E,wReachedMaxInGameTime+0x0F
+182,$D389,wWestConnectionStripDest,0x00,$D38A,wWestConnectionStripDest+0x01,0,wWestConnectionStripDest,wWestConnectionStripDest+0x01,0x00,glitch,0,54,$D489,wReachedMaxInGameTime+0x10,wReachedMaxInGameTime+0x11
+183,$D38B,wWestConnectionStripLength,0x00,$D38C,wWestConnectedMapWidth,0,wWestConnectionStripLength,wWestConnectedMapWidth,0x00,glitch,0,55,$D48B,wReachedMaxInGameTime+0x12,wReachedMaxInGameTime+0x13
+184,$D38D,wWestConnectedMapYAlignment,0x00,$D38E,wWestConnectedMapXAlignment,0,wWestConnectedMapYAlignment,wWestConnectedMapXAlignment,0x00,glitch,0,56,$D48D,wReachedMaxInGameTime+0x14,wReachedMaxInGameTime+0x15
+185,$D38F,wWestConnectedMapViewPointer,0x00,$D390,wWestConnectedMapViewPointer+0x01,0,wWestConnectedMapViewPointer,wWestConnectedMapViewPointer+0x01,0x00,glitch,0,57,$D48F,wReachedMaxInGameTime+0x16,wReachedMaxInGameTime+0x17
+186,$D391,wEastConnectedMap,0xFF,$D392,wEastConnectionStripSrc,0,wEastConnectedMap,wEastConnectionStripSrc,0xFF,(end 0xFF),0,58,$D491,wReachedMaxInGameTime+0x18,wPikachuMapScriptFlags
+187,$D393,wEastConnectionStripSrc+0x01,0x00,$D394,wEastConnectionStripDest,0,wEastConnectionStripSrc+0x01,wEastConnectionStripDest,0x00,glitch,0,59,$D493,wPikachuMapScriptFlags+0x01,wSurfingMinigameHiScore
+188,$D395,wEastConnectionStripDest+0x01,0x00,$D396,wEastConnectionStripLength,0,wEastConnectionStripDest+0x01,wEastConnectionStripLength,0x00,glitch,0,60,$D495,wSurfingMinigameHiScore+0x01,wSurfingMinigameHiScore+0x02
+189,$D397,wEastConnectedMapWidth,0x00,$D398,wEastConnectedMapYAlignment,0,wEastConnectedMapWidth,wEastConnectedMapYAlignment,0x00,glitch,0,61,$D497,wPrinterSettings,wChosenColosseum2Cup
+190,$D399,wEastConnectedMapXAlignment,0x00,$D39A,wEastConnectedMapViewPointer,0,wEastConnectedMapXAlignment,wEastConnectedMapViewPointer,0x00,glitch,0,62,$D499,wPrinterConnectionOpen,wPrinterOpcode
+191,$D39B,wEastConnectedMapViewPointer+0x01,0x00,$D39C,wSpriteSet,61,wEastConnectedMapViewPointer+0x01,wSpriteSet,0x00,glitch,61,63,$D49B,wPikachuEmotionModifier,wYellowVersionMemoryEnd
+192,$D39D,wSpriteSet+0x01,0x33,$D39E,wSpriteSet+0x02,0,wSpriteSet+0x01,wSpriteSet+0x02,0x33,POKé DOLL,0,64,$D49D,wYellowVersionMemoryEnd+0x01,wYellowVersionMemoryEnd+0x02
+193,$D39F,wSpriteSet+0x03,0x00,$D3A0,wSpriteSet+0x04,0,wSpriteSet+0x03,wSpriteSet+0x04,0x00,glitch,0,65,$D49F,wYellowVersionMemoryEnd+0x03,wYellowVersionMemoryEnd+0x04
+194,$D3A1,wSpriteSet+0x05,0x00,$D3A2,wSpriteSet+0x06,0,wSpriteSet+0x05,wSpriteSet+0x06,0x00,glitch,0,66,$D4A1,wYellowVersionMemoryEnd+0x05,wYellowVersionMemoryEnd+0x06
+195,$D3A3,wSpriteSet+0x07,0x00,$D3A4,wSpriteSet+0x08,0,wSpriteSet+0x07,wSpriteSet+0x08,0x00,glitch,0,67,$D4A3,wYellowVersionMemoryEnd+0x07,wYellowVersionMemoryEnd+0x08
+196,$D3A5,wSpriteSet+0x09,0x00,$D3A6,wSpriteSet+0x0A,0,wSpriteSet+0x09,wSpriteSet+0x0A,0x00,glitch,0,68,$D4A5,wYellowVersionMemoryEnd+0x09,wYellowVersionMemoryEnd+0x0A
+197,$D3A7,wSpriteSetID,0x00,$D3A8,wObjectDataPointerTemp,34,wSpriteSetID,wObjectDataPointerTemp,0x00,glitch,34,69,$D4A7,wYellowVersionMemoryEnd+0x0B,wYellowVersionMemoryEnd+0x0C
+198,$D3A9,wObjectDataPointerTemp+0x01,0x41,$D3AA,wObjectDataPointerTemp+0x02,0,wObjectDataPointerTemp+0x01,wObjectDataPointerTemp+0x02,0x41,X ATTACK,0,70,$D4A9,wYellowVersionMemoryEnd+0x0D,wYellowVersionMemoryEnd+0x0E
+199,$D3AB,wObjectDataPointerTemp+0x03,0x00,$D3AC,wMapBackgroundTile,10,wObjectDataPointerTemp+0x03,wMapBackgroundTile,0x00,glitch,10,71,$D4AB,wYellowVersionMemoryEnd+0x0F,wYellowVersionMemoryEnd+0x10
+200,$D3AD,wNumberOfWarps,0x03,$D3AE,wWarpEntries,7,wNumberOfWarps,wWarpEntries,0x03,GREAT BALL,7,72,$D4AD,wYellowVersionMemoryEnd+0x11,wYellowVersionMemoryEnd+0x12
+201,$D3AF,wWarpEntries+0x01,0x02,$D3B0,wWarpEntries+0x02,0,wWarpEntries+0x01,wWarpEntries+0x02,0x02,ULTRA BALL,0,73,$D4AF,wNumSigns,wSignCoords
+202,$D3B1,wWarpEntries+0x03,0xFF,$D3B2,wWarpEntries+0x04,7,wWarpEntries+0x03,wWarpEntries+0x04,0xFF,(end 0xFF),7,74,$D4B1,wSignCoords+0x01,wSignCoords+0x02
+203,$D3B3,wWarpEntries+0x05,0x03,$D3B4,wWarpEntries+0x06,0,wWarpEntries+0x05,wWarpEntries+0x06,0x03,GREAT BALL,0,75,$D4B3,wSignCoords+0x03,wSignCoords+0x04
+204,$D3B5,wWarpEntries+0x07,0xFF,$D3B6,wWarpEntries+0x08,1,wWarpEntries+0x07,wWarpEntries+0x08,0xFF,(end 0xFF),1,76,$D4B5,wSignCoords+0x05,wSignCoords+0x06
+205,$D3B7,wWarpEntries+0x09,0x07,$D3B8,wWarpEntries+0x0A,0,wWarpEntries+0x09,wWarpEntries+0x0A,0x07,?????,0,77,$D4B7,wSignCoords+0x07,wSignCoords+0x08
+206,$D3B9,wWarpEntries+0x0B,0x26,$D3BA,wWarpEntries+0x0C,0,wWarpEntries+0x0B,wWarpEntries+0x0C,0x26,CARBOS,0,78,$D4B9,wSignCoords+0x09,wSignCoords+0x0A
+207,$D3BB,wWarpEntries+0x0D,0x00,$D3BC,wWarpEntries+0x0E,0,wWarpEntries+0x0D,wWarpEntries+0x0E,0x00,glitch,0,79,$D4BB,wSignCoords+0x0B,wSignCoords+0x0C
+208,$D3BD,wWarpEntries+0x0F,0x00,$D3BE,wWarpEntries+0x10,0,wWarpEntries+0x0F,wWarpEntries+0x10,0x00,glitch,0,80,$D4BD,wSignCoords+0x0D,wSignCoords+0x0E
+209,$D3BF,wWarpEntries+0x11,0x00,$D3C0,wWarpEntries+0x12,0,wWarpEntries+0x11,wWarpEntries+0x12,0x00,glitch,0,81,$D4BF,wSignCoords+0x0F,wSignCoords+0x10
+210,$D3C1,wWarpEntries+0x13,0x00,$D3C2,wWarpEntries+0x14,0,wWarpEntries+0x13,wWarpEntries+0x14,0x00,glitch,0,82,$D4C1,wSignCoords+0x11,wSignCoords+0x12
+211,$D3C3,wWarpEntries+0x15,0x00,$D3C4,wWarpEntries+0x16,0,wWarpEntries+0x15,wWarpEntries+0x16,0x00,glitch,0,83,$D4C3,wSignCoords+0x13,wSignCoords+0x14
+212,$D3C5,wWarpEntries+0x17,0x00,$D3C6,wWarpEntries+0x18,0,wWarpEntries+0x17,wWarpEntries+0x18,0x00,glitch,0,84,$D4C5,wSignCoords+0x15,wSignCoords+0x16
+213,$D3C7,wWarpEntries+0x19,0x00,$D3C8,wWarpEntries+0x1A,0,wWarpEntries+0x19,wWarpEntries+0x1A,0x00,glitch,0,85,$D4C7,wSignCoords+0x17,wSignCoords+0x18
+214,$D3C9,wWarpEntries+0x1B,0x00,$D3CA,wWarpEntries+0x1C,0,wWarpEntries+0x1B,wWarpEntries+0x1C,0x00,glitch,0,86,$D4C9,wSignCoords+0x19,wSignCoords+0x1A
+215,$D3CB,wWarpEntries+0x1D,0x00,$D3CC,wWarpEntries+0x1E,0,wWarpEntries+0x1D,wWarpEntries+0x1E,0x00,glitch,0,87,$D4CB,wSignCoords+0x1B,wSignCoords+0x1C
+216,$D3CD,wWarpEntries+0x1F,0x00,$D3CE,wWarpEntries+0x20,0,wWarpEntries+0x1F,wWarpEntries+0x20,0x00,glitch,0,88,$D4CD,wSignCoords+0x1D,wSignCoords+0x1E
+217,$D3CF,wWarpEntries+0x21,0x00,$D3D0,wWarpEntries+0x22,0,wWarpEntries+0x21,wWarpEntries+0x22,0x00,glitch,0,89,$D4CF,wSignCoords+0x1F,wSignTextIDs
+218,$D3D1,wWarpEntries+0x23,0x00,$D3D2,wWarpEntries+0x24,0,wWarpEntries+0x23,wWarpEntries+0x24,0x00,glitch,0,90,$D4D1,wSignTextIDs+0x01,wSignTextIDs+0x02
+219,$D3D3,wWarpEntries+0x25,0x00,$D3D4,wWarpEntries+0x26,0,wWarpEntries+0x25,wWarpEntries+0x26,0x00,glitch,0,91,$D4D3,wSignTextIDs+0x03,wSignTextIDs+0x04
+220,$D3D5,wWarpEntries+0x27,0x00,$D3D6,wWarpEntries+0x28,0,wWarpEntries+0x27,wWarpEntries+0x28,0x00,glitch,0,92,$D4D5,wSignTextIDs+0x05,wSignTextIDs+0x06
+221,$D3D7,wWarpEntries+0x29,0x00,$D3D8,wWarpEntries+0x2A,0,wWarpEntries+0x29,wWarpEntries+0x2A,0x00,glitch,0,93,$D4D7,wSignTextIDs+0x07,wSignTextIDs+0x08
+222,$D3D9,wWarpEntries+0x2B,0x00,$D3DA,wWarpEntries+0x2C,0,wWarpEntries+0x2B,wWarpEntries+0x2C,0x00,glitch,0,94,$D4D9,wSignTextIDs+0x09,wSignTextIDs+0x0A
+223,$D3DB,wWarpEntries+0x2D,0x00,$D3DC,wWarpEntries+0x2E,0,wWarpEntries+0x2D,wWarpEntries+0x2E,0x00,glitch,0,95,$D4DB,wSignTextIDs+0x0B,wSignTextIDs+0x0C
+224,$D3DD,wWarpEntries+0x2F,0x00,$D3DE,wWarpEntries+0x30,0,wWarpEntries+0x2F,wWarpEntries+0x30,0x00,glitch,0,96,$D4DD,wSignTextIDs+0x0D,wSignTextIDs+0x0E
+225,$D3DF,wWarpEntries+0x31,0x00,$D3E0,wWarpEntries+0x32,0,wWarpEntries+0x31,wWarpEntries+0x32,0x00,glitch,0,97,$D4DF,wSignTextIDs+0x0F,wNumSprites
+226,$D3E1,wWarpEntries+0x33,0x00,$D3E2,wWarpEntries+0x34,0,wWarpEntries+0x33,wWarpEntries+0x34,0x00,glitch,0,98,$D4E1,wYOffsetSinceLastSpecialWarp,wXOffsetSinceLastSpecialWarp
+227,$D3E3,wWarpEntries+0x35,0x00,$D3E4,wWarpEntries+0x36,0,wWarpEntries+0x35,wWarpEntries+0x36,0x00,glitch,0,99,$D4E3,wMapSpriteData,wMapSpriteData+0x01
+228,$D3E5,wWarpEntries+0x37,0x00,$D3E6,wWarpEntries+0x38,0,wWarpEntries+0x37,wWarpEntries+0x38,0x00,glitch,0,100,$D4E5,wMapSpriteData+0x02,wMapSpriteData+0x03
+229,$D3E7,wWarpEntries+0x39,0x00,$D3E8,wWarpEntries+0x3A,0,wWarpEntries+0x39,wWarpEntries+0x3A,0x00,glitch,0,101,$D4E7,wMapSpriteData+0x04,wMapSpriteData+0x05
+230,$D3E9,wWarpEntries+0x3B,0x00,$D3EA,wWarpEntries+0x3C,0,wWarpEntries+0x3B,wWarpEntries+0x3C,0x00,glitch,0,102,$D4E9,wMapSpriteData+0x06,wMapSpriteData+0x07
+231,$D3EB,wWarpEntries+0x3D,0x00,$D3EC,wWarpEntries+0x3E,0,wWarpEntries+0x3D,wWarpEntries+0x3E,0x00,glitch,0,103,$D4EB,wMapSpriteData+0x08,wMapSpriteData+0x09
+232,$D3ED,wWarpEntries+0x3F,0x00,$D3EE,wWarpEntries+0x40,0,wWarpEntries+0x3F,wWarpEntries+0x40,0x00,glitch,0,104,$D4ED,wMapSpriteData+0x0A,wMapSpriteData+0x0B
+233,$D3EF,wWarpEntries+0x41,0x00,$D3F0,wWarpEntries+0x42,0,wWarpEntries+0x41,wWarpEntries+0x42,0x00,glitch,0,105,$D4EF,wMapSpriteData+0x0C,wMapSpriteData+0x0D
+234,$D3F1,wWarpEntries+0x43,0x00,$D3F2,wWarpEntries+0x44,0,wWarpEntries+0x43,wWarpEntries+0x44,0x00,glitch,0,106,$D4F1,wMapSpriteData+0x0E,wMapSpriteData+0x0F
+235,$D3F3,wWarpEntries+0x45,0x00,$D3F4,wWarpEntries+0x46,0,wWarpEntries+0x45,wWarpEntries+0x46,0x00,glitch,0,107,$D4F3,wMapSpriteData+0x10,wMapSpriteData+0x11
+236,$D3F5,wWarpEntries+0x47,0x00,$D3F6,wWarpEntries+0x48,0,wWarpEntries+0x47,wWarpEntries+0x48,0x00,glitch,0,108,$D4F5,wMapSpriteData+0x12,wMapSpriteData+0x13
+237,$D3F7,wWarpEntries+0x49,0x00,$D3F8,wWarpEntries+0x4A,0,wWarpEntries+0x49,wWarpEntries+0x4A,0x00,glitch,0,109,$D4F7,wMapSpriteData+0x14,wMapSpriteData+0x15
+238,$D3F9,wWarpEntries+0x4B,0x00,$D3FA,wWarpEntries+0x4C,0,wWarpEntries+0x4B,wWarpEntries+0x4C,0x00,glitch,0,110,$D4F9,wMapSpriteData+0x16,wMapSpriteData+0x17
+239,$D3FB,wWarpEntries+0x4D,0x00,$D3FC,wWarpEntries+0x4E,0,wWarpEntries+0x4D,wWarpEntries+0x4E,0x00,glitch,0,111,$D4FB,wMapSpriteData+0x18,wMapSpriteData+0x19
+240,$D3FD,wWarpEntries+0x4F,0x00,$D3FE,wWarpEntries+0x50,0,wWarpEntries+0x4F,wWarpEntries+0x50,0x00,glitch,0,112,$D4FD,wMapSpriteData+0x1A,wMapSpriteData+0x1B
+241,$D3FF,wWarpEntries+0x51,0x00,$D400,wWarpEntries+0x52,0,wWarpEntries+0x51,wWarpEntries+0x52,0x00,glitch,0,113,$D4FF,wMapSpriteData+0x1C,wMapSpriteData+0x1D
+242,$D401,wWarpEntries+0x53,0x00,$D402,wWarpEntries+0x54,0,wWarpEntries+0x53,wWarpEntries+0x54,0x00,glitch,0,114,$D501,wMapSpriteData+0x1E,wMapSpriteData+0x1F
+243,$D403,wWarpEntries+0x55,0x00,$D404,wWarpEntries+0x56,0,wWarpEntries+0x55,wWarpEntries+0x56,0x00,glitch,0,115,$D503,wMapSpriteExtraData,wMapSpriteExtraData+0x01
+244,$D405,wWarpEntries+0x57,0x00,$D406,wWarpEntries+0x58,0,wWarpEntries+0x57,wWarpEntries+0x58,0x00,glitch,0,116,$D505,wMapSpriteExtraData+0x02,wMapSpriteExtraData+0x03
+245,$D407,wWarpEntries+0x59,0x00,$D408,wWarpEntries+0x5A,0,wWarpEntries+0x59,wWarpEntries+0x5A,0x00,glitch,0,117,$D507,wMapSpriteExtraData+0x04,wMapSpriteExtraData+0x05
+246,$D409,wWarpEntries+0x5B,0x00,$D40A,wWarpEntries+0x5C,0,wWarpEntries+0x5B,wWarpEntries+0x5C,0x00,glitch,0,118,$D509,wMapSpriteExtraData+0x06,wMapSpriteExtraData+0x07
+247,$D40B,wWarpEntries+0x5D,0x00,$D40C,wWarpEntries+0x5E,0,wWarpEntries+0x5D,wWarpEntries+0x5E,0x00,glitch,0,119,$D50B,wMapSpriteExtraData+0x08,wMapSpriteExtraData+0x09
+248,$D40D,wWarpEntries+0x5F,0x00,$D40E,wWarpEntries+0x60,0,wWarpEntries+0x5F,wWarpEntries+0x60,0x00,glitch,0,120,$D50D,wMapSpriteExtraData+0x0A,wMapSpriteExtraData+0x0B
+249,$D40F,wWarpEntries+0x61,0x00,$D410,wWarpEntries+0x62,0,wWarpEntries+0x61,wWarpEntries+0x62,0x00,glitch,0,121,$D50F,wMapSpriteExtraData+0x0C,wMapSpriteExtraData+0x0D
+250,$D411,wWarpEntries+0x63,0x00,$D412,wWarpEntries+0x64,0,wWarpEntries+0x63,wWarpEntries+0x64,0x00,glitch,0,122,$D511,wMapSpriteExtraData+0x0E,wMapSpriteExtraData+0x0F
+251,$D413,wWarpEntries+0x65,0x00,$D414,wWarpEntries+0x66,0,wWarpEntries+0x65,wWarpEntries+0x66,0x00,glitch,0,123,$D513,wMapSpriteExtraData+0x10,wMapSpriteExtraData+0x11
+252,$D415,wWarpEntries+0x67,0x00,$D416,wWarpEntries+0x68,0,wWarpEntries+0x67,wWarpEntries+0x68,0x00,glitch,0,124,$D515,wMapSpriteExtraData+0x12,wMapSpriteExtraData+0x13
+253,$D417,wWarpEntries+0x69,0x00,$D418,wWarpEntries+0x6A,0,wWarpEntries+0x69,wWarpEntries+0x6A,0x00,glitch,0,125,$D517,wMapSpriteExtraData+0x14,wMapSpriteExtraData+0x15
+254,$D419,wWarpEntries+0x6B,0x00,$D41A,wWarpEntries+0x6C,0,wWarpEntries+0x6B,wWarpEntries+0x6C,0x00,glitch,0,126,$D519,wMapSpriteExtraData+0x16,wMapSpriteExtraData+0x17

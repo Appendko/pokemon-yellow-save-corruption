@@ -1,0 +1,3 @@
+pyboy>=2,<3
+pytest>=8
+pillow>=10

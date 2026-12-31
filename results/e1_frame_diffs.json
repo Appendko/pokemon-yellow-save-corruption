@@ -1,0 +1,48 @@
+[
+  {
+    "offset": 26,
+    "category": "5a",
+    "changed_bytes_by_section": {
+      "bank1:sGameData/sPlayerName": 11,
+      "bank1:sMainData": 1409
+    }
+  },
+  {
+    "offset": 27,
+    "category": "5a",
+    "changed_bytes_by_section": {
+      "bank1:sMainData": 504,
+      "bank1:sSpriteData": 495,
+      "bank1:sCurBoxData": 186
+    }
+  },
+  {
+    "offset": 28,
+    "category": "5a",
+    "changed_bytes_by_section": {
+      "bank1:sCurBoxData": 935,
+      "bank1:sTileAnimations": 1
+    }
+  },
+  {
+    "offset": 31,
+    "category": "5c",
+    "changed_bytes_by_section": {
+      "bank1:sGameDataEnd/sMainDataCheckSum": 1
+    }
+  },
+  {
+    "offset": 35,
+    "category": "5a",
+    "changed_bytes_by_section": {
+      "bank1:sPartyData": 403
+    }
+  },
+  {
+    "offset": 38,
+    "category": "5b",
+    "changed_bytes_by_section": {
+      "bank1:sGameDataEnd/sMainDataCheckSum": 1
+    }
+  }
+]

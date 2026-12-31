@@ -1,0 +1,215 @@
+{
+  "state_5c": {
+    "wPartyCount": "0xFF",
+    "wPartySpecies[0:7]": "ff ff ff ff ff ff ff",
+    "wNumBagItems": "0x00",
+    "wBagItems[0:6]": "ff 00 00 00 00 00",
+    "dex_seen": 0,
+    "dex_owned": 0,
+    "wPokedexSeen": "00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00",
+    "wPokedexOwned": "00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00",
+    "wPlayerMoney": "00 30 00",
+    "wCurMap": "0x25"
+  },
+  "party_slot_overlaps": {
+    "slot6": {
+      "species": {
+        "range": "$D169-$D169",
+        "first": "wPartySpecies+0x06",
+        "last": "wPartySpecies+0x06",
+        "vars": [
+          "wPartySpecies"
+        ]
+      },
+      "struct": {
+        "range": "$D272-$D29D",
+        "first": "wPartyMon1OT",
+        "last": "wPartyMon4OT+0x0A",
+        "vars": [
+          "wPartyMon1OT",
+          "wPartyMon2OT",
+          "wPartyMon3OT",
+          "wPartyMon4OT"
+        ]
+      },
+      "ot": {
+        "range": "$D2B4-$D2BE",
+        "first": "wPartyMon1Nick",
+        "last": "wPartyMon1Nick+0x0A",
+        "vars": [
+          "wPartyMon1Nick"
+        ]
+      },
+      "nick": {
+        "range": "$D2F6-$D300",
+        "first": "wPokedexOwned",
+        "last": "wPokedexOwned+0x0A",
+        "vars": [
+          "wPokedexOwned"
+        ]
+      }
+    },
+    "slot7": {
+      "species": {
+        "range": "$D16A-$D16A",
+        "first": "wPartyMon1",
+        "last": "wPartyMon1",
+        "vars": [
+          "wPartyMon1"
+        ]
+      },
+      "struct": {
+        "range": "$D29E-$D2C9",
+        "first": "wPartyMon5OT",
+        "last": "wPartyMon2Nick+0x0A",
+        "vars": [
+          "wPartyMon5OT",
+          "wPartyMon6OT",
+          "wPartyMon1Nick",
+          "wPartyMon2Nick"
+        ]
+      },
+      "ot": {
+        "range": "$D2BF-$D2C9",
+        "first": "wPartyMon2Nick",
+        "last": "wPartyMon2Nick+0x0A",
+        "vars": [
+          "wPartyMon2Nick"
+        ]
+      },
+      "nick": {
+        "range": "$D301-$D30B",
+        "first": "wPokedexOwned+0x0B",
+        "last": "wPokedexSeen+0x02",
+        "vars": [
+          "wPokedexOwned",
+          "wPokedexSeen"
+        ]
+      }
+    },
+    "slot8": {
+      "species": {
+        "range": "$D16B-$D16B",
+        "first": "wPartyMon1HP",
+        "last": "wPartyMon1HP",
+        "vars": [
+          "wPartyMon1HP"
+        ]
+      },
+      "struct": {
+        "range": "$D2CA-$D2F5",
+        "first": "wPartyMon3Nick",
+        "last": "wPartyMon6Nick+0x0A",
+        "vars": [
+          "wPartyMon3Nick",
+          "wPartyMon4Nick",
+          "wPartyMon5Nick",
+          "wPartyMon6Nick"
+        ]
+      },
+      "ot": {
+        "range": "$D2CA-$D2D4",
+        "first": "wPartyMon3Nick",
+        "last": "wPartyMon3Nick+0x0A",
+        "vars": [
+          "wPartyMon3Nick"
+        ]
+      },
+      "nick": {
+        "range": "$D30C-$D316",
+        "first": "wPokedexSeen+0x03",
+        "last": "wPokedexSeen+0x0D",
+        "vars": [
+          "wPokedexSeen"
+        ]
+      }
+    },
+    "slot9": {
+      "species": {
+        "range": "$D16C-$D16C",
+        "first": "wPartyMon1HP+0x01",
+        "last": "wPartyMon1HP+0x01",
+        "vars": [
+          "wPartyMon1HP"
+        ]
+      },
+      "struct": {
+        "range": "$D2F6-$D321",
+        "first": "wPokedexOwned",
+        "last": "wBagItems+0x04",
+        "vars": [
+          "wPokedexOwned",
+          "wPokedexSeen",
+          "wNumBagItems",
+          "wBagItems"
+        ]
+      },
+      "ot": {
+        "range": "$D2D5-$D2DF",
+        "first": "wPartyMon4Nick",
+        "last": "wPartyMon4Nick+0x0A",
+        "vars": [
+          "wPartyMon4Nick"
+        ]
+      },
+      "nick": {
+        "range": "$D317-$D321",
+        "first": "wPokedexSeen+0x0E",
+        "last": "wBagItems+0x04",
+        "vars": [
+          "wPokedexSeen",
+          "wNumBagItems",
+          "wBagItems"
+        ]
+      }
+    },
+    "slot10": {
+      "species": {
+        "range": "$D16D-$D16D",
+        "first": "wPartyMon1BoxLevel",
+        "last": "wPartyMon1BoxLevel",
+        "vars": [
+          "wPartyMon1BoxLevel"
+        ]
+      },
+      "struct": {
+        "range": "$D322-$D34D",
+        "first": "wBagItems+0x05",
+        "last": "wRivalName+0x04",
+        "vars": [
+          "wBagItems",
+          "wPlayerMoney",
+          "wRivalName"
+        ]
+      },
+      "ot": {
+        "range": "$D2E0-$D2EA",
+        "first": "wPartyMon5Nick",
+        "last": "wPartyMon5Nick+0x0A",
+        "vars": [
+          "wPartyMon5Nick"
+        ]
+      },
+      "nick": {
+        "range": "$D322-$D32C",
+        "first": "wBagItems+0x05",
+        "last": "wBagItems+0x0F",
+        "vars": [
+          "wBagItems"
+        ]
+      }
+    }
+  },
+  "after_swap_6a": {
+    "wPartyCount": "0xFF",
+    "wPartySpecies[0:7]": "ff ff ff ff ff ff ff",
+    "wNumBagItems": "0xFF",
+    "wBagItems[0:6]": "ff ff ff ff ff 00",
+    "dex_seen": 152,
+    "dex_owned": 152,
+    "wPokedexSeen": "ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff",
+    "wPokedexOwned": "ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff",
+    "wPlayerMoney": "00 30 00",
+    "wCurMap": "0x25"
+  }
+}

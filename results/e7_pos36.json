@@ -1,0 +1,630 @@
+{
+ "note": "Scratch run (not an experiments/ script): e7_real_before_save (RedsHouse1F at stairs (7,1)) -> G.walk_to(3,6,'yx') -> save_and_cut(31) -> 5c -> CONTINUE -> E7.party_visit(ONE_VISIT) -> bag rows 1-36 via E6.look_rows -> E6.bag_route(swap 22<->35, toss 9) -> one step down onto door mat (3,7) -> Hall of Fame. Same game (same wPlayerID) as e7_real. Real inputs only, no memory writes. Bag rows 1-based; values are the WRAM bytes after the party visit.",
+ "save_point": {
+  "map": "0x25 REDS_HOUSE_1F",
+  "x": 3,
+  "y": 6,
+  "wCurrentTileBlockMapViewPointer": "12 c7 (= $C712)",
+  "wYBlockCoord": 0,
+  "wXBlockCoord": 1
+ },
+ "cut": {
+  "offset": 31,
+  "category": "5c"
+ },
+ "after_party": {
+  "owned": 88,
+  "seen": 128,
+  "wNumBagItems": "0xff"
+ },
+ "bag_rows_1_36": [
+  {
+   "row": 1,
+   "addr": "$D31D",
+   "name_text": "CANCEL",
+   "qty_text": "",
+   "name_tiles": "82 80 8d 82 84 8b 7f 7f 7f 7f 7f 7f 7f",
+   "qty_tiles": "7f 7f 7f 7f",
+   "id": "FF",
+   "qty": "FF",
+   "id_var": "wBagItems",
+   "qty_var": "wBagItems+0x01",
+   "rom_item_name": "(end 0xFF)",
+   "prompts": 0
+  },
+  {
+   "row": 2,
+   "addr": "$D31F",
+   "name_text": "",
+   "qty_text": "",
+   "name_tiles": "7f 7f 7f 7f 7f 7f 7f 7f 7f 7f 7f 7f 7f",
+   "qty_tiles": "7f 7f 7f 7f",
+   "id": "FF",
+   "qty": "FF",
+   "id_var": "wBagItems+0x02",
+   "qty_var": "wBagItems+0x03",
+   "rom_item_name": "(end 0xFF)",
+   "prompts": 0
+  },
+  {
+   "row": 3,
+   "addr": "$D321",
+   "name_text": "",
+   "qty_text": "",
+   "name_tiles": "7f 7f 7f 7f 7f 7f 7f 7f 7f 7f 7f 7f 7f",
+   "qty_tiles": "7f 7f 7f 7f",
+   "id": "FF",
+   "qty": "00",
+   "id_var": "wBagItems+0x04",
+   "qty_var": "wBagItems+0x05",
+   "rom_item_name": "(end 0xFF)",
+   "prompts": 0
+  },
+  {
+   "row": 4,
+   "addr": "$D323",
+   "name_text": "",
+   "qty_text": "",
+   "name_tiles": "7f 7f 7f 7f 7f 7f 7f 7f 7f 7f 7f 7f 7f",
+   "qty_tiles": "7f 7f 7f 7f",
+   "id": "00",
+   "qty": "00",
+   "id_var": "wBagItems+0x06",
+   "qty_var": "wBagItems+0x07",
+   "rom_item_name": "glitch",
+   "prompts": 0
+  },
+  {
+   "row": 5,
+   "addr": "$D325",
+   "name_text": "",
+   "qty_text": "",
+   "name_tiles": "7f 7f 7f 7f 7f 7f 7f 7f 7f 7f 7f 7f 7f",
+   "qty_tiles": "7f 7f 7f 7f",
+   "id": "00",
+   "qty": "00",
+   "id_var": "wBagItems+0x08",
+   "qty_var": "wBagItems+0x09",
+   "rom_item_name": "glitch",
+   "prompts": 0
+  },
+  {
+   "row": 6,
+   "addr": "$D327",
+   "name_text": "<17>×<43><2A>",
+   "qty_text": "× 0",
+   "name_tiles": "17 f1 43 2a 7f 7f 7f 7f 7f 7f 7f 7f 7f",
+   "qty_tiles": "f1 7f f6 7f",
+   "id": "00",
+   "qty": "00",
+   "id_var": "wBagItems+0x0A",
+   "qty_var": "wBagItems+0x0B",
+   "rom_item_name": "glitch",
+   "prompts": 0
+  },
+  {
+   "row": 7,
+   "addr": "$D329",
+   "name_text": "<17>×<43><2A>",
+   "qty_text": "× 0",
+   "name_tiles": "17 f1 43 2a 7f 7f 7f 7f 7f 7f 7f 7f 7f",
+   "qty_tiles": "f1 7f f6 7f",
+   "id": "00",
+   "qty": "00",
+   "id_var": "wBagItems+0x0C",
+   "qty_var": "wBagItems+0x0D",
+   "rom_item_name": "glitch",
+   "prompts": 0
+  },
+  {
+   "row": 8,
+   "addr": "$D32B",
+   "name_text": "<17>×<43><2A>",
+   "qty_text": "× 0",
+   "name_tiles": "17 f1 43 2a 7f 7f 7f 7f 7f 7f 7f 7f 7f",
+   "qty_tiles": "f1 7f f6 7f",
+   "id": "00",
+   "qty": "00",
+   "id_var": "wBagItems+0x0E",
+   "qty_var": "wBagItems+0x0F",
+   "rom_item_name": "glitch",
+   "prompts": 0
+  },
+  {
+   "row": 9,
+   "addr": "$D32D",
+   "name_text": "<17>×<43><2A>",
+   "qty_text": "× 0",
+   "name_tiles": "17 f1 43 2a 7f 7f 7f 7f 7f 7f 7f 7f 7f",
+   "qty_tiles": "f1 7f f6 7f",
+   "id": "00",
+   "qty": "00",
+   "id_var": "wBagItems+0x10",
+   "qty_var": "wBagItems+0x11",
+   "rom_item_name": "glitch",
+   "prompts": 0
+  },
+  {
+   "row": 10,
+   "addr": "$D32F",
+   "name_text": "<17>×<43><2A>",
+   "qty_text": "× 0",
+   "name_tiles": "17 f1 43 2a 7f 7f 7f 7f 7f 7f 7f 7f 7f",
+   "qty_tiles": "f1 7f f6 7f",
+   "id": "00",
+   "qty": "00",
+   "id_var": "wBagItems+0x12",
+   "qty_var": "wBagItems+0x13",
+   "rom_item_name": "glitch",
+   "prompts": 0
+  },
+  {
+   "row": 11,
+   "addr": "$D331",
+   "name_text": "<17>×<43><2A>",
+   "qty_text": "× 0",
+   "name_tiles": "17 f1 43 2a 7f 7f 7f 7f 7f 7f 7f 7f 7f",
+   "qty_tiles": "f1 7f f6 7f",
+   "id": "00",
+   "qty": "00",
+   "id_var": "wBagItems+0x14",
+   "qty_var": "wBagItems+0x15",
+   "rom_item_name": "glitch",
+   "prompts": 0
+  },
+  {
+   "row": 12,
+   "addr": "$D333",
+   "name_text": "<17>×<43><2A>",
+   "qty_text": "× 0",
+   "name_tiles": "17 f1 43 2a 7f 7f 7f 7f 7f 7f 7f 7f 7f",
+   "qty_tiles": "f1 7f f6 7f",
+   "id": "00",
+   "qty": "00",
+   "id_var": "wBagItems+0x16",
+   "qty_var": "wBagItems+0x17",
+   "rom_item_name": "glitch",
+   "prompts": 0
+  },
+  {
+   "row": 13,
+   "addr": "$D335",
+   "name_text": "<17>×<43><2A>",
+   "qty_text": "× 0",
+   "name_tiles": "17 f1 43 2a 7f 7f 7f 7f 7f 7f 7f 7f 7f",
+   "qty_tiles": "f1 7f f6 7f",
+   "id": "00",
+   "qty": "00",
+   "id_var": "wBagItems+0x18",
+   "qty_var": "wBagItems+0x19",
+   "rom_item_name": "glitch",
+   "prompts": 0
+  },
+  {
+   "row": 14,
+   "addr": "$D337",
+   "name_text": "<17>×<43><2A>",
+   "qty_text": "× 0",
+   "name_tiles": "17 f1 43 2a 7f 7f 7f 7f 7f 7f 7f 7f 7f",
+   "qty_tiles": "f1 7f f6 7f",
+   "id": "00",
+   "qty": "00",
+   "id_var": "wBagItems+0x1A",
+   "qty_var": "wBagItems+0x1B",
+   "rom_item_name": "glitch",
+   "prompts": 0
+  },
+  {
+   "row": 15,
+   "addr": "$D339",
+   "name_text": "<17>×<43><2A>",
+   "qty_text": "× 0",
+   "name_tiles": "17 f1 43 2a 7f 7f 7f 7f 7f 7f 7f 7f 7f",
+   "qty_tiles": "f1 7f f6 7f",
+   "id": "00",
+   "qty": "00",
+   "id_var": "wBagItems+0x1C",
+   "qty_var": "wBagItems+0x1D",
+   "rom_item_name": "glitch",
+   "prompts": 0
+  },
+  {
+   "row": 16,
+   "addr": "$D33B",
+   "name_text": "<17>×<43><2A>",
+   "qty_text": "× 0",
+   "name_tiles": "17 f1 43 2a 7f 7f 7f 7f 7f 7f 7f 7f 7f",
+   "qty_tiles": "f1 7f f6 7f",
+   "id": "00",
+   "qty": "00",
+   "id_var": "wBagItems+0x1E",
+   "qty_var": "wBagItems+0x1F",
+   "rom_item_name": "glitch",
+   "prompts": 0
+  },
+  {
+   "row": 17,
+   "addr": "$D33D",
+   "name_text": "<17>×<43><2A>",
+   "qty_text": "× 0",
+   "name_tiles": "17 f1 43 2a 7f 7f 7f 7f 7f 7f 7f 7f 7f",
+   "qty_tiles": "f1 7f f6 7f",
+   "id": "00",
+   "qty": "00",
+   "id_var": "wBagItems+0x20",
+   "qty_var": "wBagItems+0x21",
+   "rom_item_name": "glitch",
+   "prompts": 0
+  },
+  {
+   "row": 18,
+   "addr": "$D33F",
+   "name_text": "<17>×<43><2A>",
+   "qty_text": "× 0",
+   "name_tiles": "17 f1 43 2a 7f 7f 7f 7f 7f 7f 7f 7f 7f",
+   "qty_tiles": "f1 7f f6 7f",
+   "id": "00",
+   "qty": "00",
+   "id_var": "wBagItems+0x22",
+   "qty_var": "wBagItems+0x23",
+   "rom_item_name": "glitch",
+   "prompts": 0
+  },
+  {
+   "row": 19,
+   "addr": "$D341",
+   "name_text": "<17>×<43><2A>",
+   "qty_text": "× 0",
+   "name_tiles": "17 f1 43 2a 7f 7f 7f 7f 7f 7f 7f 7f 7f",
+   "qty_tiles": "f1 7f f6 7f",
+   "id": "00",
+   "qty": "00",
+   "id_var": "wBagItems+0x24",
+   "qty_var": "wBagItems+0x25",
+   "rom_item_name": "glitch",
+   "prompts": 0
+  },
+  {
+   "row": 20,
+   "addr": "$D343",
+   "name_text": "<17>×<43><2A>",
+   "qty_text": "× 0",
+   "name_tiles": "17 f1 43 2a 7f 7f 7f 7f 7f 7f 7f 7f 7f",
+   "qty_tiles": "f1 7f f6 7f",
+   "id": "00",
+   "qty": "00",
+   "id_var": "wBagItems+0x26",
+   "qty_var": "wBagItems+0x27",
+   "rom_item_name": "glitch",
+   "prompts": 0
+  },
+  {
+   "row": 21,
+   "addr": "$D345",
+   "name_text": "<17>×<43><2A>",
+   "qty_text": "× 0",
+   "name_tiles": "17 f1 43 2a 7f 7f 7f 7f 7f 7f 7f 7f 7f",
+   "qty_tiles": "f1 7f f6 7f",
+   "id": "00",
+   "qty": "00",
+   "id_var": "wBagItems+0x28",
+   "qty_var": "wPlayerMoney",
+   "rom_item_name": "glitch",
+   "prompts": 0
+  },
+  {
+   "row": 22,
+   "addr": "$D347",
+   "name_text": "CARD KEY",
+   "qty_text": "",
+   "name_tiles": "82 80 91 83 7f 8a 84 98 7f 7f 7f 7f 7f",
+   "qty_tiles": "7f 7f 7f 7f",
+   "id": "30",
+   "qty": "00",
+   "id_var": "wPlayerMoney+0x01",
+   "qty_var": "wPlayerMoney+0x02",
+   "rom_item_name": "CARD KEY",
+   "prompts": 0
+  },
+  {
+   "row": 23,
+   "addr": "$D349",
+   "name_text": "TM30",
+   "qty_text": "×<02>7",
+   "name_tiles": "93 8c f9 f6 7f 7f 7f 7f 7f 7f 7f 7f 7f",
+   "qty_tiles": "f1 02 fd 7f",
+   "id": "E6",
+   "qty": "7F",
+   "id_var": "wRivalName",
+   "qty_var": "wRivalName+0x01",
+   "rom_item_name": "TM30",
+   "prompts": 0
+  },
+  {
+   "row": 24,
+   "addr": "$D34B",
+   "name_text": "ETHER",
+   "qty_text": "× 0",
+   "name_tiles": "84 93 87 84 91 7f 7f 7f 7f 7f 7f 7f 7f",
+   "qty_tiles": "f1 7f f6 7f",
+   "id": "50",
+   "qty": "00",
+   "id_var": "wRivalName+0x02",
+   "qty_var": "wRivalName+0x03",
+   "rom_item_name": "ETHER",
+   "prompts": 0
+  },
+  {
+   "row": 25,
+   "addr": "$D34D",
+   "name_text": "<17>×<43><2A>",
+   "qty_text": "× 0",
+   "name_tiles": "17 f1 43 2a 7f 7f 7f 7f 7f 7f 7f 7f 7f",
+   "qty_tiles": "f1 7f f6 7f",
+   "id": "00",
+   "qty": "00",
+   "id_var": "wRivalName+0x04",
+   "qty_var": "wRivalName+0x05",
+   "rom_item_name": "glitch",
+   "prompts": 0
+  },
+  {
+   "row": 26,
+   "addr": "$D34F",
+   "name_text": "<17>×<43><2A>",
+   "qty_text": "× 0",
+   "name_tiles": "17 f1 43 2a 7f 7f 7f 7f 7f 7f 7f 7f 7f",
+   "qty_tiles": "f1 7f f6 7f",
+   "id": "00",
+   "qty": "00",
+   "id_var": "wRivalName+0x06",
+   "qty_var": "wRivalName+0x07",
+   "rom_item_name": "glitch",
+   "prompts": 0
+  },
+  {
+   "row": 27,
+   "addr": "$D351",
+   "name_text": "<17>×<43><2A>",
+   "qty_text": "× 0",
+   "name_tiles": "17 f1 43 2a 7f 7f 7f 7f 7f 7f 7f 7f 7f",
+   "qty_tiles": "f1 7f f6 7f",
+   "id": "00",
+   "qty": "00",
+   "id_var": "wRivalName+0x08",
+   "qty_var": "wRivalName+0x09",
+   "rom_item_name": "glitch",
+   "prompts": 0
+  },
+  {
+   "row": 28,
+   "addr": "$D353",
+   "name_text": "<17>×<43><2A>",
+   "qty_text": "× 1",
+   "name_tiles": "17 f1 43 2a 7f 7f 7f 7f 7f 7f 7f 7f 7f",
+   "qty_tiles": "f1 7f f7 7f",
+   "id": "00",
+   "qty": "01",
+   "id_var": "wRivalName+0x0A",
+   "qty_var": "wOptions",
+   "rom_item_name": "glitch",
+   "prompts": 0
+  },
+  {
+   "row": 29,
+   "addr": "$D355",
+   "name_text": "<17>×<43><2A>",
+   "qty_text": "× 0",
+   "name_tiles": "17 f1 43 2a 7f 7f 7f 7f 7f 7f 7f 7f 7f",
+   "qty_tiles": "f1 7f f6 7f",
+   "id": "00",
+   "qty": "00",
+   "id_var": "wObtainedBadges",
+   "qty_var": "wUnusedObtainedBadges",
+   "rom_item_name": "glitch",
+   "prompts": 0
+  },
+  {
+   "row": 30,
+   "addr": "$D357",
+   "name_text": "MASTER BALL",
+   "qty_text": "×76",
+   "name_tiles": "8c 80 92 93 84 91 7f 81 80 8b 8b 7f 7f",
+   "qty_tiles": "f1 fd fc 7f",
+   "id": "01",
+   "qty": "4C",
+   "id_var": "wLetterPrintingDelayFlags",
+   "qty_var": "wPlayerID",
+   "rom_item_name": "MASTER BALL",
+   "prompts": 0
+  },
+  {
+   "row": 31,
+   "addr": "$D359",
+   "name_text": "TM22",
+   "qty_text": "×<08>6",
+   "name_tiles": "93 8c f8 f8 7f 7f 7f 7f 7f 7f 7f 7f 7f",
+   "qty_tiles": "f1 08 fc 7f",
+   "id": "DE",
+   "qty": "BA",
+   "id_var": "wPlayerID+0x01",
+   "qty_var": "wMapMusicSoundID",
+   "rom_item_name": "TM22",
+   "prompts": 0
+  },
+  {
+   "row": 32,
+   "addr": "$D35B",
+   "name_text": "ULTRA BALL",
+   "qty_text": "× 0",
+   "name_tiles": "94 8b 93 91 80 7f 81 80 8b 8b 7f 7f 7f",
+   "qty_tiles": "f1 7f f6 7f",
+   "id": "02",
+   "qty": "00",
+   "id_var": "wMapMusicROMBank",
+   "qty_var": "wMapPalOffset",
+   "rom_item_name": "ULTRA BALL",
+   "prompts": 0
+  },
+  {
+   "row": 33,
+   "addr": "$D35D",
+   "name_text": "IRON",
+   "qty_text": "×18",
+   "name_tiles": "88 91 8e 8d 7f 7f 7f 7f 7f 7f 7f 7f 7f",
+   "qty_tiles": "f1 f7 fe 7f",
+   "id": "25",
+   "qty": "12",
+   "id_var": "wCurMap",
+   "qty_var": "wCurrentTileBlockMapViewPointer",
+   "rom_item_name": "IRON",
+   "prompts": 0
+  },
+  {
+   "row": 34,
+   "addr": "$D35F",
+   "name_text": "HM04",
+   "qty_text": "",
+   "name_tiles": "87 8c f6 fa 7f 7f 7f 7f 7f 7f 7f 7f 7f",
+   "qty_tiles": "7f 7f 7f 7f",
+   "id": "C7",
+   "qty": "06",
+   "id_var": "wCurrentTileBlockMapViewPointer+0x01",
+   "qty_var": "wYCoord",
+   "rom_item_name": "HM04",
+   "prompts": 0
+  },
+  {
+   "row": 35,
+   "addr": "$D361",
+   "name_text": "GREAT BALL",
+   "qty_text": "× 0",
+   "name_tiles": "86 91 84 80 93 7f 81 80 8b 8b 7f 7f 7f",
+   "qty_tiles": "f1 7f f6 7f",
+   "id": "03",
+   "qty": "00",
+   "id_var": "wXCoord",
+   "qty_var": "wYBlockCoord",
+   "rom_item_name": "GREAT BALL",
+   "prompts": 0
+  },
+  {
+   "row": 36,
+   "addr": "$D363",
+   "name_text": "MASTER BALL",
+   "qty_text": "× 0",
+   "name_tiles": "8c 80 92 93 84 91 7f 81 80 8b 8b 7f 7f",
+   "qty_tiles": "f1 7f f6 7f",
+   "id": "01",
+   "qty": "00",
+   "id_var": "wXBlockCoord",
+   "qty_var": "wLastMap",
+   "rom_item_name": "MASTER BALL",
+   "prompts": 0
+  }
+ ],
+ "bag_route": {
+  "bag_rows_before": [
+   [
+    21,
+    "<17>×<43><2A>",
+    "× 0"
+   ],
+   [
+    22,
+    "CARD KEY",
+    ""
+   ],
+   [
+    23,
+    "TM30",
+    "×<02>7"
+   ],
+   [
+    24,
+    "ETHER",
+    "× 0"
+   ],
+   [
+    25,
+    "<17>×<43><2A>",
+    "× 0"
+   ],
+   [
+    26,
+    "<17>×<43><2A>",
+    "× 0"
+   ],
+   [
+    34,
+    "HM04",
+    ""
+   ],
+   [
+    35,
+    "GREAT BALL",
+    "× 0"
+   ],
+   [
+    36,
+    "MASTER BALL",
+    "× 0"
+   ],
+   [
+    37,
+    "<17>×<43><2A>",
+    "× 1"
+   ],
+   [
+    38,
+    "POKé BALL",
+    "× 4"
+   ],
+   [
+    39,
+    "ITEMFINDER",
+    ""
+   ]
+  ],
+  "bag_rows_after": [
+   [
+    23,
+    "MASTER BALL",
+    "× 0"
+   ],
+   [
+    36,
+    "TM30",
+    "×<02>7"
+   ]
+  ],
+  "toss": {
+   "tossable": true
+  },
+  "after_close_ok": true,
+  "wLastMap": "0x76"
+ },
+ "door": {
+  "how": "one step down from (3,6) onto the door mat (3,7)",
+  "map_after": "0x76 HALL_OF_FAME"
+ },
+ "hof": {
+  "screen": [
+   "PLAY TIME 0:01",
+   "MONEY 3000",
+   "POKeDEX Seen:128 Owned:88",
+   "Do you like to collect things?"
+  ],
+  "error_text": false
+ },
+ "screenshots": [
+  "results/e7_pos36_standing.png",
+  "results/e7_pos36_before_row022.png",
+  "results/e7_pos36_before_row035.png",
+  "results/e7_pos36_after_swap.png",
+  "results/e7_pos36_chooser.png",
+  "results/e7_pos36_after_toss.png",
+  "results/e7_pos36_after_door.png",
+  "results/e7_pos36_rating.png"
+ ]
+}

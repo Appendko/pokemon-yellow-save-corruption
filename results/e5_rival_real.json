@@ -1,0 +1,937 @@
+{
+  "simulation": false,
+  "rival": "GARY",
+  "pair": [
+    7,
+    14
+  ],
+  "steps": {
+    "boot_after_delete": "new_only",
+    "after_new_game": {
+      "wPlayerName": "YELLOW",
+      "wRivalName": "86 80 91 98 50 89 8e 87 8d 50 50",
+      "wRivalName_text": "GARY",
+      "expected_buffer": "86 80 91 98 50 89 8e 87 8d 50 50",
+      "wPlayerID": "4c de"
+    },
+    "save_cut": [
+      {
+        "offset": 31,
+        "category": "5c"
+      }
+    ],
+    "state_5c": {
+      "boot": "continue",
+      "wPartyCount": "0xFF",
+      "wRivalName": "86 80 91 98 50 89 8e 87 8d 50 50",
+      "wRivalName_text": "GARY"
+    },
+    "bag_rows_before_swap": {
+      "thing": {
+        "display_slot": 30,
+        "name_text": "TM22",
+        "qty_text": "×<08>6",
+        "effective_id": "0xDE",
+        "effective_qty": 186,
+        "effective_qty_var": "wMapMusicSoundID"
+      },
+      "target": {
+        "display_slot": 35,
+        "name_text": "MASTER BALL",
+        "qty_text": "× 0",
+        "effective_id": "0x01",
+        "effective_qty": 0,
+        "effective_qty_var": "wLastMap"
+      }
+    },
+    "toss": {
+      "list_index": 35,
+      "id_before": "0xDE",
+      "qty_before": 186,
+      "qty_after": 118,
+      "qty_addr": "$D364",
+      "error": null,
+      "chooser_at_n": {
+        "wItemQuantity": 68,
+        "wMaxItemQuantity": 186,
+        "tiles_15_10": "7c f1 fc fe",
+        "text": "<7C>×68"
+      }
+    },
+    "chain_log": [
+      "open_party",
+      "swap_party(1,10)  [notes: #2 <-> #11]",
+      "swap_party(9,7)  [notes: #10 <-> #8]",
+      "close_menus",
+      "open_bag",
+      "swap_items(30,35)",
+      "toss 68 at 35"
+    ],
+    "before_door": {
+      "wPartyCount": "0xFF",
+      "wNumBagItems": "0xFF",
+      "dex_seen": 152,
+      "dex_owned": 152,
+      "wCurMap": "0x25",
+      "wLastMap": "0x76",
+      "wCurMapTileset": "0x01",
+      "wXCoord": 7,
+      "wYCoord": 1,
+      "wNumberOfWarps": 3,
+      "wWarpEntries[0:12]": "07 02 00 ff 07 03 00 ff 01 07 00 26",
+      "wDestinationWarpID": "0x02",
+      "wPalPacket+1": "0x00",
+      "wDefaultPaletteCommand": "0x09",
+      "wOnSGB": 1,
+      "wRivalName": "ff ff ff ff ff 89 8e 87 8d 50 50",
+      "owned": 152
+    }
+  },
+  "prediction": {
+    "a": 7,
+    "b": 14,
+    "owned": 108,
+    "seen": 44,
+    "owned_bytes": "ff ff ff ff ff ff ff ff ff ff ff 89 8e 87 8d 50 50 01 00",
+    "critical_changed": [],
+    "echo_ram": false,
+    "cursor_addrs": {
+      "7": "$C4CC",
+      "14": "$C5E4"
+    },
+    "cursor_in_overworld_map": false,
+    "saved_other_changed": 22,
+    "saved_other_vars": [
+      "wLetterPrintingDelayFlags",
+      "wObtainedBadges",
+      "wOptions",
+      "wPlayerID",
+      "wRivalName",
+      "wUnusedObtainedBadges",
+      "wWarpEntries"
+    ],
+    "owned_from_rival_name": [
+      "wPokedexOwned+11 <- wRivalName+0x05",
+      "wPokedexOwned+12 <- wRivalName+0x06",
+      "wPokedexOwned+13 <- wRivalName+0x07",
+      "wPokedexOwned+14 <- wRivalName+0x08",
+      "wPokedexOwned+15 <- wRivalName+0x09",
+      "wPokedexOwned+16 <- wRivalName+0x0A"
+    ],
+    "owned_sources": [
+      "wObtainedBadges",
+      "wOptions",
+      "wPokedexOwned",
+      "wRivalName"
+    ]
+  },
+  "run": {
+    "tag": "real_gary_7_14",
+    "state": "states/e5_gary_before_door_6b.state",
+    "pair": [
+      7,
+      14
+    ],
+    "meaning": "swap_party(7, 14): slot 7 picked first",
+    "writes": [],
+    "before": {
+      "owned": 152,
+      "seen": 152,
+      "owned_bytes": "ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff",
+      "wLastMap": "0x76",
+      "wRivalName": "ff ff ff ff ff 89 8e 87 8d 50 50",
+      "wPlayerName": "98 84 8b 8b 8e 96 50 80 92 87 50"
+    },
+    "party_menu": {
+      "wTopMenuItemY": 1,
+      "wTopMenuItemX": 0,
+      "wMaxMenuItem": 254
+    },
+    "predicted": {
+      "owned": 108,
+      "seen": 44,
+      "owned_bytes": "ff ff ff ff ff ff ff ff ff ff ff 89 8e 87 8d 50 50 01 00",
+      "wPlayerName": "98 84 8b 8b 8e 96 50 80 92 87 50"
+    },
+    "after_swap": {
+      "owned": 108,
+      "seen": 44,
+      "owned_bytes": "ff ff ff ff ff ff ff ff ff ff ff 89 8e 87 8d 50 50 01 00",
+      "wPlayerName": "98 84 8b 8b 8e 96 50 80 92 87 50"
+    },
+    "model_mismatch": [
+      {
+        "addr": "$D72F",
+        "var": "wStatusFlags5",
+        "before": "0x40",
+        "model": "0x40",
+        "measured": "0x00"
+      }
+    ],
+    "model_mismatch_except_wStatusFlags5": [],
+    "cursor_rule_check": [
+      {
+        "addr": "$C5E4",
+        "rule": "0xED",
+        "measured": "0xED"
+      }
+    ],
+    "swap_screenshot": "results/e5_real_gary_7_14_swap.png",
+    "after_close": {
+      "owned": 108,
+      "seen": 44,
+      "owned_bytes": "ff ff ff ff ff ff ff ff ff ff ff 89 8e 87 8d 50 50 01 00",
+      "key": {
+        "wPartyCount": "0xFF",
+        "wNumBagItems": "0xFF",
+        "dex_seen": 44,
+        "dex_owned": 108,
+        "wCurMap": "0x25",
+        "wLastMap": "0x76",
+        "wCurMapTileset": "0x01",
+        "wXCoord": 7,
+        "wYCoord": 1,
+        "wNumberOfWarps": 3,
+        "wWarpEntries[0:12]": "07 02 00 ff 07 03 00 ff 01 07 00 26",
+        "wDestinationWarpID": "0x02",
+        "wPalPacket+1": "0x00",
+        "wDefaultPaletteCommand": "0x09",
+        "wOnSGB": 1
+      }
+    },
+    "close_diff_vars": [
+      {
+        "var": "wSavedSpriteImageIndex",
+        "from": "$D5CC",
+        "to": "$D5CC",
+        "n": 1,
+        "before": [
+          "0xFF"
+        ],
+        "after": [
+          "0x18"
+        ]
+      }
+    ],
+    "game_diff_vars": [
+      {
+        "var": "wPokedexOwned",
+        "from": "$D301",
+        "to": "$D308",
+        "n": 8,
+        "before": [
+          "0xFF"
+        ],
+        "after": [
+          "0x00",
+          "0x01",
+          "0x50",
+          "0x87",
+          "0x89",
+          "0x8D",
+          "0x8E"
+        ]
+      },
+      {
+        "var": "wPokedexSeen",
+        "from": "$D309",
+        "to": "$D316",
+        "n": 14,
+        "before": [
+          "0xFF"
+        ],
+        "after": [
+          "0x00",
+          "0x01",
+          "0x4C"
+        ]
+      },
+      {
+        "var": "wRivalName",
+        "from": "$D34E",
+        "to": "$D353",
+        "n": 6,
+        "before": [
+          "0x50",
+          "0x87",
+          "0x89",
+          "0x8D",
+          "0x8E"
+        ],
+        "after": [
+          "0xFF"
+        ]
+      },
+      {
+        "var": "wOptions",
+        "from": "$D354",
+        "to": "$D354",
+        "n": 1,
+        "before": [
+          "0x01"
+        ],
+        "after": [
+          "0xFF"
+        ]
+      },
+      {
+        "var": "wObtainedBadges",
+        "from": "$D355",
+        "to": "$D355",
+        "n": 1,
+        "before": [
+          "0x00"
+        ],
+        "after": [
+          "0xFF"
+        ]
+      },
+      {
+        "var": "wUnusedObtainedBadges",
+        "from": "$D356",
+        "to": "$D356",
+        "n": 1,
+        "before": [
+          "0x00"
+        ],
+        "after": [
+          "0xFF"
+        ]
+      },
+      {
+        "var": "wLetterPrintingDelayFlags",
+        "from": "$D357",
+        "to": "$D357",
+        "n": 1,
+        "before": [
+          "0x01"
+        ],
+        "after": [
+          "0xFF"
+        ]
+      },
+      {
+        "var": "wPlayerID",
+        "from": "$D358",
+        "to": "$D358",
+        "n": 1,
+        "before": [
+          "0x4C"
+        ],
+        "after": [
+          "0xFF"
+        ]
+      },
+      {
+        "var": "wWarpEntries",
+        "from": "$D3F3",
+        "to": "$D3FD",
+        "n": 11,
+        "before": [
+          "0x00"
+        ],
+        "after": [
+          "0xFF"
+        ]
+      }
+    ],
+    "game_diff": [
+      {
+        "addr": "$D301",
+        "name": "wMainDataStart+0x0B",
+        "before": "0xFF",
+        "after": "0x89",
+        "var": "wPokedexOwned+0x0B"
+      },
+      {
+        "addr": "$D302",
+        "name": "wMainDataStart+0x0C",
+        "before": "0xFF",
+        "after": "0x8E",
+        "var": "wPokedexOwned+0x0C"
+      },
+      {
+        "addr": "$D303",
+        "name": "wMainDataStart+0x0D",
+        "before": "0xFF",
+        "after": "0x87",
+        "var": "wPokedexOwned+0x0D"
+      },
+      {
+        "addr": "$D304",
+        "name": "wMainDataStart+0x0E",
+        "before": "0xFF",
+        "after": "0x8D",
+        "var": "wPokedexOwned+0x0E"
+      },
+      {
+        "addr": "$D305",
+        "name": "wMainDataStart+0x0F",
+        "before": "0xFF",
+        "after": "0x50",
+        "var": "wPokedexOwned+0x0F"
+      },
+      {
+        "addr": "$D306",
+        "name": "wMainDataStart+0x10",
+        "before": "0xFF",
+        "after": "0x50",
+        "var": "wPokedexOwned+0x10"
+      },
+      {
+        "addr": "$D307",
+        "name": "wMainDataStart+0x11",
+        "before": "0xFF",
+        "after": "0x01",
+        "var": "wPokedexOwned+0x11"
+      },
+      {
+        "addr": "$D308",
+        "name": "wMainDataStart+0x12",
+        "before": "0xFF",
+        "after": "0x00",
+        "var": "wPokedexOwned+0x12"
+      },
+      {
+        "addr": "$D309",
+        "name": "wPokedexOwnedEnd",
+        "before": "0xFF",
+        "after": "0x00",
+        "var": "wPokedexSeen"
+      },
+      {
+        "addr": "$D30A",
+        "name": "wPokedexOwnedEnd+0x01",
+        "before": "0xFF",
+        "after": "0x01",
+        "var": "wPokedexSeen+0x01"
+      },
+      {
+        "addr": "$D30B",
+        "name": "wPokedexOwnedEnd+0x02",
+        "before": "0xFF",
+        "after": "0x4C",
+        "var": "wPokedexSeen+0x02"
+      },
+      {
+        "addr": "$D30C",
+        "name": "wPokedexOwnedEnd+0x03",
+        "before": "0xFF",
+        "after": "0x00",
+        "var": "wPokedexSeen+0x03"
+      },
+      {
+        "addr": "$D30D",
+        "name": "wPokedexOwnedEnd+0x04",
+        "before": "0xFF",
+        "after": "0x00",
+        "var": "wPokedexSeen+0x04"
+      },
+      {
+        "addr": "$D30E",
+        "name": "wPokedexOwnedEnd+0x05",
+        "before": "0xFF",
+        "after": "0x00",
+        "var": "wPokedexSeen+0x05"
+      },
+      {
+        "addr": "$D30F",
+        "name": "wPokedexOwnedEnd+0x06",
+        "before": "0xFF",
+        "after": "0x00",
+        "var": "wPokedexSeen+0x06"
+      },
+      {
+        "addr": "$D310",
+        "name": "wPokedexOwnedEnd+0x07",
+        "before": "0xFF",
+        "after": "0x00",
+        "var": "wPokedexSeen+0x07"
+      },
+      {
+        "addr": "$D311",
+        "name": "wPokedexOwnedEnd+0x08",
+        "before": "0xFF",
+        "after": "0x00",
+        "var": "wPokedexSeen+0x08"
+      },
+      {
+        "addr": "$D312",
+        "name": "wPokedexOwnedEnd+0x09",
+        "before": "0xFF",
+        "after": "0x00",
+        "var": "wPokedexSeen+0x09"
+      },
+      {
+        "addr": "$D313",
+        "name": "wPokedexOwnedEnd+0x0A",
+        "before": "0xFF",
+        "after": "0x00",
+        "var": "wPokedexSeen+0x0A"
+      },
+      {
+        "addr": "$D314",
+        "name": "wPokedexOwnedEnd+0x0B",
+        "before": "0xFF",
+        "after": "0x00",
+        "var": "wPokedexSeen+0x0B"
+      },
+      {
+        "addr": "$D315",
+        "name": "wPokedexOwnedEnd+0x0C",
+        "before": "0xFF",
+        "after": "0x00",
+        "var": "wPokedexSeen+0x0C"
+      },
+      {
+        "addr": "$D316",
+        "name": "wPokedexOwnedEnd+0x0D",
+        "before": "0xFF",
+        "after": "0x00",
+        "var": "wPokedexSeen+0x0D"
+      },
+      {
+        "addr": "$D34E",
+        "name": "wRivalName+0x05",
+        "before": "0x89",
+        "after": "0xFF",
+        "var": "wRivalName+0x05"
+      },
+      {
+        "addr": "$D34F",
+        "name": "wRivalName+0x06",
+        "before": "0x8E",
+        "after": "0xFF",
+        "var": "wRivalName+0x06"
+      },
+      {
+        "addr": "$D350",
+        "name": "wRivalName+0x07",
+        "before": "0x87",
+        "after": "0xFF",
+        "var": "wRivalName+0x07"
+      },
+      {
+        "addr": "$D351",
+        "name": "wRivalName+0x08",
+        "before": "0x8D",
+        "after": "0xFF",
+        "var": "wRivalName+0x08"
+      },
+      {
+        "addr": "$D352",
+        "name": "wRivalName+0x09",
+        "before": "0x50",
+        "after": "0xFF",
+        "var": "wRivalName+0x09"
+      },
+      {
+        "addr": "$D353",
+        "name": "wRivalName+0x0A",
+        "before": "0x50",
+        "after": "0xFF",
+        "var": "wRivalName+0x0A"
+      },
+      {
+        "addr": "$D354",
+        "name": "wOptions",
+        "before": "0x01",
+        "after": "0xFF",
+        "var": "wOptions"
+      },
+      {
+        "addr": "$D355",
+        "name": "wObtainedBadges",
+        "before": "0x00",
+        "after": "0xFF",
+        "var": "wObtainedBadges"
+      },
+      {
+        "addr": "$D356",
+        "name": "wUnusedObtainedBadges",
+        "before": "0x00",
+        "after": "0xFF",
+        "var": "wUnusedObtainedBadges"
+      },
+      {
+        "addr": "$D357",
+        "name": "wLetterPrintingDelayFlags",
+        "before": "0x01",
+        "after": "0xFF",
+        "var": "wLetterPrintingDelayFlags"
+      },
+      {
+        "addr": "$D358",
+        "name": "wPlayerID",
+        "before": "0x4C",
+        "after": "0xFF",
+        "var": "wPlayerID"
+      },
+      {
+        "addr": "$D3F3",
+        "name": "wWarpEntries+0x45",
+        "before": "0x00",
+        "after": "0xFF",
+        "var": "wWarpEntries+0x45"
+      },
+      {
+        "addr": "$D3F4",
+        "name": "wWarpEntries+0x46",
+        "before": "0x00",
+        "after": "0xFF",
+        "var": "wWarpEntries+0x46"
+      },
+      {
+        "addr": "$D3F5",
+        "name": "wWarpEntries+0x47",
+        "before": "0x00",
+        "after": "0xFF",
+        "var": "wWarpEntries+0x47"
+      },
+      {
+        "addr": "$D3F6",
+        "name": "wWarpEntries+0x48",
+        "before": "0x00",
+        "after": "0xFF",
+        "var": "wWarpEntries+0x48"
+      },
+      {
+        "addr": "$D3F7",
+        "name": "wWarpEntries+0x49",
+        "before": "0x00",
+        "after": "0xFF",
+        "var": "wWarpEntries+0x49"
+      },
+      {
+        "addr": "$D3F8",
+        "name": "wWarpEntries+0x4A",
+        "before": "0x00",
+        "after": "0xFF",
+        "var": "wWarpEntries+0x4A"
+      },
+      {
+        "addr": "$D3F9",
+        "name": "wWarpEntries+0x4B",
+        "before": "0x00",
+        "after": "0xFF",
+        "var": "wWarpEntries+0x4B"
+      },
+      {
+        "addr": "$D3FA",
+        "name": "wWarpEntries+0x4C",
+        "before": "0x00",
+        "after": "0xFF",
+        "var": "wWarpEntries+0x4C"
+      },
+      {
+        "addr": "$D3FB",
+        "name": "wWarpEntries+0x4D",
+        "before": "0x00",
+        "after": "0xFF",
+        "var": "wWarpEntries+0x4D"
+      },
+      {
+        "addr": "$D3FC",
+        "name": "wWarpEntries+0x4E",
+        "before": "0x00",
+        "after": "0xFF",
+        "var": "wWarpEntries+0x4E"
+      },
+      {
+        "addr": "$D3FD",
+        "name": "wWarpEntries+0x4F",
+        "before": "0x00",
+        "after": "0xFF",
+        "var": "wWarpEntries+0x4F"
+      }
+    ],
+    "excluded_summary": {
+      "audio": {
+        "bytes": 9,
+        "vars": {
+          "wChannelCommandPointers": 3,
+          "wChannelVibratoRates": 1,
+          "wChannelFrequencyLowBytes": 2,
+          "wChannelNoteDelayCounters": 3
+        }
+      },
+      "sprite state": {
+        "bytes": 1,
+        "vars": {
+          "wSprite01StateData2MovementDelay": 1
+        }
+      },
+      "menu/text/battle work RAM": {
+        "bytes": 62,
+        "vars": {
+          "wCurrentMenuItem": 1,
+          "wLastMenuItem": 1,
+          "wPartyAndBillsPCSavedMenuItem": 1,
+          "wBattleAndStartSavedMenuItem": 1,
+          "wMenuCursorLocation": 1,
+          "wNPCMovementDirections2": 1,
+          "wPikaPicAnimObjectDataBuffer": 9,
+          "wNumStepsToTake": 23,
+          "wPikaPicAnimObjectDataBufferEnd": 11,
+          "wBadgeNumberTile": 1,
+          "wSerialOtherGameboyRandomNumberListBlock": 2,
+          "wExpAmountGained": 2,
+          "wGainBoostedExp": 3,
+          "wCurItem": 1,
+          "wWhichPokemon": 1,
+          "wHPBarType": 1,
+          "wTextBoxID": 1,
+          "wIgnoreInputCounter": 1
+        }
+      },
+      "play time": {
+        "bytes": 2,
+        "vars": {
+          "wPlayTimeSeconds": 1,
+          "wPlayTimeFrames": 1
+        }
+      },
+      "CGB palette state": {
+        "bytes": 12,
+        "vars": {
+          "wBGPPalsBuffer": 12
+        }
+      }
+    },
+    "door": {
+      "map_changed_after_frames": 4,
+      "hooks": {
+        "WarpFound2": {
+          "wLastMap": "0x76",
+          "hWarpDestinationMap": "0xFF",
+          "wDestinationWarpID": "0x00",
+          "wWarpedFromWhichWarp": 0,
+          "wWarpedFromWhichMap": "0x26",
+          "wXCoord": 3,
+          "wYCoord": 7,
+          "wCurMap": "0x25",
+          "frame": 509
+        },
+        "WarpFound2.goBackOutside": {
+          "wLastMap": "0x76",
+          "hWarpDestinationMap": "0xFF",
+          "wDestinationWarpID": "0x00",
+          "wWarpedFromWhichWarp": 1,
+          "wWarpedFromWhichMap": "0x25",
+          "wXCoord": 3,
+          "wYCoord": 7,
+          "wCurMap": "0x25",
+          "frame": 509
+        }
+      },
+      "final_wCurMap": "0x76",
+      "is_hall_of_fame": true,
+      "key": {
+        "wPartyCount": "0xFF",
+        "wNumBagItems": "0xFF",
+        "dex_seen": 44,
+        "dex_owned": 108,
+        "wCurMap": "0x76",
+        "wLastMap": "0x76",
+        "wCurMapTileset": "0x07",
+        "wXCoord": 4,
+        "wYCoord": 2,
+        "wNumberOfWarps": 2,
+        "wWarpEntries[0:12]": "07 04 02 78 07 05 03 78 01 07 00 26",
+        "wDestinationWarpID": "0x00",
+        "wPalPacket+1": "0x00",
+        "wDefaultPaletteCommand": "0x09",
+        "wOnSGB": 1
+      },
+      "screen": [
+        "····················",
+        "····················",
+        "····················",
+        "····················",
+        "····················",
+        "····················",
+        "····················",
+        "····················",
+        "····················",
+        "····················",
+        "····················",
+        "····················",
+        "····················",
+        "·                  ·",
+        "·OAK: Er-h         ·",
+        "·                  ·",
+        "·                  ·",
+        "····················"
+      ],
+      "screenshot": "results/e5_real_gary_7_14_after_door.png"
+    },
+    "hof": {
+      "seen": 44,
+      "owned": 108,
+      "reached_stats": true,
+      "has_error_word": false,
+      "rating_threshold": 110,
+      "text_ptr": "$4233",
+      "text_ptr_label": "11:DexRatingText_Own100To109",
+      "bytes_copied": 5,
+      "text_prompts": 2,
+      "hof_mon_pages": 0,
+      "money_row10": "   ¥<05><05><05><05><05><05>",
+      "final_rows_12_17": [
+        "····················",
+        "·                  ·",
+        "·I can· believe    ·",
+        "·                  ·",
+        "·how good you are! ·",
+        "····················"
+      ],
+      "finished": true,
+      "warped_to": "0x76",
+      "rating_found": {
+        "rom_bank": 17,
+        "entry_addr": "$41EF",
+        "entry_label": "11:DexRatingsTable+0x1E",
+        "threshold": 110,
+        "hDexRatingNumMonsSeen": 44,
+        "hDexRatingNumMonsOwned": 108,
+        "text_ptr": "$4233",
+        "text_ptr_label": "11:DexRatingText_Own100To109"
+      },
+      "screens": {
+        "owned": "results/e5_real_gary_7_14_owned.png",
+        "rating": "results/e5_real_gary_7_14_rating.png",
+        "final": "results/e5_real_gary_7_14_final.png"
+      },
+      "owned_screen_rows_12_17": [
+        "····················",
+        "·                  ·",
+        "·POKéDEX   Seen:44 ·",
+        "·                  ·",
+        "·         Owned:108·",
+        "····················"
+      ],
+      "rating_screen_rows_12_17": [
+        "····················",
+        "·                  ·",
+        "·POKéDEX Rating:   ·",
+        "·                  ·",
+        "·                  ·",
+        "····················"
+      ],
+      "text_prompts_answered": [
+        {
+          "frame": 334,
+          "rows_12_17": [
+            "····················",
+            "·                  ·",
+            "·You finally got at·",
+            "·                  ·",
+            "·least 100 species▼·",
+            "····················"
+          ]
+        },
+        {
+          "frame": 362,
+          "rows_12_17": [
+            "····················",
+            "·                  ·",
+            "·least 100 species ·",
+            "·                  ·",
+            "·I can· believe   ▼·",
+            "····················"
+          ]
+        }
+      ]
+    }
+  },
+  "summary": {
+    "tag": "real_gary_7_14",
+    "kind": null,
+    "pair": [
+      7,
+      14
+    ],
+    "predicted_owned": 108,
+    "measured_owned_after_swap": 108,
+    "measured_owned_after_close": 108,
+    "model_mismatch_except_wStatusFlags5": 0,
+    "error": null,
+    "final_wCurMap": "0x76",
+    "hof_owned": 108,
+    "hof_error_word": false,
+    "rating_text": "11:DexRatingText_Own100To109",
+    "text_prompts": 2,
+    "money": "   ¥<05><05><05><05><05><05>",
+    "final_rows_12_17": [
+      "····················",
+      "·                  ·",
+      "·I can· believe    ·",
+      "·                  ·",
+      "·how good you are! ·",
+      "····················"
+    ]
+  },
+  "vs_simulation": {
+    "sim_owned_bytes": "ff ff ff ff ff ff ff ff ff ff ff 89 8e 87 8d 50 50 01 00",
+    "real_owned_bytes": "ff ff ff ff ff ff ff ff ff ff ff 89 8e 87 8d 50 50 01 00",
+    "sim_hof": {
+      "tag": "sim_gary_7_14",
+      "kind": null,
+      "pair": [
+        7,
+        14
+      ],
+      "predicted_owned": 108,
+      "measured_owned_after_swap": 108,
+      "measured_owned_after_close": 108,
+      "model_mismatch_except_wStatusFlags5": 0,
+      "error": null,
+      "final_wCurMap": "0x76",
+      "hof_owned": 108,
+      "hof_error_word": false,
+      "rating_text": "11:DexRatingText_Own100To109",
+      "text_prompts": 2,
+      "money": "   ¥<05><05><05><05><05><05>",
+      "final_rows_12_17": [
+        "····················",
+        "·                  ·",
+        "·I can· believe    ·",
+        "·                  ·",
+        "·how good you are! ·",
+        "····················"
+      ]
+    },
+    "real_hof": {
+      "tag": "real_gary_7_14",
+      "kind": null,
+      "pair": [
+        7,
+        14
+      ],
+      "predicted_owned": 108,
+      "measured_owned_after_swap": 108,
+      "measured_owned_after_close": 108,
+      "model_mismatch_except_wStatusFlags5": 0,
+      "error": null,
+      "final_wCurMap": "0x76",
+      "hof_owned": 108,
+      "hof_error_word": false,
+      "rating_text": "11:DexRatingText_Own100To109",
+      "text_prompts": 2,
+      "money": "   ¥<05><05><05><05><05><05>",
+      "final_rows_12_17": [
+        "····················",
+        "·                  ·",
+        "·I can· believe    ·",
+        "·                  ·",
+        "·how good you are! ·",
+        "····················"
+      ]
+    }
+  },
+  "states": {
+    "e5_gary_before_save.state": "7fb12f829829f924659610aead7462b23a5480bf",
+    "e5_gary_state_5c.state": "8c5d8bfac97fcb5b75db244aff4f784ccd2d559c",
+    "e5_gary_before_door_6b.state": "475c7af1eae1363a496fce4d3ef27e2dc329ae65"
+  }
+}

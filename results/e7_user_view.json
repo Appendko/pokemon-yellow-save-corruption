@@ -1,0 +1,1401 @@
+{
+  "note": "decoded with mem.text (· = tile outside the charmap). Conventions: bag `index_from_top` is 0-based from the top of the list (`row_1based` = index + 1, what a player counts); party `pair` is 0-based (`mons_1based` = slot + 1), cursor `moves` are presses of down/up from `cursor_started_at` (0-based wCurrentMenuItem); naming screen `row` is 1-5 (1 = top letter row) and `column` is 0-based (column + 1 = 1-based)",
+  "phase_a_primary": {
+    "name": "? ",
+    "party_visit": [
+      {
+        "pair": [
+          3,
+          6
+        ],
+        "mons_1based": [
+          4,
+          7
+        ],
+        "first_pick": {
+          "cursor_started_at": 0,
+          "moves": 3,
+          "direction": "down",
+          "wCurrentMenuItem": 3,
+          "cursor_on_screen": true,
+          "screenshot": "results/e7_sim_q_sp_3_6_party_first.png"
+        },
+        "second_pick": {
+          "cursor_started_at": 3,
+          "moves": 3,
+          "direction": "down",
+          "cursor_on_screen": true,
+          "screenshot": "results/e7_sim_q_sp_3_6_party_second.png"
+        },
+        "submenu_screenshot": "results/e7_sim_q_sp_3_6_party_submenu.png",
+        "after": {
+          "wCurrentMenuItem": 6,
+          "wMenuItemToSwap": 0,
+          "menu_still_open": true,
+          "owned": 88,
+          "seen": 0,
+          "predicted_owned": 88,
+          "predicted_seen": 0
+        },
+        "after_screenshot": "results/e7_sim_q_sp_3_6_party_after.png"
+      },
+      {
+        "pair": [
+          8,
+          9
+        ],
+        "mons_1based": [
+          9,
+          10
+        ],
+        "first_pick": {
+          "cursor_started_at": 6,
+          "moves": 2,
+          "direction": "down",
+          "wCurrentMenuItem": 8,
+          "cursor_on_screen": true,
+          "screenshot": "results/e7_sim_q_sp_8_9_party_first.png"
+        },
+        "second_pick": {
+          "cursor_started_at": 8,
+          "moves": 1,
+          "direction": "down",
+          "cursor_on_screen": false,
+          "screenshot": "results/e7_sim_q_sp_8_9_party_second.png"
+        },
+        "submenu_screenshot": "results/e7_sim_q_sp_8_9_party_submenu.png",
+        "after": {
+          "wCurrentMenuItem": 9,
+          "wMenuItemToSwap": 0,
+          "menu_still_open": true,
+          "owned": 88,
+          "seen": 128,
+          "predicted_owned": 88,
+          "predicted_seen": 128
+        },
+        "after_screenshot": "results/e7_sim_q_sp_8_9_party_after.png"
+      }
+    ],
+    "bag": {
+      "rows_before_swap": [
+        {
+          "index_from_top": 20,
+          "row_1based": 21,
+          "name_text": "<17>×<43><2A>",
+          "qty_text": "× 0",
+          "name_tiles": "17 f1 43 2a 7f 7f 7f 7f 7f 7f 7f 7f 7f",
+          "qty_tiles": "f1 7f f6 7f",
+          "effective_id": "0x00",
+          "effective_qty": 0,
+          "effective_qty_var": "wPlayerMoney",
+          "window": [
+            {
+              "index": 18,
+              "name_text": "<17>×<43><2A>",
+              "qty_text": "× 0"
+            },
+            {
+              "index": 19,
+              "name_text": "<17>×<43><2A>",
+              "qty_text": "× 0"
+            },
+            {
+              "index": 20,
+              "name_text": "<17>×<43><2A>",
+              "qty_text": "× 0"
+            },
+            {
+              "index": 21,
+              "name_text": "CARD KEY",
+              "qty_text": ""
+            }
+          ],
+          "prompts_on_the_way": []
+        },
+        {
+          "index_from_top": 21,
+          "row_1based": 22,
+          "name_text": "CARD KEY",
+          "qty_text": "",
+          "name_tiles": "82 80 91 83 7f 8a 84 98 7f 7f 7f 7f 7f",
+          "qty_tiles": "7f 7f 7f 7f",
+          "effective_id": "0x30",
+          "effective_qty": 0,
+          "effective_qty_var": "wPlayerMoney+0x02",
+          "window": [
+            {
+              "index": 19,
+              "name_text": "<17>×<43><2A>",
+              "qty_text": "× 0"
+            },
+            {
+              "index": 20,
+              "name_text": "<17>×<43><2A>",
+              "qty_text": "× 0"
+            },
+            {
+              "index": 21,
+              "name_text": "CARD KEY",
+              "qty_text": ""
+            },
+            {
+              "index": 22,
+              "name_text": "TM30",
+              "qty_text": "×<02>7"
+            }
+          ],
+          "prompts_on_the_way": []
+        },
+        {
+          "index_from_top": 22,
+          "row_1based": 23,
+          "name_text": "TM30",
+          "qty_text": "×<02>7",
+          "name_tiles": "93 8c f9 f6 7f 7f 7f 7f 7f 7f 7f 7f 7f",
+          "qty_tiles": "f1 02 fd 7f",
+          "effective_id": "0xE6",
+          "effective_qty": 127,
+          "effective_qty_var": "wRivalName+0x01",
+          "window": [
+            {
+              "index": 20,
+              "name_text": "<17>×<43><2A>",
+              "qty_text": "× 0"
+            },
+            {
+              "index": 21,
+              "name_text": "CARD KEY",
+              "qty_text": ""
+            },
+            {
+              "index": 22,
+              "name_text": "TM30",
+              "qty_text": "×<02>7"
+            },
+            {
+              "index": 23,
+              "name_text": "ETHER",
+              "qty_text": "× 0"
+            }
+          ],
+          "prompts_on_the_way": [],
+          "screenshot": "results/e7_sim_q_sp_before_row022.png"
+        },
+        {
+          "index_from_top": 23,
+          "row_1based": 24,
+          "name_text": "ETHER",
+          "qty_text": "× 0",
+          "name_tiles": "84 93 87 84 91 7f 7f 7f 7f 7f 7f 7f 7f",
+          "qty_tiles": "f1 7f f6 7f",
+          "effective_id": "0x50",
+          "effective_qty": 0,
+          "effective_qty_var": "wRivalName+0x03",
+          "window": [
+            {
+              "index": 21,
+              "name_text": "CARD KEY",
+              "qty_text": ""
+            },
+            {
+              "index": 22,
+              "name_text": "TM30",
+              "qty_text": "×<02>7"
+            },
+            {
+              "index": 23,
+              "name_text": "ETHER",
+              "qty_text": "× 0"
+            },
+            {
+              "index": 24,
+              "name_text": "<17>×<43><2A>",
+              "qty_text": "× 0"
+            }
+          ],
+          "prompts_on_the_way": []
+        },
+        {
+          "index_from_top": 24,
+          "row_1based": 25,
+          "name_text": "<17>×<43><2A>",
+          "qty_text": "× 0",
+          "name_tiles": "17 f1 43 2a 7f 7f 7f 7f 7f 7f 7f 7f 7f",
+          "qty_tiles": "f1 7f f6 7f",
+          "effective_id": "0x00",
+          "effective_qty": 0,
+          "effective_qty_var": "wRivalName+0x05",
+          "window": [
+            {
+              "index": 22,
+              "name_text": "TM30",
+              "qty_text": "×<02>7"
+            },
+            {
+              "index": 23,
+              "name_text": "ETHER",
+              "qty_text": "× 0"
+            },
+            {
+              "index": 24,
+              "name_text": "<17>×<43><2A>",
+              "qty_text": "× 0"
+            },
+            {
+              "index": 25,
+              "name_text": "<17>×<43><2A>",
+              "qty_text": "× 0"
+            }
+          ],
+          "prompts_on_the_way": []
+        },
+        {
+          "index_from_top": 25,
+          "row_1based": 26,
+          "name_text": "<17>×<43><2A>",
+          "qty_text": "× 0",
+          "name_tiles": "17 f1 43 2a 7f 7f 7f 7f 7f 7f 7f 7f 7f",
+          "qty_tiles": "f1 7f f6 7f",
+          "effective_id": "0x00",
+          "effective_qty": 0,
+          "effective_qty_var": "wRivalName+0x07",
+          "window": [
+            {
+              "index": 23,
+              "name_text": "ETHER",
+              "qty_text": "× 0"
+            },
+            {
+              "index": 24,
+              "name_text": "<17>×<43><2A>",
+              "qty_text": "× 0"
+            },
+            {
+              "index": 25,
+              "name_text": "<17>×<43><2A>",
+              "qty_text": "× 0"
+            },
+            {
+              "index": 26,
+              "name_text": "<17>×<43><2A>",
+              "qty_text": "× 0"
+            }
+          ],
+          "prompts_on_the_way": []
+        },
+        {
+          "index_from_top": 33,
+          "row_1based": 34,
+          "name_text": "HM03",
+          "qty_text": "",
+          "name_tiles": "87 8c f6 f9 7f 7f 7f 7f 7f 7f 7f 7f 7f",
+          "qty_tiles": "7f 7f 7f 7f",
+          "effective_id": "0xC6",
+          "effective_qty": 1,
+          "effective_qty_var": "wYCoord",
+          "window": [
+            {
+              "index": 31,
+              "name_text": "ULTRA BALL",
+              "qty_text": "× 0"
+            },
+            {
+              "index": 32,
+              "name_text": "IRON",
+              "qty_text": "×<0E>6"
+            },
+            {
+              "index": 33,
+              "name_text": "HM03",
+              "qty_text": ""
+            },
+            {
+              "index": 34,
+              "name_text": "?????",
+              "qty_text": ""
+            }
+          ],
+          "prompts_on_the_way": []
+        },
+        {
+          "index_from_top": 34,
+          "row_1based": 35,
+          "name_text": "?????",
+          "qty_text": "",
+          "name_tiles": "e6 e6 e6 e6 e6 7f 7f 7f 7f 7f 7f 7f 7f",
+          "qty_tiles": "7f 7f 7f 7f",
+          "effective_id": "0x07",
+          "effective_qty": 1,
+          "effective_qty_var": "wYBlockCoord",
+          "window": [
+            {
+              "index": 32,
+              "name_text": "IRON",
+              "qty_text": "×<0E>6"
+            },
+            {
+              "index": 33,
+              "name_text": "HM03",
+              "qty_text": ""
+            },
+            {
+              "index": 34,
+              "name_text": "?????",
+              "qty_text": ""
+            },
+            {
+              "index": 35,
+              "name_text": "MASTER BALL",
+              "qty_text": "× 0"
+            }
+          ],
+          "prompts_on_the_way": []
+        },
+        {
+          "index_from_top": 35,
+          "row_1based": 36,
+          "name_text": "MASTER BALL",
+          "qty_text": "× 0",
+          "name_tiles": "8c 80 92 93 84 91 7f 81 80 8b 8b 7f 7f",
+          "qty_tiles": "f1 7f f6 7f",
+          "effective_id": "0x01",
+          "effective_qty": 0,
+          "effective_qty_var": "wLastMap",
+          "window": [
+            {
+              "index": 33,
+              "name_text": "HM03",
+              "qty_text": ""
+            },
+            {
+              "index": 34,
+              "name_text": "?????",
+              "qty_text": ""
+            },
+            {
+              "index": 35,
+              "name_text": "MASTER BALL",
+              "qty_text": "× 0"
+            },
+            {
+              "index": 36,
+              "name_text": "<17>×<43><2A>",
+              "qty_text": "× 1"
+            }
+          ],
+          "prompts_on_the_way": [],
+          "screenshot": "results/e7_sim_q_sp_before_row035.png"
+        },
+        {
+          "index_from_top": 36,
+          "row_1based": 37,
+          "name_text": "<17>×<43><2A>",
+          "qty_text": "× 1",
+          "name_tiles": "17 f1 43 2a 7f 7f 7f 7f 7f 7f 7f 7f 7f",
+          "qty_tiles": "f1 7f f7 7f",
+          "effective_id": "0x00",
+          "effective_qty": 1,
+          "effective_qty_var": "wCurMapHeader",
+          "window": [
+            {
+              "index": 34,
+              "name_text": "?????",
+              "qty_text": ""
+            },
+            {
+              "index": 35,
+              "name_text": "MASTER BALL",
+              "qty_text": "× 0"
+            },
+            {
+              "index": 36,
+              "name_text": "<17>×<43><2A>",
+              "qty_text": "× 1"
+            },
+            {
+              "index": 37,
+              "name_text": "POKé BALL",
+              "qty_text": "× 4"
+            }
+          ],
+          "prompts_on_the_way": []
+        },
+        {
+          "index_from_top": 37,
+          "row_1based": 38,
+          "name_text": "POKé BALL",
+          "qty_text": "× 4",
+          "name_tiles": "8f 8e 8a ba 7f 81 80 8b 8b 7f 7f 7f 7f",
+          "qty_tiles": "f1 7f fa 7f",
+          "effective_id": "0x04",
+          "effective_qty": 4,
+          "effective_qty_var": "wCurMapWidth",
+          "window": [
+            {
+              "index": 35,
+              "name_text": "MASTER BALL",
+              "qty_text": "× 0"
+            },
+            {
+              "index": 36,
+              "name_text": "<17>×<43><2A>",
+              "qty_text": "× 1"
+            },
+            {
+              "index": 37,
+              "name_text": "POKé BALL",
+              "qty_text": "× 4"
+            },
+            {
+              "index": 38,
+              "name_text": "ITEMFINDER",
+              "qty_text": ""
+            }
+          ],
+          "prompts_on_the_way": []
+        },
+        {
+          "index_from_top": 38,
+          "row_1based": 39,
+          "name_text": "ITEMFINDER",
+          "qty_text": "",
+          "name_tiles": "88 93 84 8c 85 88 8d 83 84 91 7f 7f 7f",
+          "qty_tiles": "7f 7f 7f 7f",
+          "effective_id": "0x47",
+          "effective_qty": 65,
+          "effective_qty_var": "wCurMapDataPtr+0x01",
+          "window": [
+            {
+              "index": 36,
+              "name_text": "<17>×<43><2A>",
+              "qty_text": "× 1"
+            },
+            {
+              "index": 37,
+              "name_text": "POKé BALL",
+              "qty_text": "× 4"
+            },
+            {
+              "index": 38,
+              "name_text": "ITEMFINDER",
+              "qty_text": ""
+            },
+            {
+              "index": 39,
+              "name_text": "BICYCLE",
+              "qty_text": ""
+            }
+          ],
+          "prompts_on_the_way": []
+        }
+      ],
+      "swap": {
+        "select_on_index": 22,
+        "then_select_on_index": 35,
+        "screen_after": [
+          "····················",
+          "···········        ·",
+          "····················",
+          "·····              ·",
+          "····· HM03         ·",
+          "·····              ·",
+          "····· ?????        ·",
+          "·····              ·",
+          "·····▶TM30         ·",
+          "·····         ×·7  ·",
+          "····· ·×··         ·",
+          "·····         × 1 ▼·",
+          "····················",
+          "····················",
+          "····················",
+          "····················",
+          "····················",
+          "····················"
+        ],
+        "screenshot": "results/e7_sim_q_sp_after_swap.png"
+      },
+      "rows_after_swap": [
+        {
+          "index_from_top": 22,
+          "row_1based": 23,
+          "name_text": "MASTER BALL",
+          "qty_text": "× 0",
+          "name_tiles": "8c 80 92 93 84 91 7f 81 80 8b 8b 7f 7f",
+          "qty_tiles": "f1 7f f6 7f",
+          "effective_id": "0x01",
+          "effective_qty": 0,
+          "effective_qty_var": "wRivalName+0x01",
+          "window": [
+            {
+              "index": 22,
+              "name_text": "MASTER BALL",
+              "qty_text": "× 0"
+            },
+            {
+              "index": 23,
+              "name_text": "ETHER",
+              "qty_text": "× 0"
+            },
+            {
+              "index": 24,
+              "name_text": "<17>×<43><2A>",
+              "qty_text": "× 0"
+            },
+            {
+              "index": 25,
+              "name_text": "<17>×<43><2A>",
+              "qty_text": "× 0"
+            }
+          ],
+          "prompts_on_the_way": [],
+          "screenshot": "results/e7_sim_q_sp_after_row022.png"
+        },
+        {
+          "index_from_top": 35,
+          "row_1based": 36,
+          "name_text": "TM30",
+          "qty_text": "×<02>7",
+          "name_tiles": "93 8c f9 f6 7f 7f 7f 7f 7f 7f 7f 7f 7f",
+          "qty_tiles": "f1 02 fd 7f",
+          "effective_id": "0xE6",
+          "effective_qty": 127,
+          "effective_qty_var": "wLastMap",
+          "window": [
+            {
+              "index": 33,
+              "name_text": "HM03",
+              "qty_text": ""
+            },
+            {
+              "index": 34,
+              "name_text": "?????",
+              "qty_text": ""
+            },
+            {
+              "index": 35,
+              "name_text": "TM30",
+              "qty_text": "×<02>7"
+            },
+            {
+              "index": 36,
+              "name_text": "<17>×<43><2A>",
+              "qty_text": "× 1"
+            }
+          ],
+          "prompts_on_the_way": [],
+          "screenshot": "results/e7_sim_q_sp_after_row035.png"
+        }
+      ],
+      "toss": {
+        "index": 35,
+        "n": 9,
+        "chooser_at_n": {
+          "wItemQuantity": 9,
+          "wMaxItemQuantity": 127,
+          "tiles_15_10": "7c f1 f6 ff",
+          "text": "<7C>×09"
+        },
+        "chooser_view": {
+          "replay": "view only, from the state just before the toss",
+          "up_presses": 8,
+          "wItemQuantity": 9,
+          "screen": [
+            "····················",
+            "···········        ·",
+            "····················",
+            "·····              ·",
+            "····· HM03         ·",
+            "·····              ·",
+            "····· ?????        ·",
+            "·····              ·",
+            "·····▷TM30         ·",
+            "·····         ×·····",
+            "····· ·×··   ···×09·",
+            "·····        · ·····",
+            "··············     ·",
+            "··············▷TOSS·",
+            "····················",
+            "····················",
+            "····················",
+            "····················"
+          ],
+          "screenshot": "results/e7_sim_q_sp_chooser.png"
+        },
+        "threw_away_screen": [
+          "····················",
+          "···········        ·",
+          "····················",
+          "·····              ·",
+          "····· HM03         ·",
+          "·····              ·",
+          "····· ?????        ·",
+          "·····              ·",
+          "·····▷TM30         ·",
+          "·····         ×·····",
+          "····· ·×··   ···×09·",
+          "·····        · ·····",
+          "····················",
+          "·                  ·",
+          "·Threw away        ·",
+          "·                  ·",
+          "·TM30.            ▼·",
+          "····················"
+        ],
+        "prompts": [],
+        "screenshot_after": "results/e7_sim_q_sp_after_toss.png"
+      }
+    },
+    "hof_final_rows_12_17": [
+      "····················",
+      "·                  ·",
+      "·Do you like to    ·",
+      "·                  ·",
+      "·collect things?   ·",
+      "····················"
+    ],
+    "hof_text_prompts": 1,
+    "hof_money_row10": "     ¥3000"
+  },
+  "phase_b": {
+    "naming_screen": [
+      {
+        "char": "0xE6",
+        "char_text": "?",
+        "page": "upper",
+        "row": 5,
+        "column": 1,
+        "presses": [
+          "down",
+          "down",
+          "down",
+          "down",
+          "right",
+          "a"
+        ],
+        "screen": [
+          "                    ",
+          "RIVAL· NAME?        ",
+          "          ?         ",
+          "          ·······   ",
+          "····················",
+          "· A B C D E F G H I·",
+          "·                  ·",
+          "· J K L M N O P Q R·",
+          "·                  ·",
+          "· S T U V W X Y Z  ·",
+          "·                  ·",
+          "· × ( ) : ; [ ] · ··",
+          "·                  ·",
+          "· -▶? ! ♂ ♀ / . , ¥·",
+          "····················",
+          "  lower case        ",
+          "                    ",
+          "                    "
+        ]
+      },
+      {
+        "char": "0x7F",
+        "char_text": " ",
+        "page": "upper",
+        "row": 3,
+        "column": 8,
+        "presses": [
+          "up",
+          "up",
+          "right",
+          "right",
+          "right",
+          "right",
+          "right",
+          "right",
+          "right",
+          "a"
+        ],
+        "screen": [
+          "                    ",
+          "RIVAL· NAME?        ",
+          "          ?         ",
+          "          ·······   ",
+          "····················",
+          "· A B C D E F G H I·",
+          "·                  ·",
+          "· J K L M N O P Q R·",
+          "·                  ·",
+          "· S T U V W X Y Z▶ ·",
+          "·                  ·",
+          "· × ( ) : ; [ ] · ··",
+          "·                  ·",
+          "· - ? ! ♂ ♀ / . , ¥·",
+          "····················",
+          "  lower case        ",
+          "                    ",
+          "                    "
+        ]
+      },
+      {
+        "submit": "start"
+      }
+    ],
+    "wRivalName_after_new_game": {
+      "wRivalName": "e6 7f 50 00 00 00 00 00 00 00 00",
+      "wRivalName_text": "? ",
+      "brief_buffer": "e6 7f 50 00 00 00 00 00 00 00 00",
+      "equals_brief_buffer": true,
+      "wPlayerName": "YELLOW",
+      "wPlayerID": "4c de"
+    },
+    "party_visit": [
+      {
+        "pair": [
+          3,
+          6
+        ],
+        "mons_1based": [
+          4,
+          7
+        ],
+        "first_pick": {
+          "cursor_started_at": 0,
+          "moves": 3,
+          "direction": "down",
+          "wCurrentMenuItem": 3,
+          "cursor_on_screen": true,
+          "screenshot": "results/e7_real_3_6_party_first.png"
+        },
+        "second_pick": {
+          "cursor_started_at": 3,
+          "moves": 3,
+          "direction": "down",
+          "cursor_on_screen": true,
+          "screenshot": "results/e7_real_3_6_party_second.png"
+        },
+        "submenu_screenshot": "results/e7_real_3_6_party_submenu.png",
+        "after": {
+          "wCurrentMenuItem": 6,
+          "wMenuItemToSwap": 0,
+          "menu_still_open": true,
+          "owned": 88,
+          "seen": 0,
+          "predicted_owned": 88,
+          "predicted_seen": 0
+        },
+        "after_screenshot": "results/e7_real_3_6_party_after.png"
+      },
+      {
+        "pair": [
+          8,
+          9
+        ],
+        "mons_1based": [
+          9,
+          10
+        ],
+        "first_pick": {
+          "cursor_started_at": 6,
+          "moves": 2,
+          "direction": "down",
+          "wCurrentMenuItem": 8,
+          "cursor_on_screen": true,
+          "screenshot": "results/e7_real_8_9_party_first.png"
+        },
+        "second_pick": {
+          "cursor_started_at": 8,
+          "moves": 1,
+          "direction": "down",
+          "cursor_on_screen": false,
+          "screenshot": "results/e7_real_8_9_party_second.png"
+        },
+        "submenu_screenshot": "results/e7_real_8_9_party_submenu.png",
+        "after": {
+          "wCurrentMenuItem": 9,
+          "wMenuItemToSwap": 0,
+          "menu_still_open": true,
+          "owned": 88,
+          "seen": 128,
+          "predicted_owned": 88,
+          "predicted_seen": 128
+        },
+        "after_screenshot": "results/e7_real_8_9_party_after.png"
+      }
+    ],
+    "bag": {
+      "rows_before_swap": [
+        {
+          "index_from_top": 20,
+          "row_1based": 21,
+          "name_text": "<17>×<43><2A>",
+          "qty_text": "× 0",
+          "name_tiles": "17 f1 43 2a 7f 7f 7f 7f 7f 7f 7f 7f 7f",
+          "qty_tiles": "f1 7f f6 7f",
+          "effective_id": "0x00",
+          "effective_qty": 0,
+          "effective_qty_var": "wPlayerMoney",
+          "window": [
+            {
+              "index": 18,
+              "name_text": "<17>×<43><2A>",
+              "qty_text": "× 0"
+            },
+            {
+              "index": 19,
+              "name_text": "<17>×<43><2A>",
+              "qty_text": "× 0"
+            },
+            {
+              "index": 20,
+              "name_text": "<17>×<43><2A>",
+              "qty_text": "× 0"
+            },
+            {
+              "index": 21,
+              "name_text": "CARD KEY",
+              "qty_text": ""
+            }
+          ],
+          "prompts_on_the_way": []
+        },
+        {
+          "index_from_top": 21,
+          "row_1based": 22,
+          "name_text": "CARD KEY",
+          "qty_text": "",
+          "name_tiles": "82 80 91 83 7f 8a 84 98 7f 7f 7f 7f 7f",
+          "qty_tiles": "7f 7f 7f 7f",
+          "effective_id": "0x30",
+          "effective_qty": 0,
+          "effective_qty_var": "wPlayerMoney+0x02",
+          "window": [
+            {
+              "index": 19,
+              "name_text": "<17>×<43><2A>",
+              "qty_text": "× 0"
+            },
+            {
+              "index": 20,
+              "name_text": "<17>×<43><2A>",
+              "qty_text": "× 0"
+            },
+            {
+              "index": 21,
+              "name_text": "CARD KEY",
+              "qty_text": ""
+            },
+            {
+              "index": 22,
+              "name_text": "TM30",
+              "qty_text": "×<02>7"
+            }
+          ],
+          "prompts_on_the_way": []
+        },
+        {
+          "index_from_top": 22,
+          "row_1based": 23,
+          "name_text": "TM30",
+          "qty_text": "×<02>7",
+          "name_tiles": "93 8c f9 f6 7f 7f 7f 7f 7f 7f 7f 7f 7f",
+          "qty_tiles": "f1 02 fd 7f",
+          "effective_id": "0xE6",
+          "effective_qty": 127,
+          "effective_qty_var": "wRivalName+0x01",
+          "window": [
+            {
+              "index": 20,
+              "name_text": "<17>×<43><2A>",
+              "qty_text": "× 0"
+            },
+            {
+              "index": 21,
+              "name_text": "CARD KEY",
+              "qty_text": ""
+            },
+            {
+              "index": 22,
+              "name_text": "TM30",
+              "qty_text": "×<02>7"
+            },
+            {
+              "index": 23,
+              "name_text": "ETHER",
+              "qty_text": "× 0"
+            }
+          ],
+          "prompts_on_the_way": [],
+          "screenshot": "results/e7_real_before_row022.png"
+        },
+        {
+          "index_from_top": 23,
+          "row_1based": 24,
+          "name_text": "ETHER",
+          "qty_text": "× 0",
+          "name_tiles": "84 93 87 84 91 7f 7f 7f 7f 7f 7f 7f 7f",
+          "qty_tiles": "f1 7f f6 7f",
+          "effective_id": "0x50",
+          "effective_qty": 0,
+          "effective_qty_var": "wRivalName+0x03",
+          "window": [
+            {
+              "index": 21,
+              "name_text": "CARD KEY",
+              "qty_text": ""
+            },
+            {
+              "index": 22,
+              "name_text": "TM30",
+              "qty_text": "×<02>7"
+            },
+            {
+              "index": 23,
+              "name_text": "ETHER",
+              "qty_text": "× 0"
+            },
+            {
+              "index": 24,
+              "name_text": "<17>×<43><2A>",
+              "qty_text": "× 0"
+            }
+          ],
+          "prompts_on_the_way": []
+        },
+        {
+          "index_from_top": 24,
+          "row_1based": 25,
+          "name_text": "<17>×<43><2A>",
+          "qty_text": "× 0",
+          "name_tiles": "17 f1 43 2a 7f 7f 7f 7f 7f 7f 7f 7f 7f",
+          "qty_tiles": "f1 7f f6 7f",
+          "effective_id": "0x00",
+          "effective_qty": 0,
+          "effective_qty_var": "wRivalName+0x05",
+          "window": [
+            {
+              "index": 22,
+              "name_text": "TM30",
+              "qty_text": "×<02>7"
+            },
+            {
+              "index": 23,
+              "name_text": "ETHER",
+              "qty_text": "× 0"
+            },
+            {
+              "index": 24,
+              "name_text": "<17>×<43><2A>",
+              "qty_text": "× 0"
+            },
+            {
+              "index": 25,
+              "name_text": "<17>×<43><2A>",
+              "qty_text": "× 0"
+            }
+          ],
+          "prompts_on_the_way": []
+        },
+        {
+          "index_from_top": 25,
+          "row_1based": 26,
+          "name_text": "<17>×<43><2A>",
+          "qty_text": "× 0",
+          "name_tiles": "17 f1 43 2a 7f 7f 7f 7f 7f 7f 7f 7f 7f",
+          "qty_tiles": "f1 7f f6 7f",
+          "effective_id": "0x00",
+          "effective_qty": 0,
+          "effective_qty_var": "wRivalName+0x07",
+          "window": [
+            {
+              "index": 23,
+              "name_text": "ETHER",
+              "qty_text": "× 0"
+            },
+            {
+              "index": 24,
+              "name_text": "<17>×<43><2A>",
+              "qty_text": "× 0"
+            },
+            {
+              "index": 25,
+              "name_text": "<17>×<43><2A>",
+              "qty_text": "× 0"
+            },
+            {
+              "index": 26,
+              "name_text": "<17>×<43><2A>",
+              "qty_text": "× 0"
+            }
+          ],
+          "prompts_on_the_way": []
+        },
+        {
+          "index_from_top": 33,
+          "row_1based": 34,
+          "name_text": "HM03",
+          "qty_text": "",
+          "name_tiles": "87 8c f6 f9 7f 7f 7f 7f 7f 7f 7f 7f 7f",
+          "qty_tiles": "7f 7f 7f 7f",
+          "effective_id": "0xC6",
+          "effective_qty": 1,
+          "effective_qty_var": "wYCoord",
+          "window": [
+            {
+              "index": 31,
+              "name_text": "ULTRA BALL",
+              "qty_text": "× 0"
+            },
+            {
+              "index": 32,
+              "name_text": "IRON",
+              "qty_text": "×<0E>6"
+            },
+            {
+              "index": 33,
+              "name_text": "HM03",
+              "qty_text": ""
+            },
+            {
+              "index": 34,
+              "name_text": "?????",
+              "qty_text": ""
+            }
+          ],
+          "prompts_on_the_way": []
+        },
+        {
+          "index_from_top": 34,
+          "row_1based": 35,
+          "name_text": "?????",
+          "qty_text": "",
+          "name_tiles": "e6 e6 e6 e6 e6 7f 7f 7f 7f 7f 7f 7f 7f",
+          "qty_tiles": "7f 7f 7f 7f",
+          "effective_id": "0x07",
+          "effective_qty": 1,
+          "effective_qty_var": "wYBlockCoord",
+          "window": [
+            {
+              "index": 32,
+              "name_text": "IRON",
+              "qty_text": "×<0E>6"
+            },
+            {
+              "index": 33,
+              "name_text": "HM03",
+              "qty_text": ""
+            },
+            {
+              "index": 34,
+              "name_text": "?????",
+              "qty_text": ""
+            },
+            {
+              "index": 35,
+              "name_text": "MASTER BALL",
+              "qty_text": "× 0"
+            }
+          ],
+          "prompts_on_the_way": []
+        },
+        {
+          "index_from_top": 35,
+          "row_1based": 36,
+          "name_text": "MASTER BALL",
+          "qty_text": "× 0",
+          "name_tiles": "8c 80 92 93 84 91 7f 81 80 8b 8b 7f 7f",
+          "qty_tiles": "f1 7f f6 7f",
+          "effective_id": "0x01",
+          "effective_qty": 0,
+          "effective_qty_var": "wLastMap",
+          "window": [
+            {
+              "index": 33,
+              "name_text": "HM03",
+              "qty_text": ""
+            },
+            {
+              "index": 34,
+              "name_text": "?????",
+              "qty_text": ""
+            },
+            {
+              "index": 35,
+              "name_text": "MASTER BALL",
+              "qty_text": "× 0"
+            },
+            {
+              "index": 36,
+              "name_text": "<17>×<43><2A>",
+              "qty_text": "× 1"
+            }
+          ],
+          "prompts_on_the_way": [],
+          "screenshot": "results/e7_real_before_row035.png"
+        },
+        {
+          "index_from_top": 36,
+          "row_1based": 37,
+          "name_text": "<17>×<43><2A>",
+          "qty_text": "× 1",
+          "name_tiles": "17 f1 43 2a 7f 7f 7f 7f 7f 7f 7f 7f 7f",
+          "qty_tiles": "f1 7f f7 7f",
+          "effective_id": "0x00",
+          "effective_qty": 1,
+          "effective_qty_var": "wCurMapHeader",
+          "window": [
+            {
+              "index": 34,
+              "name_text": "?????",
+              "qty_text": ""
+            },
+            {
+              "index": 35,
+              "name_text": "MASTER BALL",
+              "qty_text": "× 0"
+            },
+            {
+              "index": 36,
+              "name_text": "<17>×<43><2A>",
+              "qty_text": "× 1"
+            },
+            {
+              "index": 37,
+              "name_text": "POKé BALL",
+              "qty_text": "× 4"
+            }
+          ],
+          "prompts_on_the_way": []
+        },
+        {
+          "index_from_top": 37,
+          "row_1based": 38,
+          "name_text": "POKé BALL",
+          "qty_text": "× 4",
+          "name_tiles": "8f 8e 8a ba 7f 81 80 8b 8b 7f 7f 7f 7f",
+          "qty_tiles": "f1 7f fa 7f",
+          "effective_id": "0x04",
+          "effective_qty": 4,
+          "effective_qty_var": "wCurMapWidth",
+          "window": [
+            {
+              "index": 35,
+              "name_text": "MASTER BALL",
+              "qty_text": "× 0"
+            },
+            {
+              "index": 36,
+              "name_text": "<17>×<43><2A>",
+              "qty_text": "× 1"
+            },
+            {
+              "index": 37,
+              "name_text": "POKé BALL",
+              "qty_text": "× 4"
+            },
+            {
+              "index": 38,
+              "name_text": "ITEMFINDER",
+              "qty_text": ""
+            }
+          ],
+          "prompts_on_the_way": []
+        },
+        {
+          "index_from_top": 38,
+          "row_1based": 39,
+          "name_text": "ITEMFINDER",
+          "qty_text": "",
+          "name_tiles": "88 93 84 8c 85 88 8d 83 84 91 7f 7f 7f",
+          "qty_tiles": "7f 7f 7f 7f",
+          "effective_id": "0x47",
+          "effective_qty": 65,
+          "effective_qty_var": "wCurMapDataPtr+0x01",
+          "window": [
+            {
+              "index": 36,
+              "name_text": "<17>×<43><2A>",
+              "qty_text": "× 1"
+            },
+            {
+              "index": 37,
+              "name_text": "POKé BALL",
+              "qty_text": "× 4"
+            },
+            {
+              "index": 38,
+              "name_text": "ITEMFINDER",
+              "qty_text": ""
+            },
+            {
+              "index": 39,
+              "name_text": "BICYCLE",
+              "qty_text": ""
+            }
+          ],
+          "prompts_on_the_way": []
+        }
+      ],
+      "swap": {
+        "select_on_index": 22,
+        "then_select_on_index": 35,
+        "screen_after": [
+          "····················",
+          "···········        ·",
+          "····················",
+          "·····              ·",
+          "····· HM03         ·",
+          "·····              ·",
+          "····· ?????        ·",
+          "·····              ·",
+          "·····▶TM30         ·",
+          "·····         ×·7  ·",
+          "····· ·×··         ·",
+          "·····         × 1 ▼·",
+          "····················",
+          "····················",
+          "····················",
+          "····················",
+          "····················",
+          "····················"
+        ],
+        "screenshot": "results/e7_real_after_swap.png"
+      },
+      "rows_after_swap": [
+        {
+          "index_from_top": 22,
+          "row_1based": 23,
+          "name_text": "MASTER BALL",
+          "qty_text": "× 0",
+          "name_tiles": "8c 80 92 93 84 91 7f 81 80 8b 8b 7f 7f",
+          "qty_tiles": "f1 7f f6 7f",
+          "effective_id": "0x01",
+          "effective_qty": 0,
+          "effective_qty_var": "wRivalName+0x01",
+          "window": [
+            {
+              "index": 22,
+              "name_text": "MASTER BALL",
+              "qty_text": "× 0"
+            },
+            {
+              "index": 23,
+              "name_text": "ETHER",
+              "qty_text": "× 0"
+            },
+            {
+              "index": 24,
+              "name_text": "<17>×<43><2A>",
+              "qty_text": "× 0"
+            },
+            {
+              "index": 25,
+              "name_text": "<17>×<43><2A>",
+              "qty_text": "× 0"
+            }
+          ],
+          "prompts_on_the_way": [],
+          "screenshot": "results/e7_real_after_row022.png"
+        },
+        {
+          "index_from_top": 35,
+          "row_1based": 36,
+          "name_text": "TM30",
+          "qty_text": "×<02>7",
+          "name_tiles": "93 8c f9 f6 7f 7f 7f 7f 7f 7f 7f 7f 7f",
+          "qty_tiles": "f1 02 fd 7f",
+          "effective_id": "0xE6",
+          "effective_qty": 127,
+          "effective_qty_var": "wLastMap",
+          "window": [
+            {
+              "index": 33,
+              "name_text": "HM03",
+              "qty_text": ""
+            },
+            {
+              "index": 34,
+              "name_text": "?????",
+              "qty_text": ""
+            },
+            {
+              "index": 35,
+              "name_text": "TM30",
+              "qty_text": "×<02>7"
+            },
+            {
+              "index": 36,
+              "name_text": "<17>×<43><2A>",
+              "qty_text": "× 1"
+            }
+          ],
+          "prompts_on_the_way": [],
+          "screenshot": "results/e7_real_after_row035.png"
+        }
+      ],
+      "toss": {
+        "index": 35,
+        "n": 9,
+        "chooser_at_n": {
+          "wItemQuantity": 9,
+          "wMaxItemQuantity": 127,
+          "tiles_15_10": "7c f1 f6 ff",
+          "text": "<7C>×09"
+        },
+        "chooser_view": {
+          "replay": "view only, from the state just before the toss",
+          "up_presses": 8,
+          "wItemQuantity": 9,
+          "screen": [
+            "····················",
+            "···········        ·",
+            "····················",
+            "·····              ·",
+            "····· HM03         ·",
+            "·····              ·",
+            "····· ?????        ·",
+            "·····              ·",
+            "·····▷TM30         ·",
+            "·····         ×·····",
+            "····· ·×··   ···×09·",
+            "·····        · ·····",
+            "··············     ·",
+            "··············▷TOSS·",
+            "····················",
+            "····················",
+            "····················",
+            "····················"
+          ],
+          "screenshot": "results/e7_real_chooser.png"
+        },
+        "threw_away_screen": [
+          "····················",
+          "···········        ·",
+          "····················",
+          "·····              ·",
+          "····· HM03         ·",
+          "·····              ·",
+          "····· ?????        ·",
+          "·····              ·",
+          "·····▷TM30         ·",
+          "·····         ×·····",
+          "····· ·×··   ···×09·",
+          "·····        · ·····",
+          "····················",
+          "·                  ·",
+          "·Threw away        ·",
+          "·                  ·",
+          "·TM30.            ▼·",
+          "····················"
+        ],
+        "prompts": [],
+        "screenshot_after": "results/e7_real_after_toss.png"
+      }
+    },
+    "hof_final_rows_12_17": [
+      "····················",
+      "·                  ·",
+      "·Do you like to    ·",
+      "·                  ·",
+      "·collect things?   ·",
+      "····················"
+    ],
+    "hof_text_prompts": 1,
+    "hof_money_row10": "     ¥3000"
+  }
+}

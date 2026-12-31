@@ -1,0 +1,35 @@
+{
+  "rom_sha1": "cc7d03262ebfaf2f06772c1a480c7d9d5f4a38e1",
+  "missing_symbols": [],
+  "sram_after_delete": {
+    "all_ff": true,
+    "non_ff_count": 0,
+    "non_ff_first": null,
+    "non_ff_regions": []
+  },
+  "boot_after_delete": "new_only",
+  "known_vars": {
+    "wPlayerName": "YELLOW",
+    "wCurMap": "0x25",
+    "wPartyCount": 0,
+    "wNumBagItems": 0,
+    "wPlayerMoney": "003000",
+    "wOptions&0F": 1
+  },
+  "expected_known_vars": {
+    "wPlayerName": "YELLOW",
+    "wCurMap": "0x25",
+    "wPartyCount": 0,
+    "wNumBagItems": 0,
+    "wPlayerMoney": "003000",
+    "wOptions&0F": 1
+  },
+  "known_vars_match": 6,
+  "determinism": {
+    "hashes": [
+      "f305cb9e3accef8d844615016a280da1082e1637",
+      "f305cb9e3accef8d844615016a280da1082e1637"
+    ],
+    "equal": true
+  }
+}

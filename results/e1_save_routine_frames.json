@@ -1,0 +1,68 @@
+{
+  "frame0_definition": "offset 0 = first stepped frame with A held on YES",
+  "hit_offset_meaning": "entered during stepped frame k -> k+1 (visible in SRAM at offset k+1)",
+  "stepped_frames": 38,
+  "symbols": {
+    "SaveGameData": "1c:7b91",
+    "SaveMainData": "1c:7ae5",
+    "SaveCurrentBoxData": "1c:7b32",
+    "SavePartyAndDexData": "1c:7b56",
+    "CalcCheckSum": "1c:7b9f",
+    "DisableSRAM": "1c:7eaa",
+    "EnableSRAM": "1c:7e9f"
+  },
+  "hits": [
+    {
+      "routine": "SaveGameData",
+      "offset": 25
+    },
+    {
+      "routine": "SaveMainData",
+      "offset": 25
+    },
+    {
+      "routine": "EnableSRAM",
+      "offset": 25
+    },
+    {
+      "routine": "CalcCheckSum",
+      "offset": 27
+    },
+    {
+      "routine": "DisableSRAM",
+      "offset": 30
+    },
+    {
+      "routine": "SaveCurrentBoxData",
+      "offset": 30
+    },
+    {
+      "routine": "EnableSRAM",
+      "offset": 30
+    },
+    {
+      "routine": "CalcCheckSum",
+      "offset": 31
+    },
+    {
+      "routine": "DisableSRAM",
+      "offset": 34
+    },
+    {
+      "routine": "SavePartyAndDexData",
+      "offset": 34
+    },
+    {
+      "routine": "EnableSRAM",
+      "offset": 34
+    },
+    {
+      "routine": "CalcCheckSum",
+      "offset": 34
+    },
+    {
+      "routine": "DisableSRAM",
+      "offset": 37
+    }
+  ]
+}
